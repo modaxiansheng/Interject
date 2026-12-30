@@ -4,9 +4,9 @@
 
 # Measuring the Value of Interrupting a Robot Policy
 
-Ziying Song<sup>1,&#42;</sup> · Zejian Kang<sup>2,3,&#42;</sup> · Lei Yang<sup>1,&#42;</sup> · Lin Liu<sup>4</sup> · Shaoqing Xu<sup>5</sup> · Helong Huang<sup>1</sup> · Peiliang Wu<sup>6</sup> · Caiyan Jia<sup>7</sup> · Xiangru Huang<sup>3</sup> · Chen Lv<sup>1,†</sup>
+Ziying Song<sup>1,&#42;</sup> · Zejian Kang<sup>2,3,&#42;</sup> · Lei Yang<sup>1,&#42;</sup> · Lin Liu<sup>4</sup> · Shaoqing Xu<sup>5</sup> · Mingyu Ma<sup>6</sup> · Helong Huang<sup>1</sup> · Peiliang Wu<sup>7</sup> · Caiyan Jia<sup>8</sup> · Xiangru Huang<sup>3</sup> · Chen Lv<sup>1,†</sup>
 
-<sup>1</sup>Nanyang Technological University · <sup>2</sup>Zhejiang University · <sup>3</sup>Westlake University · <sup>4</sup>Dalian University of Technology · <sup>5</sup>University of Macau · <sup>6</sup>Yanshan University · <sup>7</sup>Beijing Jiaotong University<br>
+<sup>1</sup>Nanyang Technological University · <sup>2</sup>Zhejiang University · <sup>3</sup>Westlake University · <sup>4</sup>Dalian University of Technology · <sup>5</sup>University of Macau · <sup>6</sup>Northwestern Polytechnical University · <sup>7</sup>Yanshan University · <sup>8</sup>Beijing Jiaotong University<br>
 <sup>&#42;</sup>Equal contribution · <sup>†</sup>Corresponding author
 
 **Would the robot have recovered on its own?**<br>
@@ -212,7 +212,7 @@ On these starts, the first stall arrives late in 47 cases. The robot fails unaid
 ```bibtex
 @misc{interject2026,
   title  = {Interject: Measuring the Value of Interrupting a Robot Policy},
-  author = {Song, Ziying and Kang, Zejian and Yang, Lei and Liu, Lin and Xu, Shaoqing and Huang, Helong and Wu, Peiliang and Jia, Caiyan and Huang, Xiangru and Lv, Chen},
+  author = {Song, Ziying and Kang, Zejian and Yang, Lei and Liu, Lin and Xu, Shaoqing and Ma, Mingyu and Huang, Helong and Wu, Peiliang and Jia, Caiyan and Huang, Xiangru and Lv, Chen},
   year   = {2026},
   note   = {Preprint}
 }
