@@ -14,9 +14,11 @@ We replay matched robot decisions to separate spontaneous recovery from the effe
 
 [Paper](docs/paper.pdf) · [LaTeX source](docs/paper-source.zip) · [Project page](https://modaxiansheng.github.io/Interject-Project/) · [Videos](https://modaxiansheng.github.io/Interject-Project/#films) · [GitHub](https://github.com/modaxiansheng/Interject) · [ModelScope](https://www.modelscope.ai/models/songziying/Interject-VLA) · [Results](results/NUMBERS.md) · [Quick start](#quick-start)
 
-<img src="docs/assets/performance.png" width="98%" alt="Two gripper replays, LIBERO-PRO task changes, and five controllers with Qwen check times across three benchmarks">
+<img src="docs/assets/performance.png" width="98%" alt="Five controllers on the tasks with the largest visual-gate gains and on all matched starts, with Qwen check times">
 
 </div>
+
+The largest observed task gains of the visual gate over the VLA alone were **+41.67 points** on LIBERO-PRO Object 8 (24 starts), **+11.11** across four tied RoboCasa365 tasks (72 starts) and **+12.50** on RoboTwin Open microwave (40 starts). We selected these tasks after comparing all 100. The history gate matched the visual gate on all 136 outcomes. Object 8 required no Qwen checks. The **All** column reports all 2,260 starts across the three benchmarks.
 
 On LIBERO-PRO task changes, the learned supervisor raised success from 22.66% to 41.02% (**+18.36 points**) on 256 familiar-task starts. The visual gate raised success from 25.00% to 39.58% (**+14.58 points**) on a separate set of 240 starts. Each gain uses the VLA alone on the same starts as its baseline.
 

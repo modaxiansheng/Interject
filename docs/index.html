@@ -149,9 +149,9 @@
 <h2>When does an interruption help?</h2>
 <figure class="paper-figure">
 <div class="wide-art" tabindex="0" role="region" aria-label="Three-benchmark results, scroll to inspect">
-<img src="assets/performance.png" width="2025" height="875" loading="lazy" alt="Two gripper replays, LIBERO-PRO task changes, and five controllers with Qwen check times across three benchmarks.">
+<img src="assets/performance.png" width="2025" height="875" loading="lazy" alt="Five controllers on the tasks with the largest visual-gate gains and on all matched starts, with Qwen check times.">
 </div>
-<figcaption>The same pregrasp can spoil one attempt and rescue another. On LIBERO-PRO task changes, the learned supervisor gained <strong>+18.36 points</strong> on 256 familiar-task starts and the visual gate gained <strong>+14.58 points</strong> on 240 separate starts. Each gain compares with the uninterrupted VLA on the same starts. The lower panels cover all 2,260 starts. Black lines mark VLA success. Qwen times show the median and 95th percentile per visual check, excluding queueing and robot motion.</figcaption>
+<figcaption>The bars show the largest observed gains of the visual gate over the VLA alone, selected after comparing all 100 tasks. LIBERO-PRO Object 8 gained <strong>+41.67 points</strong> (12 to 22 successes in 24 starts). Four RoboCasa365 tasks tied at <strong>+11.11</strong> (51 to 59 in 72). RoboTwin Open microwave gained <strong>+12.50</strong> (19 to 24 in 40). The history gate matched all 136 outcomes. Object 8 required no Qwen checks. The photos illustrate each benchmark. <strong>All</strong> covers all 2,260 starts. Qwen times pool all visual checks per benchmark and exclude queueing and motion. On separate LIBERO-PRO task-change sets, the trained supervisor gained +18.36 points and the visual gate +14.58.</figcaption>
 </figure>
 <p class="lead">Across the three benchmarks we pair a reset at the first queried stall with an uninterrupted execution. These RoboTwin starts are disjoint from the stall timing study below.</p>
 <div class="table-wrap" tabindex="0" role="region" aria-label="Paired stall interventions">
