@@ -4,10 +4,10 @@
 
 # Measuring the Value of Interrupting a Robot Policy
 
-Ziying Song<sup>1,*</sup> · Zejian Kang<sup>2,*</sup> · Lei Yang<sup>1,*</sup> · Lin Liu<sup>3</sup> · Shaoqing Xu<sup>4</sup> · Helong Huang<sup>1</sup> · Peiliang Wu<sup>5</sup> · Caiyan Jia<sup>6</sup> · Xiangru Huang<sup>2</sup> · Chen Lv<sup>1,†</sup>
+Ziying Song<sup>1,&#42;</sup> · Zejian Kang<sup>2,&#42;</sup> · Lei Yang<sup>1,&#42;</sup> · Lin Liu<sup>3</sup> · Shaoqing Xu<sup>4</sup> · Helong Huang<sup>1</sup> · Peiliang Wu<sup>5</sup> · Caiyan Jia<sup>6</sup> · Xiangru Huang<sup>2</sup> · Chen Lv<sup>1,†</sup>
 
 <sup>1</sup>Nanyang Technological University · <sup>2</sup>Westlake University · <sup>3</sup>Dalian University of Technology · <sup>4</sup>University of Macau · <sup>5</sup>Yanshan University · <sup>6</sup>Beijing Jiaotong University<br>
-<sup>*</sup>Equal contribution · <sup>†</sup>Corresponding author
+<sup>&#42;</sup>Equal contribution · <sup>†</sup>Corresponding author
 
 **Would the robot have recovered on its own?**<br>
 We replay matched robot decisions to separate spontaneous recovery from the effect of a correction. In 2,048 LIBERO-PRO starts, training with the evaluated task added **6.40 points [2.61, 10.19]** relative to training without it.
