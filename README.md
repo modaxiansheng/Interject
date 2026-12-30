@@ -14,9 +14,13 @@ We replay matched robot decisions to separate spontaneous recovery from the effe
 
 [Paper](docs/paper.pdf) · [LaTeX source](docs/paper-source.zip) · [Project page](https://modaxiansheng.github.io/Interject-Project/) · [Videos](https://modaxiansheng.github.io/Interject-Project/#films) · [GitHub](https://github.com/modaxiansheng/Interject) · [ModelScope](https://www.modelscope.ai/models/songziying/Interject-VLA) · [Results](results/NUMBERS.md) · [Quick start](#quick-start)
 
-<img src="docs/assets/performance.png" width="98%" alt="Two stalled robots that call for opposite decisions, and five controllers on LIBERO-PRO, RoboCasa365 and RoboTwin 2.0">
+<img src="docs/assets/performance.png" width="98%" alt="Two gripper replays, LIBERO-PRO task changes, and five controllers with Qwen check times across three benchmarks">
 
 </div>
+
+On LIBERO-PRO task changes, the learned supervisor raised success from 22.66% to 41.02% (**+18.36 points**) on 256 familiar-task starts. The visual gate raised success from 25.00% to 39.58% (**+14.58 points**) on a separate set of 240 starts. Each gain uses the VLA alone on the same starts as its baseline.
+
+Median Qwen time per visual check was 1.46 s on LIBERO-PRO, 0.72 s on RoboCasa365 and 0.81 s on RoboTwin 2.0. The timers include both answer orders and any cue generation. They exclude queueing and robot motion. [Reproduce Figure 1](docs/figure-source.zip)
 
 **Interject** compares a correction with what the same frozen robot policy can do from the same checkpoint. One continuation identifies likely failures. A second, independent continuation estimates how often the robot can still finish before the deadline.
 

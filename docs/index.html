@@ -146,12 +146,12 @@
 </div></div></section>
 <section id="benchmarks">
 <div class="kicker"><i></i> Three benchmarks</div>
-<h2>How does a single reset affect success?</h2>
+<h2>When does an interruption help?</h2>
 <figure class="paper-figure">
 <div class="wide-art" tabindex="0" role="region" aria-label="Three-benchmark results, scroll to inspect">
-<img src="assets/performance.png" width="2000" height="773" loading="lazy" alt="Two gripper replays and five controller success rates for each of three benchmarks.">
+<img src="assets/performance.png" width="2025" height="875" loading="lazy" alt="Two gripper replays, LIBERO-PRO task changes, and five controllers with Qwen check times across three benchmarks.">
 </div>
-<figcaption>The same approach to a pot can spoil a good grasp or rescue a stalled one. We selected the two replays to illustrate these outcomes. The lower panels show success rates for five controllers on 2,260 matched starts. The black line marks the uninterrupted policy.</figcaption>
+<figcaption>The same pregrasp can spoil one attempt and rescue another. On LIBERO-PRO task changes, the learned supervisor gained <strong>+18.36 points</strong> on 256 familiar-task starts and the visual gate gained <strong>+14.58 points</strong> on 240 separate starts. Each gain compares with the uninterrupted VLA on the same starts. The lower panels cover all 2,260 starts. Black lines mark VLA success. Qwen times show the median and 95th percentile per visual check, excluding queueing and robot motion.</figcaption>
 </figure>
 <p class="lead">Across the three benchmarks we pair a reset at the first queried stall with an uninterrupted execution. These RoboTwin starts are disjoint from the stall timing study below.</p>
 <div class="table-wrap" tabindex="0" role="region" aria-label="Paired stall interventions">
