@@ -1,0 +1,29 @@
+{
+ "clean": {
+  "checks": 1668,
+  "selected": 1000,
+  "excluded": 668,
+  "expert_failed": 611,
+  "of_which_planner_exception": 34,
+  "unstable": 0,
+  "other_error": 57
+ },
+ "rand": {
+  "checks": 2434,
+  "selected": 1000,
+  "excluded": 1434,
+  "expert_failed": 1049,
+  "of_which_planner_exception": 338,
+  "unstable": 311,
+  "other_error": 74
+ },
+ "all": {
+  "checks": 4102,
+  "selected": 2000,
+  "excluded": 2102,
+  "expert_failed": 1660,
+  "of_which_planner_exception": 372,
+  "unstable": 311,
+  "other_error": 131
+ }
+}

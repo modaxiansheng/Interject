@@ -1,0 +1,29 @@
+{
+  "starts": 2500,
+  "checks": 4123,
+  "resets": 837,
+  "unreached": {
+    "starts": 530,
+    "checks": [
+      4,
+      57,
+      68,
+      401
+    ],
+    "third_by_midpoint": 0,
+    "lasts_beyond_third": 401,
+    "full_after_third": 387
+  },
+  "both_fail_unreached": {
+    "starts": 421,
+    "checks": [
+      0,
+      0,
+      34,
+      387
+    ],
+    "third_by_midpoint": 0,
+    "lasts_beyond_third": 387,
+    "full_after_third": 387
+  }
+}

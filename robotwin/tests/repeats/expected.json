@@ -1,0 +1,52 @@
+{
+  "n": 57,
+  "n_rules": 38,
+  "attempted": 60,
+  "starts": 19,
+  "outcomes": 57,
+  "queries": 38,
+  "resets": 38,
+  "exact_triplets": 19,
+  "by_task": {
+    "place_burger_fries": {
+      "starts": 10,
+      "outcomes": 30,
+      "queries": 20,
+      "resets": 20,
+      "exact_triplets": 10,
+      "original_only": [],
+      "repeat_only": [],
+      "screen_changes": []
+    },
+    "open_microwave": {
+      "starts": 9,
+      "outcomes": 27,
+      "queries": 18,
+      "resets": 18,
+      "exact_triplets": 9,
+      "original_only": [
+        200004
+      ],
+      "repeat_only": [
+        200012
+      ],
+      "screen_changes": [
+        [
+          200004,
+          "accepted",
+          "other_error"
+        ]
+      ]
+    }
+  },
+  "fixed": {
+    "starts": 10,
+    "outcomes": 30,
+    "queries": 20,
+    "resets": 20,
+    "exact_triplets": 10,
+    "original_only": [],
+    "repeat_only": [],
+    "screen_changes": []
+  }
+}

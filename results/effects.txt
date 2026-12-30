@@ -1,0 +1,235 @@
+# Recorded output of experiments/when_to_interrupt/effects.py <output folder> LP RC RT.  LP = LIBERO-PRO, RC = RoboCasa365, RT = RoboTwin 2.0.
+# RC here uses the FIRST branch data, which were damaged by a render fault: superseded by effects_robocasa365.txt.  RT here uses an UNFINISHED collection (90 branched trunks): provisional.
+##### LP {'bench': 'LP', 'trunks': 810, 'dup_ids': 0, 'trunk_ok': 377, 'weights': {'True': 0.0015618037135278514, 'False': 0.0009496535796766743}, 'states': 1739, 'no_continue': 0, 'abandoned': 220}
+-- all/all n 1739 tasks 40
+   cont_rate 0.525[0.483,0.567] any 0.552[0.509,0.596] disagree 0.054[0.038,0.072] | best gain cross 0.053[0.038,0.071] naive 0.110
+   ANY(avg)   n1739  diff -0.066[-0.083,-0.049] better 0.051 worse 0.127 same 0.822 | 1v1 up 0.037 dn 0.103 noise 0.027
+   retry      n1739  diff -0.217[-0.273,-0.158] better 0.039 worse 0.291 same 0.671 | 1v1 up 0.029 dn 0.246 noise 0.027
+   rephrase   n1739  diff 0.001[-0.009,0.009] better 0.046 worse 0.044 same 0.910 | 1v1 up 0.030 dn 0.029 noise 0.027
+   subgoal    n1739  diff -0.016[-0.031,-0.002] better 0.046 worse 0.066 same 0.887 | 1v1 up 0.032 dn 0.048 noise 0.027
+   vpregrasp  n1629  diff -0.155[-0.205,-0.103] better 0.086 worse 0.254 same 0.660 | 1v1 up 0.069 dn 0.224 noise 0.027
+-- all/all/unweighted n 1739 tasks 40
+   cont_rate 0.415[0.372,0.452] any 0.440[0.396,0.482] disagree 0.050[0.035,0.067] | best gain cross 0.066[0.048,0.088] naive 0.125
+-- all/stall n 425 tasks 35
+   cont_rate 0.269[0.211,0.326] any 0.300[0.235,0.357] disagree 0.061[0.034,0.088] | best gain cross 0.057[0.034,0.084] naive 0.135
+   ANY(avg)   n425   diff -0.017[-0.043,0.010] better 0.068 worse 0.085 same 0.848 | 1v1 up 0.045 dn 0.062 noise 0.030
+   retry      n425   diff -0.094[-0.157,-0.030] better 0.064 worse 0.177 same 0.759 | 1v1 up 0.047 dn 0.141 noise 0.030
+   rephrase   n425   diff 0.003[-0.017,0.022] better 0.059 worse 0.053 same 0.888 | 1v1 up 0.036 dn 0.033 noise 0.030
+   subgoal    n425   diff 0.007[-0.016,0.032] better 0.065 worse 0.051 same 0.884 | 1v1 up 0.043 dn 0.036 noise 0.030
+   vpregrasp  n385   diff -0.024[-0.083,0.042] better 0.095 worse 0.125 same 0.780 | 1v1 up 0.067 dn 0.091 noise 0.030
+-- all/stall/unweighted n 425 tasks 35
+   cont_rate 0.195[0.153,0.242] any 0.221[0.178,0.271] disagree 0.052[0.031,0.073] | best gain cross 0.062[0.039,0.091] naive 0.139
+-- all/grid n 1314 tasks 40
+   cont_rate 0.596[0.550,0.640] any 0.622[0.572,0.671] disagree 0.052[0.035,0.074] | best gain cross 0.052[0.033,0.074] naive 0.103
+   ANY(avg)   n1314  diff -0.080[-0.099,-0.060] better 0.047 worse 0.139 same 0.814 | 1v1 up 0.035 dn 0.115 noise 0.026
+   retry      n1314  diff -0.251[-0.314,-0.186] better 0.032 worse 0.322 same 0.646 | 1v1 up 0.025 dn 0.276 noise 0.026
+   rephrase   n1314  diff 0.001[-0.009,0.010] better 0.042 worse 0.042 same 0.916 | 1v1 up 0.029 dn 0.028 noise 0.026
+   subgoal    n1314  diff -0.022[-0.042,-0.006] better 0.041 worse 0.071 same 0.888 | 1v1 up 0.029 dn 0.051 noise 0.026
+   vpregrasp  n1244  diff -0.190[-0.253,-0.129] better 0.084 worse 0.288 same 0.629 | 1v1 up 0.069 dn 0.259 noise 0.026
+-- all/grid/unweighted n 1314 tasks 40
+   cont_rate 0.486[0.433,0.531] any 0.511[0.456,0.561] disagree 0.050[0.033,0.071] | best gain cross 0.067[0.045,0.097] naive 0.120
+-- heldout/all n 126 tasks 8
+   cont_rate 0.465[0.393,0.551] any 0.503[0.449,0.570] disagree 0.077[0.000,0.135] | best gain cross 0.047[0.009,0.082] naive 0.100
+   ANY(avg)   n126   diff -0.072[-0.119,-0.032] better 0.045 worse 0.140 same 0.815 | 1v1 up 0.033 dn 0.105 noise 0.038
+   retry      n126   diff -0.164[-0.265,-0.093] better 0.045 worse 0.232 same 0.723 | 1v1 up 0.032 dn 0.197 noise 0.038
+   rephrase   n126   diff -0.038[-0.072,0.000] better 0.031 worse 0.100 same 0.869 | 1v1 up 0.017 dn 0.055 noise 0.038
+   subgoal    n126   diff -0.012[-0.053,0.046] better 0.051 worse 0.077 same 0.872 | 1v1 up 0.041 dn 0.053 noise 0.038
+   vpregrasp  n114   diff -0.186[-0.297,-0.096] better 0.062 worse 0.279 same 0.659 | 1v1 up 0.049 dn 0.234 noise 0.038
+-- heldout/stall n 39 tasks 8
+   cont_rate 0.163[0.000,0.305] any 0.182[0.000,0.321] disagree 0.040[0.000,0.113] | best gain cross 0.040[-0.031,0.140] naive 0.108
+   ANY(avg)   n39    diff 0.007[-0.059,0.071] better 0.058 worse 0.053 same 0.889 | 1v1 up 0.037 dn 0.030 noise 0.020
+   retry      n39    diff -0.012[-0.066,0.035] better 0.024 worse 0.024 same 0.952 | 1v1 up 0.012 dn 0.024 noise 0.020
+   rephrase   n39    diff 0.010[-0.044,0.069] better 0.072 worse 0.052 same 0.876 | 1v1 up 0.036 dn 0.026 noise 0.020
+   subgoal    n39    diff 0.016[-0.071,0.120] better 0.060 worse 0.064 same 0.876 | 1v1 up 0.048 dn 0.032 noise 0.020
+   vpregrasp  n32    diff -0.010[-0.092,0.100] better 0.061 worse 0.081 same 0.858 | 1v1 up 0.046 dn 0.056 noise 0.020
+-- heldout/grid n 87 tasks 8
+   cont_rate 0.576[0.500,0.659] any 0.621[0.553,0.698] disagree 0.090[0.000,0.209] | best gain cross 0.049[-0.006,0.104] naive 0.097
+   ANY(avg)   n87    diff -0.101[-0.171,-0.049] better 0.040 worse 0.172 same 0.788 | 1v1 up 0.031 dn 0.132 noise 0.045
+   retry      n87    diff -0.220[-0.371,-0.115] better 0.053 worse 0.308 same 0.639 | 1v1 up 0.040 dn 0.260 noise 0.045
+   rephrase   n87    diff -0.056[-0.099,-0.011] better 0.016 worse 0.118 same 0.866 | 1v1 up 0.010 dn 0.066 noise 0.045
+   subgoal    n87    diff -0.022[-0.073,0.031] better 0.048 worse 0.081 same 0.871 | 1v1 up 0.039 dn 0.061 noise 0.045
+   vpregrasp  n82    diff -0.239[-0.394,-0.130] better 0.062 worse 0.339 same 0.599 | 1v1 up 0.049 dn 0.289 noise 0.045
+-- train/all n 1237 tasks 32
+   cont_rate 0.529[0.481,0.579] any 0.558[0.507,0.609] disagree 0.058[0.036,0.081] | best gain cross 0.052[0.036,0.071] naive 0.112
+   ANY(avg)   n1237  diff -0.064[-0.083,-0.045] better 0.056 worse 0.128 same 0.816 | 1v1 up 0.040 dn 0.105 noise 0.029
+   retry      n1237  diff -0.228[-0.290,-0.161] better 0.039 worse 0.303 same 0.657 | 1v1 up 0.030 dn 0.259 noise 0.029
+   rephrase   n1237  diff 0.009[-0.001,0.018] better 0.053 worse 0.039 same 0.908 | 1v1 up 0.035 dn 0.026 noise 0.029
+   subgoal    n1237  diff -0.015[-0.032,0.003] better 0.051 worse 0.069 same 0.880 | 1v1 up 0.035 dn 0.050 noise 0.029
+   vpregrasp  n1161  diff -0.151[-0.204,-0.097] better 0.089 worse 0.252 same 0.659 | 1v1 up 0.071 dn 0.222 noise 0.029
+-- train/stall n 297 tasks 26
+   cont_rate 0.270[0.200,0.348] any 0.305[0.236,0.381] disagree 0.071[0.034,0.109] | best gain cross 0.058[0.035,0.086] naive 0.136
+   ANY(avg)   n297   diff -0.007[-0.034,0.021] better 0.072 worse 0.080 same 0.848 | 1v1 up 0.049 dn 0.057 noise 0.035
+   retry      n297   diff -0.087[-0.159,-0.025] better 0.067 worse 0.176 same 0.757 | 1v1 up 0.050 dn 0.137 noise 0.035
+   rephrase   n297   diff 0.013[-0.010,0.035] better 0.066 worse 0.049 same 0.885 | 1v1 up 0.042 dn 0.029 noise 0.035
+   subgoal    n297   diff 0.012[-0.012,0.043] better 0.067 worse 0.046 same 0.887 | 1v1 up 0.046 dn 0.034 noise 0.035
+   vpregrasp  n271   diff -0.007[-0.056,0.056] better 0.100 worse 0.112 same 0.788 | 1v1 up 0.068 dn 0.075 noise 0.035
+-- train/grid n 940 tasks 32
+   cont_rate 0.600[0.547,0.649] any 0.627[0.567,0.681] disagree 0.055[0.032,0.081] | best gain cross 0.051[0.030,0.075] naive 0.105
+   ANY(avg)   n940   diff -0.080[-0.101,-0.058] better 0.052 worse 0.141 same 0.807 | 1v1 up 0.038 dn 0.118 noise 0.027
+   retry      n940   diff -0.266[-0.342,-0.192] better 0.032 worse 0.338 same 0.630 | 1v1 up 0.025 dn 0.291 noise 0.027
+   rephrase   n940   diff 0.008[-0.001,0.018] better 0.050 worse 0.036 same 0.914 | 1v1 up 0.033 dn 0.025 noise 0.027
+   subgoal    n940   diff -0.022[-0.044,-0.003] better 0.047 worse 0.075 same 0.878 | 1v1 up 0.033 dn 0.054 noise 0.027
+   vpregrasp  n890   diff -0.189[-0.250,-0.123] better 0.086 worse 0.288 same 0.626 | 1v1 up 0.071 dn 0.260 noise 0.027
+-- val/all n 376 tasks 32
+   cont_rate 0.532[0.483,0.585] any 0.549[0.498,0.603] disagree 0.035[0.021,0.050] | best gain cross 0.058[0.033,0.084] naive 0.107
+   ANY(avg)   n376   diff -0.071[-0.096,-0.044] better 0.038 worse 0.119 same 0.843 | 1v1 up 0.028 dn 0.098 noise 0.017
+   retry      n376   diff -0.197[-0.261,-0.130] better 0.035 worse 0.268 same 0.697 | 1v1 up 0.026 dn 0.223 noise 0.017
+   rephrase   n376   diff -0.014[-0.028,0.002] better 0.026 worse 0.044 same 0.930 | 1v1 up 0.018 dn 0.031 noise 0.017
+   subgoal    n376   diff -0.021[-0.041,-0.003] better 0.030 worse 0.053 same 0.916 | 1v1 up 0.018 dn 0.040 noise 0.017
+   vpregrasp  n354   diff -0.159[-0.239,-0.075] better 0.084 worse 0.252 same 0.664 | 1v1 up 0.069 dn 0.228 noise 0.017
+-- val/stall n 89 tasks 22
+   cont_rate 0.311[0.202,0.416] any 0.330[0.224,0.432] disagree 0.036[0.000,0.079] | best gain cross 0.060[0.005,0.128] naive 0.143
+   ANY(avg)   n89    diff -0.059[-0.100,-0.012] better 0.055 worse 0.116 same 0.829 | 1v1 up 0.035 dn 0.094 noise 0.018
+   retry      n89    diff -0.153[-0.258,-0.023] better 0.070 worse 0.244 same 0.686 | 1v1 up 0.050 dn 0.203 noise 0.018
+   rephrase   n89    diff -0.035[-0.063,-0.006] better 0.028 worse 0.070 same 0.902 | 1v1 up 0.014 dn 0.049 noise 0.018
+   subgoal    n89    diff -0.014[-0.046,0.032] better 0.061 worse 0.060 same 0.879 | 1v1 up 0.033 dn 0.047 noise 0.018
+   vpregrasp  n82    diff -0.087[-0.216,0.066] better 0.088 worse 0.186 same 0.726 | 1v1 up 0.072 dn 0.159 noise 0.018
+-- val/grid n 287 tasks 32
+   cont_rate 0.591[0.534,0.651] any 0.608[0.546,0.672] disagree 0.034[0.017,0.054] | best gain cross 0.057[0.029,0.088] naive 0.097
+   ANY(avg)   n287   diff -0.074[-0.101,-0.046] better 0.034 worse 0.119 same 0.847 | 1v1 up 0.025 dn 0.099 noise 0.017
+   retry      n287   diff -0.209[-0.277,-0.140] better 0.025 worse 0.275 same 0.700 | 1v1 up 0.019 dn 0.229 noise 0.017
+   rephrase   n287   diff -0.008[-0.025,0.010] better 0.026 worse 0.037 same 0.937 | 1v1 up 0.018 dn 0.027 noise 0.017
+   subgoal    n287   diff -0.023[-0.046,-0.002] better 0.022 worse 0.052 same 0.926 | 1v1 up 0.015 dn 0.038 noise 0.017
+   vpregrasp  n272   diff -0.178[-0.270,-0.085] better 0.082 worse 0.269 same 0.649 | 1v1 up 0.068 dn 0.245 noise 0.017
+
+##### RC {'bench': 'RC', 'trunks': 227, 'dup_ids': 0, 'trunk_ok': 120, 'weights': {'True': 2.941176470588235, 'False': 1.0}, 'states': 449, 'no_continue': 0, 'abandoned': 38}
+-- all/all n 449 tasks 73
+   cont_rate 0.591[0.512,0.665] any 0.628[0.553,0.702] disagree 0.075[0.048,0.101] | best gain cross 0.023[0.007,0.038] naive 0.113
+   ANY(avg)   n449   diff -0.067[-0.095,-0.040] better 0.071 worse 0.162 same 0.767 | 1v1 up 0.047 dn 0.114 noise 0.037
+   retry      n449   diff -0.130[-0.206,-0.060] better 0.098 worse 0.235 same 0.668 | 1v1 up 0.066 dn 0.196 noise 0.037
+   rephrase   n449   diff -0.008[-0.034,0.018] better 0.079 worse 0.089 same 0.832 | 1v1 up 0.053 dn 0.060 noise 0.037
+   subgoal    n449   diff -0.092[-0.124,-0.063] better 0.049 worse 0.195 same 0.756 | 1v1 up 0.032 dn 0.124 noise 0.037
+   vpregrasp  n30    diff -0.106[-0.356,0.144] better 0.108 worse 0.231 same 0.661 | 1v1 up 0.089 dn 0.195 noise 0.037
+-- all/all/unweighted n 449 tasks 73
+   cont_rate 0.404[0.335,0.488] any 0.445[0.373,0.533] disagree 0.082[0.052,0.112] | best gain cross 0.027[0.008,0.047] naive 0.134
+-- all/stall n 146 tasks 42
+   cont_rate 0.370[0.259,0.486] any 0.425[0.306,0.539] disagree 0.110[0.052,0.162] | best gain cross 0.062[0.016,0.108] naive 0.228
+   ANY(avg)   n146   diff 0.046[-0.000,0.089] better 0.152 worse 0.090 same 0.757 | 1v1 up 0.102 dn 0.056 noise 0.055
+   retry      n146   diff 0.084[0.010,0.148] better 0.201 worse 0.082 same 0.717 | 1v1 up 0.137 dn 0.053 noise 0.055
+   rephrase   n146   diff 0.063[0.010,0.118] better 0.165 worse 0.077 same 0.758 | 1v1 up 0.114 dn 0.050 noise 0.055
+   subgoal    n146   diff 0.004[-0.038,0.049] better 0.111 worse 0.113 same 0.776 | 1v1 up 0.070 dn 0.066 noise 0.055
+   vpregrasp  n16    diff 0.192[0.021,0.469] better 0.231 worse 0.000 same 0.769 | 1v1 up 0.192 dn 0.000 noise 0.055
+-- all/stall/unweighted n 146 tasks 42
+   cont_rate 0.230[0.153,0.316] any 0.281[0.187,0.381] disagree 0.103[0.050,0.153] | best gain cross 0.064[0.016,0.115] naive 0.230
+-- all/grid n 303 tasks 72
+   cont_rate 0.670[0.588,0.753] any 0.701[0.622,0.786] disagree 0.062[0.035,0.092] | best gain cross 0.009[-0.003,0.021] naive 0.072
+   ANY(avg)   n303   diff -0.107[-0.134,-0.081] better 0.042 worse 0.187 same 0.771 | 1v1 up 0.028 dn 0.135 noise 0.031
+   retry      n303   diff -0.206[-0.291,-0.125] better 0.060 worse 0.290 same 0.650 | 1v1 up 0.041 dn 0.247 noise 0.031
+   rephrase   n303   diff -0.034[-0.058,-0.008] better 0.047 worse 0.094 same 0.859 | 1v1 up 0.031 dn 0.064 noise 0.031
+   subgoal    n303   diff -0.126[-0.163,-0.092] better 0.027 worse 0.224 same 0.749 | 1v1 up 0.019 dn 0.145 noise 0.031
+   vpregrasp  n14    diff -0.365[-0.688,-0.041] better 0.000 worse 0.432 same 0.568 | 1v1 up 0.000 dn 0.365 noise 0.031
+-- all/grid/unweighted n 303 tasks 72
+   cont_rate 0.488[0.415,0.581] any 0.525[0.449,0.624] disagree 0.073[0.045,0.105] | best gain cross 0.010[-0.003,0.025] naive 0.087
+-- train/all n 345 tasks 66
+   cont_rate 0.586[0.503,0.670] any 0.628[0.544,0.710] disagree 0.084[0.051,0.118] | best gain cross 0.022[0.002,0.044] naive 0.112
+   ANY(avg)   n345   diff -0.064[-0.097,-0.030] better 0.069 worse 0.158 same 0.773 | 1v1 up 0.046 dn 0.110 noise 0.042
+   retry      n345   diff -0.123[-0.202,-0.049] better 0.088 worse 0.226 same 0.686 | 1v1 up 0.065 dn 0.188 noise 0.042
+   rephrase   n345   diff -0.004[-0.037,0.030] better 0.081 worse 0.081 same 0.838 | 1v1 up 0.051 dn 0.055 noise 0.042
+   subgoal    n345   diff -0.093[-0.132,-0.055] better 0.046 worse 0.196 same 0.758 | 1v1 up 0.032 dn 0.124 noise 0.042
+   vpregrasp  n23    diff 0.001[-0.220,0.239] better 0.147 worse 0.170 same 0.683 | 1v1 up 0.122 dn 0.121 noise 0.042
+-- train/stall n 122 tasks 35
+   cont_rate 0.367[0.227,0.505] any 0.424[0.280,0.561] disagree 0.114[0.050,0.172] | best gain cross 0.054[0.003,0.113] naive 0.196
+   ANY(avg)   n122   diff 0.034[-0.015,0.080] better 0.127 worse 0.082 same 0.791 | 1v1 up 0.089 dn 0.055 noise 0.057
+   retry      n122   diff 0.069[-0.010,0.143] better 0.156 worse 0.079 same 0.765 | 1v1 up 0.123 dn 0.054 noise 0.057
+   rephrase   n122   diff 0.046[-0.012,0.099] better 0.144 worse 0.072 same 0.784 | 1v1 up 0.098 dn 0.051 noise 0.057
+   subgoal    n122   diff -0.001[-0.036,0.034] better 0.087 worse 0.096 same 0.816 | 1v1 up 0.059 dn 0.060 noise 0.057
+   vpregrasp  n13    diff 0.238[0.027,0.566] better 0.286 worse 0.000 same 0.714 | 1v1 up 0.238 dn 0.000 noise 0.057
+-- train/grid n 223 tasks 61
+   cont_rate 0.674[0.585,0.760] any 0.710[0.624,0.794] disagree 0.072[0.039,0.110] | best gain cross 0.009[-0.007,0.027] naive 0.079
+   ANY(avg)   n223   diff -0.103[-0.137,-0.070] better 0.046 worse 0.188 same 0.766 | 1v1 up 0.029 dn 0.132 noise 0.036
+   retry      n223   diff -0.200[-0.286,-0.116] better 0.060 worse 0.286 same 0.654 | 1v1 up 0.041 dn 0.241 noise 0.036
+   rephrase   n223   diff -0.024[-0.058,0.011] better 0.056 worse 0.084 same 0.860 | 1v1 up 0.033 dn 0.056 noise 0.036
+   subgoal    n223   diff -0.130[-0.177,-0.083] better 0.029 worse 0.237 same 0.734 | 1v1 up 0.021 dn 0.150 noise 0.036
+   vpregrasp  n10    diff -0.249[-0.549,0.000] better 0.000 worse 0.349 same 0.651 | 1v1 up 0.000 dn 0.249 noise 0.036
+-- val/all n 104 tasks 44
+   cont_rate 0.603[0.479,0.747] any 0.627[0.505,0.763] disagree 0.048[0.015,0.084] | best gain cross 0.025[0.005,0.048] naive 0.116
+   ANY(avg)   n104   diff -0.076[-0.118,-0.037] better 0.076 worse 0.173 same 0.750 | 1v1 up 0.050 dn 0.126 noise 0.024
+   retry      n104   diff -0.148[-0.276,-0.042] better 0.125 worse 0.259 same 0.617 | 1v1 up 0.070 dn 0.218 noise 0.024
+   rephrase   n104   diff -0.020[-0.070,0.030] better 0.072 worse 0.113 same 0.815 | 1v1 up 0.057 dn 0.077 noise 0.024
+   subgoal    n104   diff -0.088[-0.136,-0.042] better 0.058 worse 0.189 same 0.752 | 1v1 up 0.034 dn 0.122 noise 0.024
+   vpregrasp  n7     diff -0.398[-0.831,0.000] better 0.000 worse 0.398 same 0.602 | 1v1 up 0.000 dn 0.398 noise 0.024
+-- val/stall n 24 tasks 15
+   cont_rate 0.379[0.176,0.607] any 0.427[0.192,0.639] disagree 0.095[0.000,0.186] | best gain cross 0.092[0.014,0.219] naive 0.357
+   ANY(avg)   n24    diff 0.091[-0.027,0.233] better 0.254 worse 0.123 same 0.623 | 1v1 up 0.153 dn 0.062 noise 0.048
+   retry      n24    diff 0.142[-0.080,0.285] better 0.379 worse 0.095 same 0.526 | 1v1 up 0.189 dn 0.048 noise 0.048
+   rephrase   n24    diff 0.131[-0.025,0.300] better 0.250 worse 0.095 same 0.655 | 1v1 up 0.178 dn 0.048 noise 0.048
+   subgoal    n24    diff 0.025[-0.096,0.228] better 0.203 worse 0.178 same 0.618 | 1v1 up 0.114 dn 0.089 noise 0.048
+   vpregrasp  n3     diff 0.000[0.000,0.000] better 0.000 worse 0.000 same 1.000 | 1v1 up 0.000 dn 0.000 noise 0.048
+-- val/grid n 80 tasks 42
+   cont_rate 0.660[0.512,0.815] any 0.678[0.531,0.827] disagree 0.036[0.006,0.074] | best gain cross 0.008[-0.004,0.020] naive 0.054
+   ANY(avg)   n80    diff -0.118[-0.156,-0.086] better 0.032 worse 0.186 same 0.783 | 1v1 up 0.024 dn 0.142 noise 0.018
+   retry      n80    diff -0.222[-0.354,-0.095] better 0.060 worse 0.300 same 0.639 | 1v1 up 0.039 dn 0.261 noise 0.018
+   rephrase   n80    diff -0.059[-0.103,-0.021] better 0.027 worse 0.117 same 0.856 | 1v1 up 0.026 dn 0.084 noise 0.018
+   subgoal    n80    diff -0.117[-0.164,-0.072] better 0.021 worse 0.192 same 0.786 | 1v1 up 0.014 dn 0.131 noise 0.018
+   vpregrasp  n4     diff -0.599[-1.000,0.000] better 0.000 worse 0.599 same 0.401 | 1v1 up 0.000 dn 0.599 noise 0.018
+
+##### RT {'bench': 'RT', 'trunks': 90, 'dup_ids': 0, 'trunk_ok': 83, 'weights': {'True': 3.7228915662650603, 'False': 1.0}, 'states': 110, 'no_continue': 0, 'abandoned': 5}
+-- all/all n 110 tasks 30
+   cont_rate 0.921[0.867,0.962] any 0.936[0.883,0.976] disagree 0.030[0.000,0.067] | best gain cross 0.009[-0.003,0.028] naive 0.036
+   ANY(avg)   n110   diff -0.070[-0.099,-0.040] better 0.037 worse 0.106 same 0.857 | 1v1 up 0.021 dn 0.091 noise 0.015
+   retry      n110   diff -0.302[-0.445,-0.179] better 0.026 worse 0.346 same 0.628 | 1v1 up 0.013 dn 0.315 noise 0.015
+   rephrase   n110   diff 0.010[-0.015,0.037] better 0.041 worse 0.020 same 0.939 | 1v1 up 0.025 dn 0.015 noise 0.015
+   subgoal    n110   diff 0.013[-0.005,0.033] better 0.041 worse 0.015 same 0.944 | 1v1 up 0.020 dn 0.008 noise 0.015
+   vpregrasp  n47    diff -0.304[-0.460,-0.168] better 0.006 worse 0.382 same 0.612 | 1v1 up 0.006 dn 0.310 noise 0.015
+-- all/all/unweighted n 110 tasks 30
+   cont_rate 0.823[0.715,0.915] any 0.836[0.726,0.932] disagree 0.027[0.008,0.057] | best gain cross 0.014[-0.003,0.041] naive 0.045
+-- all/stall n 6 tasks 5
+   cont_rate 0.000[0.000,0.000] any 0.000[0.000,0.000] disagree 0.000[0.000,0.000] | best gain cross 0.000[0.000,0.000] naive 0.083
+   ANY(avg)   n6     diff 0.017[0.000,0.060] better 0.033 worse 0.000 same 0.967 | 1v1 up 0.017 dn 0.000 noise 0.000
+   retry      n6     diff 0.083[0.000,0.300] better 0.167 worse 0.000 same 0.833 | 1v1 up 0.083 dn 0.000 noise 0.000
+   rephrase   n6     diff 0.000[0.000,0.000] better 0.000 worse 0.000 same 1.000 | 1v1 up 0.000 dn 0.000 noise 0.000
+   subgoal    n6     diff 0.000[0.000,0.000] better 0.000 worse 0.000 same 1.000 | 1v1 up 0.000 dn 0.000 noise 0.000
+   vpregrasp  n4     diff 0.000[0.000,0.000] better 0.000 worse 0.000 same 1.000 | 1v1 up 0.000 dn 0.000 noise 0.000
+-- all/stall/unweighted n 6 tasks 5
+   cont_rate 0.000[0.000,0.000] any 0.000[0.000,0.000] disagree 0.000[0.000,0.000] | best gain cross 0.000[0.000,0.000] naive 0.083
+-- all/grid n 104 tasks 29
+   cont_rate 0.936[0.887,0.973] any 0.952[0.902,0.986] disagree 0.031[0.000,0.068] | best gain cross 0.009[-0.003,0.029] naive 0.035
+   ANY(avg)   n104   diff -0.072[-0.104,-0.041] better 0.037 worse 0.108 same 0.856 | 1v1 up 0.021 dn 0.092 noise 0.015
+   retry      n104   diff -0.309[-0.453,-0.176] better 0.024 worse 0.352 same 0.625 | 1v1 up 0.012 dn 0.321 noise 0.015
+   rephrase   n104   diff 0.010[-0.016,0.038] better 0.041 worse 0.021 same 0.938 | 1v1 up 0.026 dn 0.015 noise 0.015
+   subgoal    n104   diff 0.013[-0.005,0.034] better 0.041 worse 0.015 same 0.943 | 1v1 up 0.021 dn 0.008 noise 0.015
+   vpregrasp  n43    diff -0.312[-0.477,-0.179] better 0.007 worse 0.392 same 0.601 | 1v1 up 0.007 dn 0.319 noise 0.015
+-- all/grid/unweighted n 104 tasks 29
+   cont_rate 0.870[0.777,0.947] any 0.885[0.791,0.961] disagree 0.029[0.000,0.067] | best gain cross 0.015[-0.003,0.041] naive 0.043
+-- train/all n 75 tasks 28
+   cont_rate 0.921[0.860,0.966] any 0.936[0.876,0.980] disagree 0.030[0.000,0.079] | best gain cross 0.004[0.000,0.014] naive 0.031
+   ANY(avg)   n75    diff -0.069[-0.112,-0.024] better 0.043 worse 0.106 same 0.851 | 1v1 up 0.022 dn 0.091 noise 0.015
+   retry      n75    diff -0.298[-0.464,-0.146] better 0.038 worse 0.347 same 0.614 | 1v1 up 0.019 dn 0.317 noise 0.015
+   rephrase   n75    diff 0.015[-0.009,0.046] better 0.045 worse 0.015 same 0.940 | 1v1 up 0.023 dn 0.008 noise 0.015
+   subgoal    n75    diff 0.015[-0.009,0.047] better 0.045 worse 0.015 same 0.940 | 1v1 up 0.023 dn 0.008 noise 0.015
+   vpregrasp  n33    diff -0.332[-0.535,-0.144] better 0.009 worse 0.409 same 0.582 | 1v1 up 0.009 dn 0.341 noise 0.015
+-- train/stall n 5 tasks 4
+   cont_rate 0.000[0.000,0.000] any 0.000[0.000,0.000] disagree 0.000[0.000,0.000] | best gain cross 0.000[0.000,0.000] naive 0.100
+   ANY(avg)   n5     diff 0.020[0.000,0.075] better 0.040 worse 0.000 same 0.960 | 1v1 up 0.020 dn 0.000 noise 0.000
+   retry      n5     diff 0.100[0.000,0.375] better 0.200 worse 0.000 same 0.800 | 1v1 up 0.100 dn 0.000 noise 0.000
+   rephrase   n5     diff 0.000[0.000,0.000] better 0.000 worse 0.000 same 1.000 | 1v1 up 0.000 dn 0.000 noise 0.000
+   subgoal    n5     diff 0.000[0.000,0.000] better 0.000 worse 0.000 same 1.000 | 1v1 up 0.000 dn 0.000 noise 0.000
+   vpregrasp  n3     diff 0.000[0.000,0.000] better 0.000 worse 0.000 same 1.000 | 1v1 up 0.000 dn 0.000 noise 0.000
+-- train/grid n 70 tasks 27
+   cont_rate 0.940[0.882,0.982] any 0.956[0.901,0.992] disagree 0.031[0.000,0.076] | best gain cross 0.004[0.000,0.014] naive 0.029
+   ANY(avg)   n70    diff -0.071[-0.115,-0.025] better 0.043 worse 0.108 same 0.849 | 1v1 up 0.022 dn 0.092 noise 0.015
+   retry      n70    diff -0.306[-0.480,-0.148] better 0.035 worse 0.354 same 0.611 | 1v1 up 0.018 dn 0.324 noise 0.015
+   rephrase   n70    diff 0.015[-0.008,0.048] better 0.046 worse 0.015 same 0.938 | 1v1 up 0.023 dn 0.008 noise 0.015
+   subgoal    n70    diff 0.015[-0.009,0.048] better 0.046 worse 0.015 same 0.938 | 1v1 up 0.023 dn 0.008 noise 0.015
+   vpregrasp  n30    diff -0.341[-0.545,-0.152] better 0.009 worse 0.420 same 0.570 | 1v1 up 0.009 dn 0.350 noise 0.015
+-- val/all n 35 tasks 19
+   cont_rate 0.920[0.833,0.985] any 0.935[0.850,1.000] disagree 0.031[0.000,0.101] | best gain cross 0.018[-0.015,0.079] naive 0.047
+   ANY(avg)   n35    diff -0.073[-0.107,-0.028] better 0.025 worse 0.105 same 0.870 | 1v1 up 0.019 dn 0.091 noise 0.016
+   retry      n35    diff -0.312[-0.469,-0.159] better 0.000 worse 0.343 same 0.657 | 1v1 up 0.000 dn 0.312 noise 0.016
+   rephrase   n35    diff 0.000[-0.045,0.052] better 0.031 worse 0.031 same 0.938 | 1v1 up 0.031 dn 0.031 noise 0.016
+   subgoal    n35    diff 0.008[-0.015,0.036] better 0.031 worse 0.016 same 0.953 | 1v1 up 0.016 dn 0.008 noise 0.016
+   vpregrasp  n14    diff -0.239[-0.400,-0.071] better 0.000 worse 0.319 same 0.681 | 1v1 up 0.000 dn 0.239 noise 0.016
+-- val/stall n 1 tasks 1
+   cont_rate 0.000[0.000,0.000] any 0.000[0.000,0.000] disagree 0.000[0.000,0.000] | best gain cross 0.000[0.000,0.000] naive 0.000
+   ANY(avg)   n1     diff 0.000[0.000,0.000] better 0.000 worse 0.000 same 1.000 | 1v1 up 0.000 dn 0.000 noise 0.000
+   retry      n1     diff 0.000[0.000,0.000] better 0.000 worse 0.000 same 1.000 | 1v1 up 0.000 dn 0.000 noise 0.000
+   rephrase   n1     diff 0.000[0.000,0.000] better 0.000 worse 0.000 same 1.000 | 1v1 up 0.000 dn 0.000 noise 0.000
+   subgoal    n1     diff 0.000[0.000,0.000] better 0.000 worse 0.000 same 1.000 | 1v1 up 0.000 dn 0.000 noise 0.000
+   vpregrasp  n1     diff 0.000[0.000,0.000] better 0.000 worse 0.000 same 1.000 | 1v1 up 0.000 dn 0.000 noise 0.000
+-- val/grid n 34 tasks 19
+   cont_rate 0.927[0.844,0.991] any 0.943[0.860,1.000] disagree 0.031[0.000,0.102] | best gain cross 0.018[-0.015,0.081] naive 0.047
+   ANY(avg)   n34    diff -0.073[-0.109,-0.028] better 0.025 worse 0.106 same 0.869 | 1v1 up 0.019 dn 0.092 noise 0.016
+   retry      n34    diff -0.314[-0.474,-0.160] better 0.000 worse 0.346 same 0.654 | 1v1 up 0.000 dn 0.314 noise 0.016
+   rephrase   n34    diff 0.000[-0.046,0.052] better 0.031 worse 0.031 same 0.937 | 1v1 up 0.031 dn 0.031 noise 0.016
+   subgoal    n34    diff 0.008[-0.015,0.037] better 0.031 worse 0.016 same 0.953 | 1v1 up 0.016 dn 0.008 noise 0.016
+   vpregrasp  n13    diff -0.244[-0.414,-0.076] better 0.000 worse 0.326 same 0.674 | 1v1 up 0.000 dn 0.244 noise 0.016

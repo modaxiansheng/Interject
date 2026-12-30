@@ -1,0 +1,24 @@
+# Metadata, and settings of the tests.  The code is run from the repository through scripts/; it is not an importable package.
+[project]
+name = "interject"
+version = "0.1.0"
+description = "Code of the paper 'Interject: Measuring the Value of Interrupting a Robot Policy'"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "The Interject Authors" }]
+dependencies = ["numpy", "pillow"]
+
+[project.optional-dependencies]
+tests = ["pytest"]
+analysis = ["scipy"]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,42 @@
+{
+ "move_stapler_pad": {
+  "net": -1,
+  "n": 200
+ },
+ "open_microwave": {
+  "net": 18,
+  "n": 200
+ },
+ "place_a2b_left": {
+  "net": 6,
+  "n": 200
+ },
+ "place_a2b_right": {
+  "net": 4,
+  "n": 200
+ },
+ "place_burger_fries": {
+  "net": 0,
+  "n": 200
+ },
+ "place_empty_cup": {
+  "net": 0,
+  "n": 200
+ },
+ "place_mouse_pad": {
+  "net": 1,
+  "n": 200
+ },
+ "place_phone_stand": {
+  "net": 0,
+  "n": 200
+ },
+ "put_bottles_dustbin": {
+  "net": 1,
+  "n": 200
+ },
+ "put_object_cabinet": {
+  "net": 0,
+  "n": 200
+ }
+}

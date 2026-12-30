@@ -1,0 +1,1 @@
+clean.move_stapler_pad,clean.place_fan,clean.place_mouse_pad,clean.stamp_seal,rand.move_stapler_pad,rand.place_fan,rand.place_mouse_pad,rand.place_phone_stand,rand.put_object_cabinet,rand.stack_blocks_three,rand.stamp_seal

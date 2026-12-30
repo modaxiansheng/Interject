@@ -1,0 +1,125 @@
+{
+ "LP": {
+  "pregrasp": {
+   "gain": [
+    9.0,
+    4.7,
+    13.6
+   ],
+   "effect_on_likely_success": [
+    -38.3,
+    -45.2,
+    -31.9
+   ],
+   "precision": [
+    81.0,
+    72.0,
+    90.0
+   ]
+  },
+  "rephrase": {
+   "gain": [
+    0.6,
+    -0.6,
+    1.7
+   ],
+   "effect_on_likely_success": [
+    -0.4,
+    -1.8,
+    0.8
+   ],
+   "precision": [
+    38.0,
+    0.0,
+    100.0
+   ]
+  },
+  "retry": {
+   "gain": [
+    0.5,
+    -1.4,
+    2.4
+   ],
+   "effect_on_likely_success": [
+    -41.8,
+    -50.6,
+    -31.9
+   ],
+   "precision": [
+    99.0,
+    94.0,
+    100.0
+   ]
+  },
+  "subgoal": {
+   "gain": [
+    1.1,
+    0.0,
+    2.2
+   ],
+   "effect_on_likely_success": [
+    -4.0,
+    -6.9,
+    -1.2
+   ],
+   "precision": [
+    79.0,
+    54.0,
+    100.0
+   ]
+  }
+ },
+ "RC": {
+  "rephrase": {
+   "gain": [
+    2.9,
+    -0.9,
+    6.7
+   ],
+   "effect_on_likely_success": [
+    -5.1,
+    -9.3,
+    -1.1
+   ],
+   "precision": [
+    64.0,
+    32.0,
+    100.0
+   ]
+  },
+  "retry": {
+   "gain": [
+    2.1,
+    -2.3,
+    6.6
+   ],
+   "effect_on_likely_success": [
+    -29.2,
+    -38.4,
+    -20.9
+   ],
+   "precision": [
+    93.0,
+    81.0,
+    100.0
+   ]
+  },
+  "subgoal": {
+   "gain": [
+    1.0,
+    -3.6,
+    5.1
+   ],
+   "effect_on_likely_success": [
+    -14.6,
+    -19.8,
+    -9.9
+   ],
+   "precision": [
+    94.0,
+    74.0,
+    100.0
+   ]
+  }
+ }
+}

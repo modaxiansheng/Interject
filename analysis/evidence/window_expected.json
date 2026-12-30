@@ -1,0 +1,119 @@
+{
+  "counts": {
+    "rollouts": 1841,
+    "flags": 204,
+    "no_candidates": 302,
+    "ordinary_queries": 2605,
+    "reserve_queries": 2424,
+    "ordinary_screens": 3875,
+    "reserve_screens": 4766,
+    "more_queries": 0,
+    "fewer_queries": 181,
+    "extra_screens": 891,
+    "first_matched": 174,
+    "all_stalled_branches": 392
+  },
+  "no_flag": {
+    "trajectories": 1637,
+    "plain_success": 1612
+  },
+  "early": {
+    "trajectories": 146,
+    "tasks": 24,
+    "plain_success": 9,
+    "plain_failure": 137,
+    "with_branches": 117,
+    "matched_tasks": 24,
+    "matched_plain_success": 4,
+    "quota_omitted": 26,
+    "abandoned": 3,
+    "branch_counts": [
+      11,
+      42,
+      234
+    ],
+    "task_signs": [
+      9,
+      12,
+      3
+    ],
+    "quota": {
+      "weight": 141.0,
+      "continue_pct": 6.028368794326241,
+      "reset_pct": 20.390070921985817,
+      "change": 14.361702127659576
+    },
+    "uniform": {
+      "weight": 117,
+      "continue_pct": 4.700854700854701,
+      "reset_pct": 17.94871794871795,
+      "change": 13.247863247863247
+    }
+  },
+  "extra": {
+    "trajectories": 58,
+    "tasks": 12,
+    "plain_success": 1,
+    "plain_failure": 57,
+    "with_branches": 57,
+    "matched_tasks": 12,
+    "matched_plain_success": 0,
+    "quota_omitted": 1,
+    "abandoned": 0,
+    "branch_counts": [
+      3,
+      12,
+      114
+    ],
+    "task_signs": [
+      4,
+      7,
+      1
+    ],
+    "quota": {
+      "weight": 57,
+      "continue_pct": 2.6315789473684212,
+      "reset_pct": 10.526315789473685,
+      "change": 7.894736842105264
+    },
+    "uniform": {
+      "weight": 57,
+      "continue_pct": 2.6315789473684212,
+      "reset_pct": 10.526315789473685,
+      "change": 7.894736842105264
+    }
+  },
+  "all_first": {
+    "trajectories": 204,
+    "tasks": 31,
+    "plain_success": 10,
+    "plain_failure": 194,
+    "with_branches": 174,
+    "matched_tasks": 31,
+    "matched_plain_success": 4,
+    "quota_omitted": 27,
+    "abandoned": 3,
+    "branch_counts": [
+      14,
+      54,
+      348
+    ],
+    "task_signs": [
+      12,
+      16,
+      3
+    ],
+    "quota": {
+      "weight": 198.0,
+      "continue_pct": 5.05050505050505,
+      "reset_pct": 17.550505050505052,
+      "change": 12.500000000000002
+    },
+    "uniform": {
+      "weight": 174,
+      "continue_pct": 4.022988505747127,
+      "reset_pct": 15.517241379310345,
+      "change": 11.49425287356322
+    }
+  }
+}

@@ -1,0 +1,357 @@
+{
+  "both": {
+    "active_tasks": 8,
+    "contrasts": {
+      "reach-plain": {
+        "forecast": {
+          "27.9": {
+            "error": {
+              "hi": 0.13986120482854814,
+              "lo": -4.366561204828548,
+              "pp": -2.1133499999999996
+            },
+            "predicted": 2.41335
+          },
+          "46.6": {
+            "error": {
+              "hi": -0.661258172426284,
+              "lo": -6.800541827573717,
+              "pp": -3.7309000000000005
+            },
+            "predicted": 4.0309
+          }
+        },
+        "gains": 21,
+        "hi": 2.0211565782209533,
+        "idle_gains": 0,
+        "idle_losses": 0,
+        "lo": -1.4211565782209532,
+        "losses": 15,
+        "pp": 0.30000000000000004
+      },
+      "reach-rule": {
+        "gains": 22,
+        "hi": 2.2351269406625223,
+        "idle_gains": 0,
+        "idle_losses": 0,
+        "lo": -5.035126940662522,
+        "losses": 50,
+        "pp": -1.4
+      },
+      "rule-plain": {
+        "forecast": {
+          "15.2": {
+            "error": {
+              "hi": 0.18000023843525004,
+              "lo": -1.99360023843525,
+              "pp": -0.9067999999999999
+            },
+            "predicted": 2.6067999999999993
+          }
+        },
+        "gains": 49,
+        "hi": 3.807303247070485,
+        "idle_gains": 0,
+        "idle_losses": 0,
+        "lo": -0.4073032470704854,
+        "losses": 15,
+        "pp": 1.7
+      }
+    },
+    "executed": 173,
+    "go": 173,
+    "n": 2000,
+    "phrase": 343,
+    "reset": 343,
+    "stall": 343,
+    "success": {
+      "plain": 1642,
+      "reach": 1648,
+      "rule": 1676
+    }
+  },
+  "clean": {
+    "active_tasks": 8,
+    "contrasts": {
+      "reach-plain": {
+        "forecast": {
+          "27.9": {
+            "error": {
+              "hi": 0.6816355622219357,
+              "lo": -6.1268355622219355,
+              "pp": -2.7226
+            },
+            "predicted": 2.6226
+          },
+          "46.6": {
+            "error": {
+              "hi": 0.03815773616448315,
+              "lo": -8.998957736164485,
+              "pp": -4.4804
+            },
+            "predicted": 4.3804
+          }
+        },
+        "gains": 8,
+        "hi": 2.04474557372528,
+        "idle_gains": 0,
+        "idle_losses": 0,
+        "lo": -2.24474557372528,
+        "losses": 9,
+        "pp": -0.1
+      },
+      "reach-rule": {
+        "gains": 6,
+        "hi": 2.371821553626666,
+        "idle_gains": 0,
+        "idle_losses": 0,
+        "lo": -6.771821553626666,
+        "losses": 28,
+        "pp": -2.2
+      },
+      "rule-plain": {
+        "forecast": {
+          "15.2": {
+            "error": {
+              "hi": 0.5967036063662482,
+              "lo": -1.2607036063662478,
+              "pp": -0.33199999999999985
+            },
+            "predicted": 2.432
+          }
+        },
+        "gains": 25,
+        "hi": 4.721891223692655,
+        "idle_gains": 0,
+        "idle_losses": 0,
+        "lo": -0.5218912236926547,
+        "losses": 4,
+        "pp": 2.1
+      }
+    },
+    "executed": 94,
+    "go": 94,
+    "n": 1000,
+    "phrase": 160,
+    "reset": 160,
+    "stall": 160,
+    "success": {
+      "plain": 837,
+      "reach": 836,
+      "rule": 858
+    }
+  },
+  "rand": {
+    "active_tasks": 8,
+    "contrasts": {
+      "reach-plain": {
+        "forecast": {
+          "27.9": {
+            "error": {
+              "hi": -0.16834015803883706,
+              "lo": -2.8398598419611627,
+              "pp": -1.5041
+            },
+            "predicted": 2.2041
+          },
+          "46.6": {
+            "error": {
+              "hi": -0.8231676957365837,
+              "lo": -5.139632304263416,
+              "pp": -2.9814
+            },
+            "predicted": 3.6814
+          }
+        },
+        "gains": 13,
+        "hi": 2.092447112448148,
+        "idle_gains": 0,
+        "idle_losses": 0,
+        "lo": -0.6924471124481482,
+        "losses": 6,
+        "pp": 0.7
+      },
+      "reach-rule": {
+        "gains": 16,
+        "hi": 2.304814942077973,
+        "idle_gains": 0,
+        "idle_losses": 0,
+        "lo": -3.504814942077973,
+        "losses": 22,
+        "pp": -0.6
+      },
+      "rule-plain": {
+        "forecast": {
+          "15.2": {
+            "error": {
+              "hi": 0.08540327519105051,
+              "lo": -3.0486032751910503,
+              "pp": -1.4815999999999998
+            },
+            "predicted": 2.7815999999999996
+          }
+        },
+        "gains": 24,
+        "hi": 3.0211565782209533,
+        "idle_gains": 0,
+        "idle_losses": 0,
+        "lo": -0.4211565782209532,
+        "losses": 11,
+        "pp": 1.3
+      }
+    },
+    "executed": 79,
+    "go": 79,
+    "n": 1000,
+    "phrase": 183,
+    "reset": 183,
+    "stall": 183,
+    "success": {
+      "plain": 805,
+      "reach": 812,
+      "rule": 818
+    }
+  },
+  "tasks": {
+    "move_stapler_pad": {
+      "active_tasks": 1,
+      "executed": 48,
+      "go": 48,
+      "n": 200,
+      "phrase": 63,
+      "reset": 63,
+      "stall": 63,
+      "success": {
+        "plain": 134,
+        "reach": 141,
+        "rule": 134
+      }
+    },
+    "open_microwave": {
+      "active_tasks": 1,
+      "executed": 35,
+      "go": 35,
+      "n": 200,
+      "phrase": 129,
+      "reset": 129,
+      "stall": 129,
+      "success": {
+        "plain": 103,
+        "reach": 92,
+        "rule": 122
+      }
+    },
+    "place_a2b_left": {
+      "active_tasks": 1,
+      "executed": 27,
+      "go": 27,
+      "n": 200,
+      "phrase": 29,
+      "reset": 29,
+      "stall": 29,
+      "success": {
+        "plain": 165,
+        "reach": 169,
+        "rule": 170
+      }
+    },
+    "place_a2b_right": {
+      "active_tasks": 1,
+      "executed": 23,
+      "go": 23,
+      "n": 200,
+      "phrase": 30,
+      "reset": 30,
+      "stall": 30,
+      "success": {
+        "plain": 161,
+        "reach": 162,
+        "rule": 166
+      }
+    },
+    "place_burger_fries": {
+      "active_tasks": 0,
+      "executed": 0,
+      "go": 0,
+      "n": 200,
+      "phrase": 0,
+      "reset": 0,
+      "stall": 0,
+      "success": {
+        "plain": 196,
+        "reach": 196,
+        "rule": 196
+      }
+    },
+    "place_empty_cup": {
+      "active_tasks": 0,
+      "executed": 0,
+      "go": 0,
+      "n": 200,
+      "phrase": 3,
+      "reset": 3,
+      "stall": 3,
+      "success": {
+        "plain": 197,
+        "reach": 197,
+        "rule": 197
+      }
+    },
+    "place_mouse_pad": {
+      "active_tasks": 1,
+      "executed": 17,
+      "go": 17,
+      "n": 200,
+      "phrase": 23,
+      "reset": 23,
+      "stall": 23,
+      "success": {
+        "plain": 174,
+        "reach": 179,
+        "rule": 174
+      }
+    },
+    "place_phone_stand": {
+      "active_tasks": 1,
+      "executed": 3,
+      "go": 3,
+      "n": 200,
+      "phrase": 8,
+      "reset": 8,
+      "stall": 8,
+      "success": {
+        "plain": 190,
+        "reach": 190,
+        "rule": 190
+      }
+    },
+    "put_bottles_dustbin": {
+      "active_tasks": 1,
+      "executed": 4,
+      "go": 4,
+      "n": 200,
+      "phrase": 26,
+      "reset": 26,
+      "stall": 26,
+      "success": {
+        "plain": 154,
+        "reach": 154,
+        "rule": 155
+      }
+    },
+    "put_object_cabinet": {
+      "active_tasks": 1,
+      "executed": 16,
+      "go": 16,
+      "n": 200,
+      "phrase": 32,
+      "reset": 32,
+      "stall": 32,
+      "success": {
+        "plain": 168,
+        "reach": 168,
+        "rule": 172
+      }
+    }
+  }
+}

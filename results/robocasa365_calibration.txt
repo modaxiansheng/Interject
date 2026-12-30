@@ -1,0 +1,19 @@
+# RoboCasa365: calibration of the threshold tau, 2026-12-25.  Printed output of robocasa365/train/calibrate.sh, one run per version; the decision fields of cal.json follow each output.
+# reward = trained supervisor (adapter minus base model); logp_reported_only = untrained model (base-model log-probabilities).  value, lo and always are fractions (0.011 = 1.1 points).
+# always = gain if the supervisor always takes its best action other than continue, at the first checkpoint.  tau inf = never interrupt = plain policy.
+
+##### image version (main version)
+BASE own success rate of the trunks 217 / 324 = 0.669753
+WEIGHTS {"trunks": 324, "success": 217, "never_at_a_checkpoint": {"trunks": 1, "weight": 0.0031}, "thinned_successes": {"trunks": 95, "weight": 0.0}, "branched_successes": {"trunks": 121, "weight": 0.6667}, "branched_failures": {"trunks": 107, "weight": 0.3302}, "trunks_with_abandoned_later_checkpoints": 36}
+UNIT task, 74 tasks, 456 states, outcome p2, bound simultaneous
+reward calib tau* inf value +0.0000 lo +0.0000 trunks acted on 0 in 0 tasks -> plain VLA
+reward {"tau": "inf", "lo": 0.0, "value": 0.0, "trunks_acted_on": 0, "units_acted_on": 0, "always": -0.03284103662891542, "bound": "simultaneous"}
+logp_reported_only {"tau": "inf", "lo": 0.0, "value": 0.0, "trunks_acted_on": 0, "units_acted_on": 0, "always": -0.12187531884501582, "bound": "simultaneous"}
+
+##### text version (no images)
+BASE own success rate of the trunks 217 / 324 = 0.669753
+WEIGHTS {"trunks": 324, "success": 217, "never_at_a_checkpoint": {"trunks": 1, "weight": 0.0031}, "thinned_successes": {"trunks": 95, "weight": 0.0}, "branched_successes": {"trunks": 121, "weight": 0.6667}, "branched_failures": {"trunks": 107, "weight": 0.3302}, "trunks_with_abandoned_later_checkpoints": 36}
+UNIT task, 74 tasks, 456 states, outcome p2, bound simultaneous
+reward calib tau* inf value +0.0000 lo +0.0000 trunks acted on 0 in 0 tasks -> plain VLA
+reward {"tau": "inf", "lo": 0.0, "value": 0.0, "trunks_acted_on": 0, "units_acted_on": 0, "always": 0.011019283746556474, "bound": "simultaneous"}
+logp_reported_only {"tau": "inf", "lo": 0.0, "value": 0.0, "trunks_acted_on": 0, "units_acted_on": 0, "always": -0.10931282522191611, "bound": "simultaneous"}

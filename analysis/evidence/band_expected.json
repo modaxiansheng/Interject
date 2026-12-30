@@ -1,0 +1,230 @@
+{
+ "image": {
+  "trained": {
+   "unit": {
+    "always": 0.01262900597501357,
+    "peak": 0.01262900597501357,
+    "correction": 0.041010320478001086,
+    "lower": -0.028381314502987517,
+    "tau": "inf",
+    "count": 0,
+    "value": 0.0,
+    "cuts": 916,
+    "tasks": 40,
+    "trunks": 1841,
+    "first": 478,
+    "redistributed": [
+     1061,
+     0,
+     0
+    ]
+   },
+   "pooled": {
+    "always": 0.0064364840301832016,
+    "peak": 0.0064364840301832016,
+    "correction": 0.032580401673286005,
+    "lower": -0.026143917643102803,
+    "tau": "inf",
+    "count": 0,
+    "value": 0.0,
+    "cuts": 916,
+    "tasks": 40,
+    "trunks": 1841,
+    "first": 478,
+    "redistributed": [
+     0,
+     0,
+     1061
+    ]
+   },
+   "equal": {
+    "always": 0.00998094485099568,
+    "peak": 0.00998094485099568,
+    "correction": 0.03452069050676283,
+    "lower": -0.02453974565576715,
+    "tau": "inf",
+    "count": 0,
+    "value": 0.0,
+    "cuts": 916,
+    "tasks": 40,
+    "trunks": 1841,
+    "first": 478,
+    "redistributed": [
+     1061,
+     0,
+     0
+    ]
+   }
+  },
+  "base": {
+   "unit": {
+    "always": -0.09329168929929389,
+    "peak": 0.007740358500814774,
+    "correction": 0.05323193916349811,
+    "lower": -0.045491580662683336,
+    "tau": "inf",
+    "count": 0,
+    "value": 0.0,
+    "cuts": 916,
+    "tasks": 40,
+    "trunks": 1841,
+    "first": 478,
+    "redistributed": [
+     1061,
+     0,
+     0
+    ]
+   },
+   "pooled": {
+    "always": -0.09569192350289561,
+    "peak": 0.007667463805432301,
+    "correction": 0.04753615929607214,
+    "lower": -0.03986869549063984,
+    "tau": "inf",
+    "count": 0,
+    "value": 0.0,
+    "cuts": 916,
+    "tasks": 40,
+    "trunks": 1841,
+    "first": 478,
+    "redistributed": [
+     0,
+     0,
+     1061
+    ]
+   },
+   "equal": {
+    "always": -0.09805912143785671,
+    "peak": 0.00698599813666822,
+    "correction": 0.052101027713598924,
+    "lower": -0.045115029576930706,
+    "tau": "inf",
+    "count": 0,
+    "value": 0.0,
+    "cuts": 916,
+    "tasks": 40,
+    "trunks": 1841,
+    "first": 478,
+    "redistributed": [
+     1061,
+     0,
+     0
+    ]
+   }
+  }
+ },
+ "text": {
+  "trained": {
+   "unit": {
+    "always": 0.011814231395980448,
+    "peak": 0.014258555133079847,
+    "correction": 0.022270505160239006,
+    "lower": -0.008011950027159159,
+    "tau": "inf",
+    "count": 0,
+    "value": 0.0,
+    "cuts": 916,
+    "tasks": 40,
+    "trunks": 1841,
+    "first": 478,
+    "redistributed": [
+     1061,
+     0,
+     0
+    ]
+   },
+   "pooled": {
+    "always": 0.004033310524348007,
+    "peak": 0.010893054076106762,
+    "correction": 0.020850234321173937,
+    "lower": -0.009957180245067174,
+    "tau": "inf",
+    "count": 0,
+    "value": 0.0,
+    "cuts": 916,
+    "tasks": 40,
+    "trunks": 1841,
+    "first": 478,
+    "redistributed": [
+     0,
+     0,
+     1061
+    ]
+   },
+   "equal": {
+    "always": 0.010632251329317808,
+    "peak": 0.01205409304002885,
+    "correction": 0.020790430302265156,
+    "lower": -0.008736337262236306,
+    "tau": "inf",
+    "count": 0,
+    "value": 0.0,
+    "cuts": 916,
+    "tasks": 40,
+    "trunks": 1841,
+    "first": 478,
+    "redistributed": [
+     1061,
+     0,
+     0
+    ]
+   }
+  },
+  "base": {
+   "unit": {
+    "always": -0.07346550787615426,
+    "peak": 0.0005431830526887561,
+    "correction": 0.049429657794676785,
+    "lower": -0.048886474741988026,
+    "tau": "inf",
+    "count": 0,
+    "value": 0.0,
+    "cuts": 916,
+    "tasks": 40,
+    "trunks": 1841,
+    "first": 478,
+    "redistributed": [
+     1061,
+     0,
+     0
+    ]
+   },
+   "pooled": {
+    "always": -0.0758857293349415,
+    "peak": 0.000600793376458775,
+    "correction": 0.043088995017294594,
+    "lower": -0.04248820164083582,
+    "tau": "inf",
+    "count": 0,
+    "value": 0.0,
+    "cuts": 916,
+    "tasks": 40,
+    "trunks": 1841,
+    "first": 478,
+    "redistributed": [
+     0,
+     0,
+     1061
+    ]
+   },
+   "equal": {
+    "always": -0.0763975582052592,
+    "peak": 0.0005,
+    "correction": 0.047049303941756555,
+    "lower": -0.046549303941756555,
+    "tau": "inf",
+    "count": 0,
+    "value": 0.0,
+    "cuts": 916,
+    "tasks": 40,
+    "trunks": 1841,
+    "first": 478,
+    "redistributed": [
+     1061,
+     0,
+     0
+    ]
+   }
+  }
+ }
+}

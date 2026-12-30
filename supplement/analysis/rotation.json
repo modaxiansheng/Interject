@@ -1,0 +1,583 @@
+{
+ "All tasks": {
+  "heldplain": {
+   "action_diff": 362,
+   "est": -2.44140625,
+   "flips_same_action": 36,
+   "hi": 1.3603904293103426,
+   "lo": -6.243202929310343,
+   "losses": 103,
+   "n": 2048,
+   "p": 0.1999149700517788,
+   "solved_a_if_diff": 172,
+   "solved_b_if_diff": 224,
+   "tasks": 32,
+   "wins": 53
+  },
+  "seenheld": {
+   "action_diff": 552,
+   "est": 6.396484375,
+   "flips_same_action": 40,
+   "hi": 10.185933352808851,
+   "lo": 2.6070353971911495,
+   "losses": 45,
+   "n": 2048,
+   "p": 0.0016705162940183521,
+   "solved_a_if_diff": 365,
+   "solved_b_if_diff": 240,
+   "tasks": 32,
+   "wins": 176
+  },
+  "seenplain": {
+   "action_diff": 318,
+   "est": 3.955078125,
+   "flips_same_action": 34,
+   "hi": 6.692470372223358,
+   "lo": 1.217685877776642,
+   "losses": 28,
+   "n": 2048,
+   "p": 0.006049879957964037,
+   "solved_a_if_diff": 175,
+   "solved_b_if_diff": 98,
+   "tasks": 32,
+   "wins": 109
+  }
+ },
+ "Group A": {
+  "heldplain": {
+   "action_diff": 96,
+   "est": -1.5625,
+   "flips_same_action": 15,
+   "hi": 3.224374908905741,
+   "lo": -6.349374908905741,
+   "losses": 22,
+   "n": 512,
+   "p": 0.46546010444227703,
+   "solved_a_if_diff": 37,
+   "solved_b_if_diff": 44,
+   "tasks": 8,
+   "wins": 14
+  },
+  "seenheld": {
+   "action_diff": 145,
+   "est": 2.34375,
+   "flips_same_action": 12,
+   "hi": 6.814651254123928,
+   "lo": -2.1271512541239277,
+   "losses": 14,
+   "n": 512,
+   "p": 0.25506974809553296,
+   "solved_a_if_diff": 86,
+   "solved_b_if_diff": 78,
+   "tasks": 8,
+   "wins": 26
+  },
+  "seenplain": {
+   "action_diff": 96,
+   "est": 0.78125,
+   "flips_same_action": 12,
+   "hi": 2.989270746197986,
+   "lo": -1.426770746197986,
+   "losses": 9,
+   "n": 512,
+   "p": 0.4304161722237402,
+   "solved_a_if_diff": 52,
+   "solved_b_if_diff": 50,
+   "tasks": 8,
+   "wins": 13
+  }
+ },
+ "Group B": {
+  "heldplain": {
+   "action_diff": 170,
+   "est": 0.9765625,
+   "flips_same_action": 7,
+   "hi": 10.497651906066906,
+   "lo": -8.544526906066906,
+   "losses": 27,
+   "n": 512,
+   "p": 0.8153180714600263,
+   "solved_a_if_diff": 96,
+   "solved_b_if_diff": 96,
+   "tasks": 8,
+   "wins": 32
+  },
+  "seenheld": {
+   "action_diff": 166,
+   "est": 6.0546875,
+   "flips_same_action": 13,
+   "hi": 12.62099743982332,
+   "lo": -0.5116224398233209,
+   "losses": 17,
+   "n": 512,
+   "p": 0.06560374927106077,
+   "solved_a_if_diff": 115,
+   "solved_b_if_diff": 81,
+   "tasks": 8,
+   "wins": 48
+  },
+  "seenplain": {
+   "action_diff": 68,
+   "est": 7.03125,
+   "flips_same_action": 11,
+   "hi": 15.322360551701385,
+   "lo": -1.2598605517013848,
+   "losses": 5,
+   "n": 512,
+   "p": 0.0849511521664476,
+   "solved_a_if_diff": 39,
+   "solved_b_if_diff": 4,
+   "tasks": 8,
+   "wins": 41
+  }
+ },
+ "Group C": {
+  "heldplain": {
+   "action_diff": 38,
+   "est": -1.953125,
+   "flips_same_action": 6,
+   "hi": 4.360038403386833,
+   "lo": -8.266288403386833,
+   "losses": 15,
+   "n": 512,
+   "p": 0.48820314158247347,
+   "solved_a_if_diff": 22,
+   "solved_b_if_diff": 34,
+   "tasks": 8,
+   "wins": 5
+  },
+  "seenheld": {
+   "action_diff": 72,
+   "est": 4.6875,
+   "flips_same_action": 5,
+   "hi": 12.860160028061717,
+   "lo": -3.485160028061717,
+   "losses": 6,
+   "n": 512,
+   "p": 0.21713746878803186,
+   "solved_a_if_diff": 54,
+   "solved_b_if_diff": 29,
+   "tasks": 8,
+   "wins": 30
+  },
+  "seenplain": {
+   "action_diff": 35,
+   "est": 2.734375,
+   "flips_same_action": 3,
+   "hi": 8.811448209076751,
+   "lo": -3.34269820907675,
+   "losses": 3,
+   "n": 512,
+   "p": 0.3226655817754254,
+   "solved_a_if_diff": 20,
+   "solved_b_if_diff": 7,
+   "tasks": 8,
+   "wins": 17
+  }
+ },
+ "Group D": {
+  "heldplain": {
+   "action_diff": 58,
+   "est": -7.2265625,
+   "flips_same_action": 8,
+   "hi": 5.513879840367855,
+   "lo": -19.967004840367856,
+   "losses": 39,
+   "n": 512,
+   "p": 0.2217222418918016,
+   "solved_a_if_diff": 17,
+   "solved_b_if_diff": 50,
+   "tasks": 8,
+   "wins": 2
+  },
+  "seenheld": {
+   "action_diff": 169,
+   "est": 12.5,
+   "flips_same_action": 10,
+   "hi": 25.412674473358038,
+   "lo": -0.41267447335803986,
+   "losses": 8,
+   "n": 512,
+   "p": 0.05588543473250727,
+   "solved_a_if_diff": 110,
+   "solved_b_if_diff": 52,
+   "tasks": 8,
+   "wins": 72
+  },
+  "seenplain": {
+   "action_diff": 119,
+   "est": 5.2734375,
+   "flips_same_action": 8,
+   "hi": 12.323129429931228,
+   "lo": -1.776254429931229,
+   "losses": 11,
+   "n": 512,
+   "p": 0.12024191914236139,
+   "solved_a_if_diff": 64,
+   "solved_b_if_diff": 37,
+   "tasks": 8,
+   "wins": 38
+  }
+ },
+ "Object attributes": {
+  "heldplain": {
+   "action_diff": 78,
+   "est": -4.296875,
+   "flips_same_action": 16,
+   "hi": 0.47251448825991993,
+   "lo": -9.06626448825992,
+   "losses": 31,
+   "n": 512,
+   "p": 0.07574534516284885,
+   "solved_a_if_diff": 54,
+   "solved_b_if_diff": 78,
+   "tasks": 32,
+   "wins": 9
+  },
+  "seenheld": {
+   "action_diff": 122,
+   "est": 4.1015625,
+   "flips_same_action": 17,
+   "hi": 8.911029350835449,
+   "lo": -0.7079043508354479,
+   "losses": 12,
+   "n": 512,
+   "p": 0.0919012972515439,
+   "solved_a_if_diff": 115,
+   "solved_b_if_diff": 99,
+   "tasks": 32,
+   "wins": 33
+  },
+  "seenplain": {
+   "action_diff": 57,
+   "est": -0.1953125,
+   "flips_same_action": 16,
+   "hi": 2.5186644948153707,
+   "lo": -2.9092894948153707,
+   "losses": 12,
+   "n": 512,
+   "p": 0.8842604349367227,
+   "solved_a_if_diff": 50,
+   "solved_b_if_diff": 57,
+   "tasks": 32,
+   "wins": 11
+  }
+ },
+ "Object positions": {
+  "heldplain": {
+   "action_diff": 117,
+   "est": -3.7109375,
+   "flips_same_action": 10,
+   "hi": 3.7485761487171008,
+   "lo": -11.1704511487171,
+   "losses": 35,
+   "n": 512,
+   "p": 0.31814506260766523,
+   "solved_a_if_diff": 31,
+   "solved_b_if_diff": 50,
+   "tasks": 32,
+   "wins": 16
+  },
+  "seenheld": {
+   "action_diff": 154,
+   "est": 10.546875,
+   "flips_same_action": 10,
+   "hi": 19.74805480710161,
+   "lo": 1.345695192898388,
+   "losses": 12,
+   "n": 512,
+   "p": 0.026027907862753934,
+   "solved_a_if_diff": 87,
+   "solved_b_if_diff": 33,
+   "tasks": 32,
+   "wins": 66
+  },
+  "seenplain": {
+   "action_diff": 92,
+   "est": 6.8359375,
+   "flips_same_action": 8,
+   "hi": 14.937533567809098,
+   "lo": -1.2656585678090977,
+   "losses": 7,
+   "n": 512,
+   "p": 0.09523815175680703,
+   "solved_a_if_diff": 45,
+   "solved_b_if_diff": 8,
+   "tasks": 32,
+   "wins": 42
+  }
+ },
+ "Rewording": {
+  "heldplain": {
+   "action_diff": 63,
+   "est": -3.90625,
+   "flips_same_action": 5,
+   "hi": 0.25072089708576595,
+   "lo": -8.063220897085767,
+   "losses": 23,
+   "n": 512,
+   "p": 0.06456033511037433,
+   "solved_a_if_diff": 41,
+   "solved_b_if_diff": 60,
+   "tasks": 32,
+   "wins": 3
+  },
+  "seenheld": {
+   "action_diff": 93,
+   "est": 3.125,
+   "flips_same_action": 7,
+   "hi": 7.521344917262799,
+   "lo": -1.271344917262799,
+   "losses": 8,
+   "n": 512,
+   "p": 0.15717836250567616,
+   "solved_a_if_diff": 86,
+   "solved_b_if_diff": 71,
+   "tasks": 32,
+   "wins": 24
+  },
+  "seenplain": {
+   "action_diff": 32,
+   "est": -0.78125,
+   "flips_same_action": 4,
+   "hi": 0.32711138303111564,
+   "lo": -1.8896113830311156,
+   "losses": 6,
+   "n": 512,
+   "p": 0.1605686338941247,
+   "solved_a_if_diff": 28,
+   "solved_b_if_diff": 32,
+   "tasks": 32,
+   "wins": 2
+  }
+ },
+ "Task change": {
+  "heldplain": {
+   "action_diff": 104,
+   "est": 2.1484375,
+   "flips_same_action": 5,
+   "hi": 8.058110499504597,
+   "lo": -3.761235499504596,
+   "losses": 14,
+   "n": 512,
+   "p": 0.46399692708324314,
+   "solved_a_if_diff": 46,
+   "solved_b_if_diff": 36,
+   "tasks": 32,
+   "wins": 25
+  },
+  "seenheld": {
+   "action_diff": 183,
+   "est": 7.8125,
+   "flips_same_action": 6,
+   "hi": 14.413223981857104,
+   "lo": 1.2117760181428965,
+   "losses": 13,
+   "n": 512,
+   "p": 0.021878262696342805,
+   "solved_a_if_diff": 77,
+   "solved_b_if_diff": 37,
+   "tasks": 32,
+   "wins": 53
+  },
+  "seenplain": {
+   "action_diff": 137,
+   "est": 9.9609375,
+   "flips_same_action": 6,
+   "hi": 18.37007027305718,
+   "lo": 1.5518047269428177,
+   "losses": 3,
+   "n": 512,
+   "p": 0.021780420430137292,
+   "solved_a_if_diff": 52,
+   "solved_b_if_diff": 1,
+   "tasks": 32,
+   "wins": 54
+  }
+ },
+ "\\quad without \\textsc{Object}": {
+  "heldplain": {
+   "action_diff": 203,
+   "est": -3.8411458333333335,
+   "flips_same_action": 36,
+   "hi": 0.43023439935874697,
+   "lo": -8.112526066025413,
+   "losses": 86,
+   "n": 1536,
+   "p": 0.07567946133980302,
+   "solved_a_if_diff": 87,
+   "solved_b_if_diff": 148,
+   "tasks": 24,
+   "wins": 27
+  },
+  "seenheld": {
+   "action_diff": 262,
+   "est": 5.989583333333333,
+   "flips_same_action": 40,
+   "hi": 10.657677859491393,
+   "lo": 1.321488807175272,
+   "losses": 27,
+   "n": 1536,
+   "p": 0.014171754983263188,
+   "solved_a_if_diff": 182,
+   "solved_b_if_diff": 96,
+   "tasks": 24,
+   "wins": 119
+  },
+  "seenplain": {
+   "action_diff": 75,
+   "est": 2.1484375,
+   "flips_same_action": 34,
+   "hi": 4.60800911817074,
+   "lo": -0.31113411817073944,
+   "losses": 18,
+   "n": 1536,
+   "p": 0.0838671023916617,
+   "solved_a_if_diff": 43,
+   "solved_b_if_diff": 14,
+   "tasks": 24,
+   "wins": 51
+  }
+ },
+ "omit": {
+  "A": {
+   "action_diff": 407,
+   "est": 7.747395833333333,
+   "flips_same_action": 28,
+   "hi": 12.609374819326682,
+   "lo": 2.885416847339984,
+   "losses": 31,
+   "n": 1536,
+   "p": 0.003157951448890501,
+   "solved_a_if_diff": 279,
+   "solved_b_if_diff": 162,
+   "tasks": 24,
+   "wins": 150
+  },
+  "B": {
+   "action_diff": 386,
+   "est": 6.510416666666667,
+   "flips_same_action": 27,
+   "hi": 11.326192094198476,
+   "lo": 1.6946412391348575,
+   "losses": 28,
+   "n": 1536,
+   "p": 0.010249656406938278,
+   "solved_a_if_diff": 250,
+   "solved_b_if_diff": 159,
+   "tasks": 24,
+   "wins": 128
+  },
+  "C": {
+   "action_diff": 480,
+   "est": 6.966145833333333,
+   "flips_same_action": 35,
+   "hi": 11.5619666952872,
+   "lo": 2.370324971379466,
+   "losses": 39,
+   "n": 1536,
+   "p": 0.0046388608732625,
+   "solved_a_if_diff": 311,
+   "solved_b_if_diff": 211,
+   "tasks": 24,
+   "wins": 146
+  },
+  "D": {
+   "action_diff": 383,
+   "est": 4.361979166666667,
+   "flips_same_action": 30,
+   "hi": 7.605825140219757,
+   "lo": 1.1181331931135765,
+   "losses": 37,
+   "n": 1536,
+   "p": 0.010606005225365601,
+   "solved_a_if_diff": 255,
+   "solved_b_if_diff": 188,
+   "tasks": 24,
+   "wins": 104
+  }
+ },
+ "tasks": {
+  "down": 9,
+  "same": 6,
+  "up": 17,
+  "without_largest": {
+   "est": 5.292338709677419,
+   "hi": 8.444299538760475,
+   "lo": 2.140377880594363,
+   "p": 0.0017816198602906438,
+   "tasks": 31
+  }
+ },
+ "where": {
+  "all": 61.03515625,
+  "gap": [
+   31.06084297578095,
+   11.370499721355351,
+   53.11338623324925
+  ],
+  "held": {
+   "acts": 362,
+   "alone": [
+    61.87845303867403,
+    46.87467311715481,
+    76.50651903388197
+   ],
+   "broken": [
+    86,
+    224
+   ],
+   "cell": [
+    63.0755064456722,
+    48.405617809651886,
+    77.57786142949827
+   ],
+   "idle": [
+    19,
+    17
+   ],
+   "mixed": 74,
+   "rescued": [
+    34,
+    138
+   ],
+   "within": [
+    -1.1970534069981689,
+    -3.7634507796690873,
+    0.5005075498033377
+   ]
+  },
+  "mixed_cells": 34,
+  "seen": {
+   "acts": 318,
+   "alone": [
+    30.81761006289308,
+    15.094200066986714,
+    42.016875153970375
+   ],
+   "broken": [
+    13,
+    98
+   ],
+   "cell": [
+    31.19496855345912,
+    15.24616977225673,
+    42.582289297636606
+   ],
+   "idle": [
+    19,
+    15
+   ],
+   "mixed": 40,
+   "rescued": [
+    90,
+    220
+   ],
+   "within": [
+    -0.37735849056603865,
+    -1.5625,
+    0.5537132634807066
+   ]
+  }
+ }
+}

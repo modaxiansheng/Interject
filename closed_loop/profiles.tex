@@ -1,0 +1,387 @@
+\clearpage
+\subsection{Which outcomes change?}
+\label{app:pairedchanges}
+\begin{figure}[!ht]
+\centering\small
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.11}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llrcrr@{}}
+\ijRule
+Benchmark & Controller & Lost & \textcolor{ijred}{\textbf{Success to failure}}\qquad\textcolor{ijbase}{\textbf{Failure to success}} & Gained & Net\\
+\ijLine
+LIBERO-PRO & Stall rule & 41 & \makebox[114pt][r]{\textcolor{ijred}{\rule{60.95pt}{7pt}}}\textcolor{black}{\rule{.45pt}{8pt}}\makebox[114pt][l]{\textcolor{ijbase}{\rule{20.81pt}{7pt}}} & 14 & $-27$\\
+ & Task lookup & 21 & \makebox[114pt][r]{\textcolor{ijred}{\rule{31.22pt}{7pt}}}\textcolor{black}{\rule{.45pt}{8pt}}\makebox[114pt][l]{\textcolor{ijbase}{\rule{87.70pt}{7pt}}} & 59 & $+38$\\
+ & History gate & 31 & \makebox[114pt][r]{\textcolor{ijred}{\rule{46.08pt}{7pt}}}\textcolor{black}{\rule{.45pt}{8pt}}\makebox[114pt][l]{\textcolor{ijbase}{\rule{110.00pt}{7pt}}} & 74 & $+43$\\
+ & \textbf{Visual gate} & 22 & \makebox[114pt][r]{\textcolor{ijred}{\rule{32.70pt}{7pt}}}\textcolor{black}{\rule{.45pt}{8pt}}\makebox[114pt][l]{\textcolor{ijbase}{\rule{102.57pt}{7pt}}} & 69 & $+47$\\
+\ijLine
+RoboCasa365 & Stall rule & 31 & \makebox[114pt][r]{\textcolor{ijred}{\rule{46.08pt}{7pt}}}\textcolor{black}{\rule{.45pt}{8pt}}\makebox[114pt][l]{\textcolor{ijbase}{\rule{37.16pt}{7pt}}} & 25 & $-6$\\
+ & Task lookup & 11 & \makebox[114pt][r]{\textcolor{ijred}{\rule{16.35pt}{7pt}}}\textcolor{black}{\rule{.45pt}{8pt}}\makebox[114pt][l]{\textcolor{ijbase}{\rule{13.38pt}{7pt}}} & 9 & $-2$\\
+ & History gate & 13 & \makebox[114pt][r]{\textcolor{ijred}{\rule{19.32pt}{7pt}}}\textcolor{black}{\rule{.45pt}{8pt}}\makebox[114pt][l]{\textcolor{ijbase}{\rule{23.78pt}{7pt}}} & 16 & $+3$\\
+ & \textbf{Visual gate} & 14 & \makebox[114pt][r]{\textcolor{ijred}{\rule{20.81pt}{7pt}}}\textcolor{black}{\rule{.45pt}{8pt}}\makebox[114pt][l]{\textcolor{ijbase}{\rule{31.22pt}{7pt}}} & 21 & $+7$\\
+\ijLine
+RoboTwin 2.0 & Stall rule & 2 & \makebox[114pt][r]{\textcolor{ijred}{\rule{2.97pt}{7pt}}}\textcolor{black}{\rule{.45pt}{8pt}}\makebox[114pt][l]{\textcolor{ijbase}{\rule{14.86pt}{7pt}}} & 10 & $+8$\\
+ & Task lookup & 2 & \makebox[114pt][r]{\textcolor{ijred}{\rule{2.97pt}{7pt}}}\textcolor{black}{\rule{.45pt}{8pt}}\makebox[114pt][l]{\textcolor{ijbase}{\rule{13.38pt}{7pt}}} & 9 & $+7$\\
+ & History gate & 4 & \makebox[114pt][r]{\textcolor{ijred}{\rule{5.95pt}{7pt}}}\textcolor{black}{\rule{.45pt}{8pt}}\makebox[114pt][l]{\textcolor{ijbase}{\rule{23.78pt}{7pt}}} & 16 & $+12$\\
+ & \textbf{Visual gate} & 3 & \makebox[114pt][r]{\textcolor{ijred}{\rule{4.46pt}{7pt}}}\textcolor{black}{\rule{.45pt}{8pt}}\makebox[114pt][l]{\textcolor{ijbase}{\rule{14.86pt}{7pt}}} & 10 & $+7$\\
+\ijRule
+\end{tabular*}
+\caption{\textbf{What the net change hides.} Each bar counts outcome flips relative to the same VLA. The two sides use one common scale in episodes. The difference between the right and left bars gives the change in the number of successful starts.}
+\label{fig:liveflips}
+\end{figure}
+\begin{table}[!ht]
+\caption{\textbf{Did the controller actually change the action?} The four outcome columns distinguish paired changes with and without an executed action. A call to the visual gate can end in a decision to continue. The last column counts tasks with higher, tied or lower success than the VLA, with ties defined by equal counts.}
+\label{tab:liveflip}
+\centering\small
+\renewcommand{\arraystretch}{1.13}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llrr|rr|rr|c@{}}
+\ijRule
+& & \multicolumn{2}{c|}{Decisions} & \multicolumn{2}{c|}{Acted} & \multicolumn{2}{c|}{No action} & Tasks\\
+Benchmark & Controller & Checks & Act & Gain & Loss & Gain & Loss & $+\,/\,=\,/-$\\
+\ijLine
+LIBERO-PRO & Stall rule & 1858 & 352 & 9 & 35 & 5 & 6 & 6 / 15 / 19\\
+ & Task lookup & 1772 & 164 & 48 & 6 & 11 & 15 & 15 / 19 / 6\\
+ & History gate & 1355 & 389 & 61 & 24 & 13 & 7 & 18 / 14 / 8\\
+ & \textbf{Visual gate} & 1363 & 376 & 57 & 13 & 12 & 9 & 19 / 15 / 6\\
+\ijLine
+RoboCasa365 & Stall rule & 1481 & 309 & 25 & 31 & 0 & 0 & 11 / 27 / 12\\
+ & Task lookup & 1692 & 98 & 9 & 11 & 0 & 0 & 3 / 43 / 4\\
+ & History gate & 1588 & 164 & 16 & 13 & 0 & 0 & 8 / 36 / 6\\
+ & \textbf{Visual gate} & 1587 & 198 & 21 & 14 & 0 & 0 & 12 / 32 / 6\\
+\ijLine
+RoboTwin 2.0 & Stall rule & 62 & 62 & 10 & 2 & 0 & 0 & 4 / 6 / 0\\
+ & Task lookup & 93 & 44 & 9 & 2 & 0 & 0 & 3 / 7 / 0\\
+ & History gate & 80 & 80 & 16 & 4 & 0 & 0 & 4 / 5 / 1\\
+ & \textbf{Visual gate} & 90 & 65 & 10 & 3 & 0 & 0 & 4 / 5 / 1\\
+\ijRule
+\end{tabular*}
+\end{table}
+\paragraph{Opportunity and execution.}
+The unit in the Query column of \cref{tab:live} is an episode. The Checks column of \cref{tab:liveflip} counts individual decisions, including repeated decisions to continue. We count a motion only after the runner accepts it for execution. A rejected grounding on LIBERO-PRO can leave the VLA in control. RoboCasa365 shares identical paths up to the first different action.
+
+\paragraph{Repeatability.}
+On LIBERO-PRO, 12 of 69 gains and 9 of 22 losses occur without intervention.
+On RoboCasa365, 0 of 21 gains and 0 of 14 losses occur without intervention.
+On RoboTwin 2.0, 0 of 10 gains and 0 of 3 losses occur without intervention.
+We retain every matched start when estimating the effect of deployment. Conditioning on an action selects trajectories using the controller's own decisions.
+\clearpage
+\subsection{Task-level effects}
+\label{app:taskmatrix}
+
+\begin{figure}[!ht]\centering\small
+\begin{minipage}[t]{.488\textwidth}\centering\footnotesize\setlength{\tabcolsep}{1.5pt}\renewcommand{\arraystretch}{1.08}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lr|rrr@{}}\ijRule
+Task & VLA & Rule & Lookup & \textbf{Ours}\\
+\ijLine
+Long 0 & 9 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0\\
+Long 1 & 17 & \cellcolor[rgb]{0.882,0.739,0.753}$-1$ & \cellcolor[gray]{.96}0 & \cellcolor[rgb]{0.839,0.642,0.662}$-2$\\
+Long 2 & 11 & \cellcolor[rgb]{0.658,0.717,0.776}$+2$ & \cellcolor[rgb]{0.882,0.739,0.753}$-1$ & \cellcolor[rgb]{0.882,0.739,0.753}$-1$\\
+Long 3 & 11 & \cellcolor[rgb]{0.795,0.545,0.570}$-3$ & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0\\
+Long 4 & 12 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0\\
+Long 5 & 15 & \cellcolor[rgb]{0.708,0.351,0.387}\color{white}$-5$ & \cellcolor[rgb]{0.565,0.640,0.715}$+3$ & \cellcolor[rgb]{0.565,0.640,0.715}$+3$\\
+Long 6 & 10 & \cellcolor[rgb]{0.751,0.794,0.837}$+1$ & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0\\
+Long 7 & 6 & \cellcolor[rgb]{0.882,0.739,0.753}$-1$ & \cellcolor[gray]{.96}0 & \cellcolor[rgb]{0.751,0.794,0.837}$+1$\\
+Long 8 & 8 & \cellcolor[rgb]{0.795,0.545,0.570}$-3$ & \cellcolor[rgb]{0.751,0.794,0.837}$+1$ & \cellcolor[gray]{.96}0\\
+Long 9 & 6 & \cellcolor[rgb]{0.882,0.739,0.753}$-1$ & \cellcolor[rgb]{0.882,0.739,0.753}$-1$ & \cellcolor[gray]{.96}0\\
+Goal 0 & 12 & \cellcolor[rgb]{0.882,0.739,0.753}$-1$ & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0\\
+Goal 1 & 20 & \cellcolor[gray]{.96}0 & \cellcolor[rgb]{0.795,0.545,0.570}$-3$ & \cellcolor[rgb]{0.751,0.448,0.478}\color{white}$-4$\\
+Goal 2 & 13 & \cellcolor[rgb]{0.839,0.642,0.662}$-2$ & \cellcolor[rgb]{0.882,0.739,0.753}$-1$ & \cellcolor[rgb]{0.839,0.642,0.662}$-2$\\
+Goal 3 & 16 & \cellcolor[rgb]{0.664,0.254,0.295}\color{white}$-6$ & \cellcolor[rgb]{0.751,0.794,0.837}$+1$ & \cellcolor[gray]{.96}0\\
+Goal 4 & 11 & \cellcolor[rgb]{0.882,0.739,0.753}$-1$ & \cellcolor[gray]{.96}0 & \cellcolor[rgb]{0.658,0.717,0.776}$+2$\\
+Goal 5 & 6 & \cellcolor[rgb]{0.658,0.717,0.776}$+2$ & \cellcolor[rgb]{0.565,0.640,0.715}$+3$ & \cellcolor[rgb]{0.565,0.640,0.715}$+3$\\
+Goal 6 & 12 & \cellcolor[rgb]{0.751,0.794,0.837}$+1$ & \cellcolor[rgb]{0.882,0.739,0.753}$-1$ & \cellcolor[rgb]{0.751,0.794,0.837}$+1$\\
+Goal 7 & 24 & \cellcolor[rgb]{0.882,0.739,0.753}$-1$ & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0\\
+Goal 8 & 20 & \cellcolor[rgb]{0.839,0.642,0.662}$-2$ & \cellcolor[gray]{.96}0 & \cellcolor[rgb]{0.882,0.739,0.753}$-1$\\
+Goal 9 & 12 & \cellcolor[rgb]{0.882,0.739,0.753}$-1$ & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0\\
+\ijRule\end{tabular*}\end{minipage}\hfill%
+\begin{minipage}[t]{.488\textwidth}\centering\footnotesize\setlength{\tabcolsep}{1.5pt}\renewcommand{\arraystretch}{1.08}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lr|rrr@{}}\ijRule
+Task & VLA & Rule & Lookup & \textbf{Ours}\\
+\ijLine
+Object 0 & 10 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0 & \cellcolor[rgb]{0.379,0.486,0.593}\color{white}$+5$\\
+Object 1 & 24 & \cellcolor[gray]{.96}0 & \cellcolor[rgb]{0.882,0.739,0.753}$-1$ & \cellcolor[gray]{.96}0\\
+Object 2 & 12 & \cellcolor[rgb]{0.839,0.642,0.662}$-2$ & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0\\
+Object 3 & 12 & \cellcolor[gray]{.96}0 & \cellcolor[rgb]{0.658,0.717,0.776}$+2$ & \cellcolor[rgb]{0.472,0.563,0.654}\color{white}$+4$\\
+Object 4 & 12 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0 & \cellcolor[rgb]{0.751,0.794,0.837}$+1$\\
+Object 5 & 12 & \cellcolor[rgb]{0.882,0.739,0.753}$-1$ & \cellcolor[rgb]{0.287,0.410,0.533}\color{white}$+7$ & \cellcolor[rgb]{0.287,0.410,0.533}\color{white}$+7$\\
+Object 6 & 16 & \cellcolor[gray]{.96}0 & \cellcolor[rgb]{0.751,0.794,0.837}$+1$ & \cellcolor[rgb]{0.751,0.794,0.837}$+1$\\
+Object 7 & 12 & \cellcolor[gray]{.96}0 & \cellcolor[rgb]{0.565,0.640,0.715}$+3$ & \cellcolor[rgb]{0.565,0.640,0.715}$+3$\\
+Object 8 & 12 & \cellcolor[gray]{.96}0 & \cellcolor[rgb]{0.287,0.410,0.533}\color{white}$+10$ & \cellcolor[rgb]{0.287,0.410,0.533}\color{white}$+10$\\
+Object 9 & 12 & \cellcolor[gray]{.96}0 & \cellcolor[rgb]{0.379,0.486,0.593}\color{white}$+5$ & \cellcolor[rgb]{0.379,0.486,0.593}\color{white}$+5$\\
+Spatial 0 & 17 & \cellcolor[rgb]{0.751,0.794,0.837}$+1$ & \cellcolor[gray]{.96}0 & \cellcolor[rgb]{0.751,0.794,0.837}$+1$\\
+Spatial 1 & 18 & \cellcolor[rgb]{0.882,0.739,0.753}$-1$ & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0\\
+Spatial 2 & 18 & \cellcolor[gray]{.96}0 & \cellcolor[rgb]{0.379,0.486,0.593}\color{white}$+5$ & \cellcolor[rgb]{0.472,0.563,0.654}\color{white}$+4$\\
+Spatial 3 & 13 & \cellcolor[rgb]{0.751,0.794,0.837}$+1$ & \cellcolor[rgb]{0.751,0.794,0.837}$+1$ & \cellcolor[rgb]{0.658,0.717,0.776}$+2$\\
+Spatial 4 & 17 & \cellcolor[rgb]{0.882,0.739,0.753}$-1$ & \cellcolor[rgb]{0.751,0.794,0.837}$+1$ & \cellcolor[rgb]{0.751,0.794,0.837}$+1$\\
+Spatial 5 & 24 & \cellcolor[rgb]{0.882,0.739,0.753}$-1$ & \cellcolor[gray]{.96}0 & \cellcolor[rgb]{0.882,0.739,0.753}$-1$\\
+Spatial 6 & 18 & \cellcolor[rgb]{0.882,0.739,0.753}$-1$ & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0\\
+Spatial 7 & 18 & \cellcolor[gray]{.96}0 & \cellcolor[rgb]{0.751,0.794,0.837}$+1$ & \cellcolor[rgb]{0.751,0.794,0.837}$+1$\\
+Spatial 8 & 18 & \cellcolor[gray]{.96}0 & \cellcolor[rgb]{0.658,0.717,0.776}$+2$ & \cellcolor[rgb]{0.565,0.640,0.715}$+3$\\
+Spatial 9 & 18 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0\\
+\ijRule\end{tabular*}\end{minipage}
+\caption{\textbf{LIBERO-PRO.} The VLA column counts successes out of 24 starts per task. Each colored cell gives the change in successes relative to that count. Blue denotes gains and red denotes losses. The suite name and zero-based task number identify each row. Long denotes LIBERO-10.}\label{fig:matrixlp}\end{figure}
+\begin{figure}[!ht]\centering\small
+\begin{minipage}[t]{.488\textwidth}\centering\footnotesize\setlength{\tabcolsep}{1.5pt}\renewcommand{\arraystretch}{1.08}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lr|rrr@{}}\ijRule
+Task & VLA & Rule & Lookup & \textbf{Ours}\\
+\ijLine
+move stapler pad & 28 & \cellcolor[rgb]{0.788,0.824,0.861}$+1$ & \cellcolor[gray]{.96}0 & \cellcolor[rgb]{0.788,0.824,0.861}$+1$\\
+open microwave & 19 & \cellcolor[rgb]{0.565,0.640,0.715}$+5$ & \cellcolor[rgb]{0.565,0.640,0.715}$+5$ & \cellcolor[rgb]{0.565,0.640,0.715}$+5$\\
+place A to B left & 34 & \cellcolor[rgb]{0.788,0.824,0.861}$+1$ & \cellcolor[rgb]{0.788,0.824,0.861}$+1$ & \cellcolor[rgb]{0.788,0.824,0.861}$+1$\\
+place A to B right & 24 & \cellcolor[rgb]{0.788,0.824,0.861}$+1$ & \cellcolor[rgb]{0.788,0.824,0.861}$+1$ & \cellcolor[rgb]{0.788,0.824,0.861}$+1$\\
+place burger fries & 39 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0\\
+\ijRule\end{tabular*}\end{minipage}\hfill%
+\begin{minipage}[t]{.488\textwidth}\centering\footnotesize\setlength{\tabcolsep}{1.5pt}\renewcommand{\arraystretch}{1.08}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lr|rrr@{}}\ijRule
+Task & VLA & Rule & Lookup & \textbf{Ours}\\
+\ijLine
+place empty cup & 40 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0\\
+place mouse pad & 36 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0\\
+place phone stand & 39 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0\\
+put bottles dustbin & 37 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0 & \cellcolor[rgb]{0.900,0.778,0.790}$-1$\\
+put object cabinet & 34 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0\\
+\ijRule\end{tabular*}\end{minipage}
+\caption{\textbf{RoboTwin 2.0.} The VLA column counts successes out of 40 starts per task. Each colored cell gives the change in successes relative to that count. Blue denotes gains and red denotes losses. Each row pools clean and randomized scenes across both seed blocks.}\label{fig:matrixrt}\end{figure}
+\begin{table}[!ht]
+\caption{\textbf{Which starts have a prior action?} We stratify LIBERO-PRO by the task entry available before execution. Counts under each method indicate successes. The last columns compare Visual gate and lookup on the same starts.}
+\label{tab:priorbreak}
+\centering\small\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lr|rrrrr|rrr@{}}
+\ijRule
+Entry & Starts & VLA & Rule & Lookup & History & \textbf{Visual gate} & Gains & Losses & Net\\\ijLine
+Absent & 786 & 520 & 496 & 516 & 520 & 523 & 22 & 15 & $+7$\\
+Approach & 132 & 22 & 23 & 68 & 70 & 68 & 3 & 3 & $+0$\\
+Reset & 42 & 22 & 18 & 18 & 17 & 20 & 4 & 2 & $+2$\\
+\ijRule\end{tabular*}\end{table}
+\clearpage
+\begin{figure}[!ht]\centering\small
+\begin{minipage}[t]{.488\textwidth}\centering\footnotesize\setlength{\tabcolsep}{1.5pt}\renewcommand{\arraystretch}{1.08}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lr|rrr@{}}\ijRule
+Task & VLA & Rule & Lookup & \textbf{Ours}\\
+\ijLine
+ArrangeBreadBasket & 10 & \cellcolor[rgb]{0.868,0.707,0.723}$-1$ & \cellcolor[gray]{.96}0 & \cellcolor[rgb]{0.868,0.707,0.723}$-1$\\
+ArrangeTea & 10 & \cellcolor[rgb]{0.720,0.768,0.816}$+1$ & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0\\
+BreadSelection & 5 & \cellcolor[rgb]{0.720,0.768,0.816}$+1$ & \cellcolor[gray]{.96}0 & \cellcolor[rgb]{0.720,0.768,0.816}$+1$\\
+CategorizeCondiments & 1 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0\\
+CloseBlenderLid & 7 & \cellcolor[rgb]{0.810,0.577,0.601}$-2$ & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0\\
+CloseFridge & 17 & \cellcolor[rgb]{0.868,0.707,0.723}$-1$ & \cellcolor[gray]{.96}0 & \cellcolor[rgb]{0.868,0.707,0.723}$-1$\\
+CloseTstrOvenDoor & 16 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0\\
+CoffeeSetupMug & 11 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0\\
+CuttingToolSelection & 6 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0\\
+DeliverStraw & 14 & \cellcolor[rgb]{0.720,0.768,0.816}$+1$ & \cellcolor[gray]{.96}0 & \cellcolor[rgb]{0.720,0.768,0.816}$+1$\\
+GarnishPancake & 15 & \cellcolor[rgb]{0.596,0.666,0.735}$+2$ & \cellcolor[rgb]{0.596,0.666,0.735}$+2$ & \cellcolor[rgb]{0.596,0.666,0.735}$+2$\\
+GatherTableware & 0 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0\\
+GetToastedBread & 4 & \cellcolor[rgb]{0.720,0.768,0.816}$+1$ & \cellcolor[rgb]{0.720,0.768,0.816}$+1$ & \cellcolor[rgb]{0.720,0.768,0.816}$+1$\\
+HeatKebabSandwich & 0 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0\\
+KettleBoiling & 12 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0\\
+LoadDishwasher & 11 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0\\
+MakeIceLemonade & 11 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0\\
+NavigateKitchen & 13 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0\\
+OpenCab. & 17 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0\\
+OpenDrawer & 16 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0 & \cellcolor[rgb]{0.720,0.768,0.816}$+1$\\
+OpenStandMixerHead & 17 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0\\
+PackIdenticalLunches & 9 & \cellcolor[rgb]{0.868,0.707,0.723}$-1$ & \cellcolor[rgb]{0.868,0.707,0.723}$-1$ & \cellcolor[rgb]{0.868,0.707,0.723}$-1$\\
+PanTransfer & 0 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0\\
+MoveCtrToCab. & 17 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0\\
+MoveCtrToStove & 15 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0\\
+\ijRule\end{tabular*}\end{minipage}\hfill%
+\begin{minipage}[t]{.488\textwidth}\centering\footnotesize\setlength{\tabcolsep}{1.5pt}\renewcommand{\arraystretch}{1.08}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lr|rrr@{}}\ijRule
+Task & VLA & Rule & Lookup & \textbf{Ours}\\
+\ijLine
+MoveDrawerToCtr & 16 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0\\
+MoveSinkToCtr & 17 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0\\
+MoveTstrToCtr & 17 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0\\
+PortionHotDogs & 2 & \cellcolor[rgb]{0.868,0.707,0.723}$-1$ & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0\\
+PreSoakPan & 13 & \cellcolor[rgb]{0.596,0.666,0.735}$+2$ & \cellcolor[gray]{.96}0 & \cellcolor[rgb]{0.596,0.666,0.735}$+2$\\
+PrepareCoffee & 5 & \cellcolor[rgb]{0.868,0.707,0.723}$-1$ & \cellcolor[rgb]{0.868,0.707,0.723}$-1$ & \cellcolor[gray]{.96}0\\
+RecycleBottlesByType & 5 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0\\
+RinseSinkBasin & 13 & \cellcolor[rgb]{0.596,0.666,0.735}$+2$ & \cellcolor[rgb]{0.596,0.666,0.735}$+2$ & \cellcolor[rgb]{0.596,0.666,0.735}$+2$\\
+ScrubCuttingBoard & 17 & \cellcolor[rgb]{0.751,0.448,0.478}\color{white}$-3$ & \cellcolor[rgb]{0.751,0.448,0.478}\color{white}$-3$ & \cellcolor[rgb]{0.751,0.448,0.478}\color{white}$-3$\\
+SearingMeat & 5 & \cellcolor[rgb]{0.810,0.577,0.601}$-2$ & \cellcolor[gray]{.96}0 & \cellcolor[rgb]{0.810,0.577,0.601}$-2$\\
+SeparateFreezerRack & 9 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0\\
+SetUpCuttingStation & 10 & \cellcolor[rgb]{0.720,0.768,0.816}$+1$ & \cellcolor[gray]{.96}0 & \cellcolor[rgb]{0.720,0.768,0.816}$+1$\\
+SlideDishwasherRack & 17 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0\\
+StackBowlsCab. & 15 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0\\
+SteamInMicrowave & 11 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0\\
+StirVegetables & 10 & \cellcolor[rgb]{0.751,0.448,0.478}\color{white}$-3$ & \cellcolor[gray]{.96}0 & \cellcolor[rgb]{0.720,0.768,0.816}$+1$\\
+StoreLeftoversInBowl & 16 & \cellcolor[rgb]{0.810,0.577,0.601}$-2$ & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0\\
+TurnOffStove & 12 & \cellcolor[rgb]{0.810,0.577,0.601}$-2$ & \cellcolor[rgb]{0.810,0.577,0.601}$-2$ & \cellcolor[rgb]{0.720,0.768,0.816}$+1$\\
+TurnOnElectricKettle & 14 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0\\
+TurnOnMicrowave & 11 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0\\
+TurnOnSinkFaucet & 15 & \cellcolor[rgb]{0.720,0.768,0.816}$+1$ & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0\\
+WaffleReheat & 7 & \cellcolor[rgb]{0.720,0.768,0.816}$+1$ & \cellcolor[gray]{.96}0 & \cellcolor[rgb]{0.720,0.768,0.816}$+1$\\
+WashFruitColander & 10 & \cellcolor[rgb]{0.596,0.666,0.735}$+2$ & \cellcolor[gray]{.96}0 & \cellcolor[rgb]{0.596,0.666,0.735}$+2$\\
+WashLettuce & 16 & \cellcolor[rgb]{0.810,0.577,0.601}$-2$ & \cellcolor[gray]{.96}0 & \cellcolor[rgb]{0.868,0.707,0.723}$-1$\\
+WeighIngredients & 8 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0 & \cellcolor[gray]{.96}0\\
+\ijRule\end{tabular*}\end{minipage}
+\caption{\textbf{RoboCasa365.} The VLA column counts successes out of 18 starts per task. Each colored cell gives the change in successes relative to that count. Blue denotes gains and red denotes losses. Move abbreviates PickPlace, Ctr denotes counter, Tstr denotes toaster and Cab. denotes cabinet.}\label{fig:matrixrc}\end{figure}
+\begin{table}[!ht]
+\caption{\textbf{Which decisions reach the robot?} Checks count paired visual prompts, with their descriptions in opposite order. Keep and Miss require agreement. Other includes inconsistent or unparsed answers. The right block counts actual actions, which also depend on history and feasibility.}
+\label{tab:livejudgment}
+\centering\small
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrr|rrr|rrr@{}}
+\ijRule
+Benchmark & Episodes queried & Checks & Keep & Miss & Other & Reset & Approach & Subgoal\\
+\ijLine
+LIBERO-PRO & 344 & 372 & 93 & 117 & 162 & 0 & 350 & 26\\
+RoboCasa365 & 492 & 644 & 100 & 64 & 480 & 159 & 0 & 39\\
+RoboTwin 2.0 & 80 & 90 & 10 & 18 & 62 & 65 & 0 & 0\\
+\ijRule\end{tabular*}\end{table}
+\paragraph{What the robot sees.}
+A query asks the same contact question with the two options exchanged. Agreement tests sensitivity to the answer order. Both answers come from the same model and images. Neither the answer nor the time trigger is a failure label.
+On RoboTwin, 15 resets also carry a temporary language cue. This cue uses the same VLA budget as the reset.
+\paragraph{What the evaluator shares.}
+For 900 RoboCasa365 starts the evaluator executes 900 uninterrupted trajectories and 356 distinct intervention suffixes. The five policies share the entire outcome whenever their actions coincide. The other two environments execute every assigned policy independently.
+\clearpage
+\subsection{Does visual supervision add value beyond the task history?}
+\label{app:ablation}
+\begin{table}[!ht]
+\caption{\textbf{A history gate without visual judgment.} Both policies receive the same task history. The history gate uses time and motion for selection. Visual gate also judges progress and can change the correction. The contrast measures the joint contribution of visual selection and the resulting actions.}
+\label{tab:livecontrol}
+\centering\small\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llrrr|rrrr@{}}
+\ijRule
+Benchmark & Controller & Act & Solved & Rate (\%) & Gain & Loss & $\Delta$ (pp) & 95\% interval\\
+\ijLine
+LIBERO-PRO & History gate & 389 & 607 & 63.23 & -- & -- & -- & --\\
+ & \textbf{Visual gate} & 376 & 611 & 63.65 & 17 & 13 & $+0.42$ & $[-0.86, 1.69]$\\
+\ijLine
+RoboCasa365 & History gate & 164 & 548 & 60.89 & -- & -- & -- & --\\
+ & \textbf{Visual gate} & 198 & 552 & 61.33 & 5 & 1 & $+0.44$ & $[0.01, 0.88]$\\
+\ijLine
+RoboTwin 2.0 & History gate & 80 & 342 & 85.50 & -- & -- & -- & --\\
+ & \textbf{Visual gate} & 65 & 337 & 84.25 & 2 & 7 & $-1.25$ & $[-4.20, 1.70]$\\
+\ijRule\end{tabular*}\end{table}
+\begin{table}[!ht]
+\caption{\textbf{Sensitivity to individual tasks.} Each row subtracts a comparator from the visual gate. We omit one task at a time and report the range of mean changes in percentage points. The last column is a two-sided sign-flip diagnostic under symmetry of the paired task effects.}
+\label{tab:taskrobust}
+\centering\small\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llrrr|rrrc@{}}
+\ijRule
+Benchmark & Comparator & Better & Tied & Worse & All & Min & Max & Symmetry $p$\\\ijLine
+LIBERO-PRO & VLA & 19 & 15 & 6 & $+4.90$ & $+3.95$ & $+5.45$ & 0.005\\
+ & Stall rule & 28 & 8 & 4 & $+7.71$ & $+6.84$ & $+8.33$ & $<0.001$\\
+ & Task lookup & 11 & 21 & 8 & $+0.94$ & $+0.43$ & $+1.18$ & 0.302\\
+ & History gate & 7 & 26 & 7 & $+0.42$ & $+0.11$ & $+0.64$ & 0.629\\
+\ijLine
+RoboCasa365 & VLA & 12 & 32 & 6 & $+0.78$ & $+0.57$ & $+1.13$ & 0.356\\
+ & Stall rule & 8 & 40 & 2 & $+1.44$ & $+1.02$ & $+1.59$ & 0.047\\
+ & Task lookup & 10 & 36 & 4 & $+1.00$ & $+0.68$ & $+1.25$ & 0.154\\
+ & History gate & 4 & 46 & 0 & $+0.44$ & $+0.34$ & $+0.45$ & 0.125\\
+\ijLine
+RoboTwin 2.0 & VLA & 4 & 5 & 1 & $+1.75$ & $+0.56$ & $+2.22$ & 0.312\\
+ & Stall rule & 0 & 9 & 1 & $-0.25$ & $-0.28$ & $0.00$ & 1.000\\
+ & Task lookup & 1 & 8 & 1 & $0.00$ & $-0.28$ & $+0.28$ & 1.000\\
+ & History gate & 1 & 7 & 2 & $-1.25$ & $-1.67$ & $0.00$ & 0.750\\
+\ijRule\end{tabular*}\end{table}
+\paragraph{Uncertainty over tasks.}
+Let $d_i$ be the difference in mean success on task $i$. All tasks within a benchmark have the same number of starts. We report $\bar d \pm t_{.975,T-1}\,s(d)/\sqrt{T}$ over $T$ tasks. We also compute the exact fraction of sign assignments with $|\sum_i \sigma_i d_i|\geq|\sum_i d_i|$ using an integer recurrence on success counts. Dependence among tasks can limit both summaries. RoboTwin contributes only ten tasks.
+
+\paragraph{A joint claim.}
+Each contrast subtracts a primary control from the visual gate. The joint criterion requires all nine effects to be positive. A reliable joint gain requires nine positive lower limits. The timing study informed the RoboTwin design (\cref{app:timingdesign}), so the three suites have distinct test histories. The intervals are marginal. The sign calculation measures sensitivity to the task mix.
+
+\paragraph{Prefix agreement.}
+For RoboTwin we compare action-prefix hashes and stall flags up to and including the first intervention boundary. Among starts with an eligible boundary in either run, agreement with the VLA is 400/400 for History gate, 400/400 for \textbf{Visual gate}, 395/400 for Task lookup, 400/400 for Stall rule.
+\clearpage
+\subsection{From a query to a correction}
+\label{app:coverage}
+\begin{table}[!ht]
+\caption{\textbf{Where does the controller spend a check?} Each row partitions starts by the unaided outcome. No check means that the controller never reaches a decision opportunity. At other starts it either uses its history and motion signals alone, or requests at least one visual contact judgment. Hold means that the VLA finishes without a correction.}
+\label{tab:coverage}
+\centering\small
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llr|r|rr|rr@{}}
+\ijRule
+& & & & \multicolumn{2}{c|}{No contact judgment} & \multicolumn{2}{c}{Contact judgment}\\
+Benchmark & VLA outcome & Starts & No check & Hold & Act & Hold & Act\\
+\ijLine
+LIBERO-PRO & Failure & 396 & 0 & 21 & 74 & 26 & 275\\
+ & Success & 564 & 11 & 506 & 4 & 20 & 23\\
+\ijLine
+RoboCasa365 & Failure & 355 & 0 & 28 & 0 & 187 & 140\\
+ & Success & 545 & 58 & 322 & 0 & 107 & 58\\
+\ijLine
+RoboTwin 2.0 & Failure & 70 & 0 & 0 & 0 & 12 & 58\\
+ & Success & 330 & 320 & 0 & 0 & 3 & 7\\
+\ijRule\end{tabular*}\end{table}
+\paragraph{What a missed failure means.}
+A baseline failure can go uncorrected because the robot finishes without reaching a check, because the history favors continuing, or because visual evidence protects its motion. A failed attempt to localize an object can also prevent a chosen approach. A contact judgment is a visual comparison between useful contact and a miss. A camera call to locate an object for an approach is a separate operation.
+
+\begin{table}[!ht]
+\caption{\textbf{Which interventions explain the gap?} For each control we group starts according to which robot executed a correction. Each block reports the number of starts and the net change in successes for Visual gate. Summing the four changes recovers the paired difference in counts.}
+\label{tab:jointact}
+\centering\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}ll|rr|rr|rr|rr|r@{}}
+\ijRule
+& & \multicolumn{2}{c|}{Neither} & \multicolumn{2}{c|}{Control only} & \multicolumn{2}{c|}{Visual gate only} & \multicolumn{2}{c|}{Both} & All\\
+Benchmark & Control & $n$ & Net & $n$ & Net & $n$ & Net & $n$ & Net & Net\\\ijLine
+LIBERO-PRO & Stall rule & 471 & $-1$ & 113 & $+21$ & 137 & $+29$ & 239 & $+25$ & $+74$\\
+ & Task lookup & 556 & $+6$ & 28 & $+2$ & 240 & $+1$ & 136 & 0 & $+9$\\
+ & History gate & 558 & $-1$ & 26 & $+4$ & 13 & 0 & 363 & $+1$ & $+4$\\
+\ijLine
+RoboCasa365 & Stall rule & 568 & 0 & 134 & $+12$ & 23 & $+1$ & 175 & 0 & $+13$\\
+ & Task lookup & 679 & 0 & 23 & $+3$ & 123 & $+5$ & 75 & $+1$ & $+9$\\
+ & History gate & 691 & 0 & 11 & 0 & 45 & $+4$ & 153 & 0 & $+4$\\
+\ijLine
+RoboTwin 2.0 & Stall rule & 335 & 0 & 0 & 0 & 3 & $-1$ & 62 & 0 & $-1$\\
+ & Task lookup & 335 & 0 & 0 & 0 & 21 & 0 & 44 & 0 & 0\\
+ & History gate & 320 & 0 & 15 & $-2$ & 0 & 0 & 65 & $-3$ & $-5$\\
+\ijRule\end{tabular*}\end{table}
+\paragraph{Reading the decomposition.}
+When the control alone acts, a positive count favors leaving the robot in control. When Visual gate alone acts, the count measures how many more successes occur on starts where it supplies an extra correction. Both controllers can act at different times or issue different instructions. These groups depend on the trajectories each robot visits. They describe where the difference arises, while the all-start contrast estimates the effect of deploying the policy.
+
+\paragraph{Cost of asking.}
+For each contact check we time both answer orders at the model server, including any follow-up generation of a cue. The median and 95th percentile in seconds are
+1.46 and 1.90 on LIBERO-PRO, 0.72 and 1.49 on RoboCasa365, 0.81 and 2.48 on RoboTwin 2.0.
+This timing excludes client queues, object localization and motion. The simulator pauses during a query. The action budget charges physical steps, so performance with a moving target may also depend on the wall time of the query.
+\paragraph{Camera check.}
+The RoboCasa365 camera monitor flagged a uniform image at one policy call on each of two starts. We retain both. Omitting them leaves 898 starts. The pooled gains over the VLA, rule, lookup and history gate are 0.89, 1.45, 1.11 and 0.45 points, respectively.
+\clearpage
+\subsection{Which decisions change outcomes?}
+\label{app:onecorrection}
+\paragraph{One corrective action for every controller.}
+We isolate timing by holding the corrective motion and instruction fixed. On RoboTwin, ten tasks, two scene conditions and six independent streams each yield ten expert-approved starts per cell. The streams begin at $6.1$ through $6.6$ million in increments of $100{,}000$. Every controller runs independently on every start, with the original instruction throughout. We fix the policy before collecting these starts and analyze all six streams together.
+
+\paragraph{When does historical evidence support resetting?}
+We measure the net effect of resetting at the first stall for each task in two separate calibration cohorts of 200 starts per task. A task qualifies when at least one net count is positive and neither is negative. If both are positive, the effect replicates. At a stall on a qualifying task, Interject resets for a replicated effect or an agreed visual miss. With no historical disruptions it also resets unless Qwen sees useful contact.
+
+\paragraph{When is waiting costly?}
+At the time check in \cref{tab:recoverytime}, a qualifying task with at least 20 observations and recovery probability of at least 25\% continues. With at least 20 observations, at most 10\% recovery and a replicated effect, Interject resets unless Qwen sees useful contact. Otherwise it requires an agreed miss. The history gate uses identical evidence and treats the visual judgment as uncertain. The VLA, stall rule and task lookup use the same decision rules as in \cref{tab:liveinputs}.
+
+\begin{table}[!ht]
+\caption{\textbf{When to reset with one common action.} On 1{,}200 independent RoboTwin starts the instruction stays fixed. Each controller can execute a single reset. We report successes by condition out of 600, total acts, and paired differences in success rate from each control to Visual gate. Intervals use ten task means.}
+\centering\small\label{tab:singleaction}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}l|rr|rrr|rrrr@{}}
+\ijRule
+Controller & Clean & Random & Act & Solved & Rate (\%) & Gain & Loss & $\Delta$ (pp) & 95\% interval\\\ijLine
+VLA alone & 502 & 478 & 0 & 980 & $81.67$ & 21 & 5 & $+1.33$ & $[-0.11,2.77]$\\
+Stall rule & 509 & 489 & 184 & 998 & $83.17$ & 8 & 10 & $-0.17$ & $[-1.28,0.95]$\\
+Task lookup & 506 & 486 & 125 & 992 & $82.67$ & 5 & 1 & $+0.33$ & $[-0.47,1.14]$\\
+History gate & 510 & 488 & 156 & 998 & $83.17$ & 0 & 2 & $-0.17$ & $[-0.54,0.21]$\\
+\ijLine
+\textbf{Visual gate} & 510 & 486 & 158 & 996 & $83.00$ & -- & -- & -- & --\\
+\ijRule\end{tabular*}\end{table}
+\begin{table}[!ht]
+\caption{\textbf{Does the task mix matter?} A and B pool three independent seed streams apiece. The signed columns summarize ten task contrasts with Visual gate. The range shows the mean difference in points after deleting any one task. The final column gives the sign-flip diagnostic.}
+\label{tab:fixedrobust}
+\centering\small
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}l|rr|rrr|rrr@{}}
+\ijRule
+Control & A & B & Positive & Tied & Negative & Min & Max & Symmetry $p$\\\ijLine
+VLA alone & 494 & 486 & 4 & 6 & 0 & $+0.83$ & $+1.48$ & 0.125\\
+Stall rule & 503 & 495 & 2 & 4 & 4 & $-0.56$ & $+0.09$ & 0.875\\
+Task lookup & 501 & 491 & 2 & 7 & 1 & $0.00$ & $+0.46$ & 0.750\\
+History gate & 504 & 494 & 0 & 9 & 1 & $-0.19$ & $0.00$ & 1.000\\
+\textbf{Visual gate} & 503 & 493 & -- & -- & -- & -- & -- & --\\
+\ijRule\end{tabular*}\end{table}
+\paragraph{An early reset at the cabinet.}
+The two differences from the history gate occur on the cabinet task. Qwen judges a miss at step 300. Resetting at that point fails twice. The history gate waits for a stall at step 350 and succeeds twice. The two policies agree on the corrective motion and differ on when to release the gripper.
+
+\paragraph{Consistency across tasks.}
+Relative to the VLA, Interject turns 21 failures into successes and five successes into failures. The 16 net gains arise on four tasks. Removing any single task leaves a positive mean change between 0.83 and 1.48 points. Against the stall rule, eight gains and ten losses give a negative mean change, and removing one task can reverse its sign. Both controls matter when interpreting an apparent rescue.
+
+\paragraph{Study populations.}
+The expert admits 1,200 of 2,478 candidate starts for this study. The four-stream RoboTwin experiment in \cref{tab:live} admits 800 of 1,689. All controllers receive the same instruction within a start. We report each experiment on its own population and give each task equal weight.
+

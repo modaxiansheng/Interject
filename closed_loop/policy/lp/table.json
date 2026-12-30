@@ -1,0 +1,147 @@
+{
+ "libero_10_lan|6": {
+  "action": "retry",
+  "effect": 0.047619,
+  "rollouts": 7
+ },
+ "libero_10_object|9": {
+  "action": "retry",
+  "effect": 0.02381,
+  "rollouts": 7
+ },
+ "libero_10_swap|2": {
+  "action": "pregrasp",
+  "effect": 0.166667,
+  "rollouts": 3
+ },
+ "libero_10_swap|6": {
+  "action": "retry",
+  "effect": 0.033333,
+  "rollouts": 5
+ },
+ "libero_10_swap|7": {
+  "action": "pregrasp",
+  "effect": 0.1,
+  "rollouts": 5
+ },
+ "libero_10_task|5": {
+  "action": "pregrasp",
+  "effect": 0.166667,
+  "rollouts": 5
+ },
+ "libero_10_task|6": {
+  "action": "pregrasp",
+  "effect": 0.055556,
+  "rollouts": 6
+ },
+ "libero_goal_object|3": {
+  "action": "retry",
+  "effect": 0.0625,
+  "rollouts": 8
+ },
+ "libero_goal_object|8": {
+  "action": "retry",
+  "effect": 0.444444,
+  "rollouts": 3
+ },
+ "libero_goal_task|3": {
+  "action": "pregrasp",
+  "effect": 0.190476,
+  "rollouts": 7
+ },
+ "libero_object_lan|3": {
+  "action": "pregrasp",
+  "effect": 0.083333,
+  "rollouts": 4
+ },
+ "libero_object_object|3": {
+  "action": "pregrasp",
+  "effect": 0.055556,
+  "rollouts": 3
+ },
+ "libero_object_object|8": {
+  "action": "pregrasp",
+  "effect": 0.152778,
+  "rollouts": 6
+ },
+ "libero_object_swap|2": {
+  "action": "pregrasp",
+  "effect": 0.095238,
+  "rollouts": 7
+ },
+ "libero_object_swap|3": {
+  "action": "pregrasp",
+  "effect": 0.055556,
+  "rollouts": 6
+ },
+ "libero_object_swap|5": {
+  "action": "pregrasp",
+  "effect": 0.238095,
+  "rollouts": 7
+ },
+ "libero_object_swap|6": {
+  "action": "pregrasp",
+  "effect": 0.041667,
+  "rollouts": 8
+ },
+ "libero_object_swap|7": {
+  "action": "pregrasp",
+  "effect": 0.166667,
+  "rollouts": 5
+ },
+ "libero_object_swap|8": {
+  "action": "pregrasp",
+  "effect": 0.333333,
+  "rollouts": 4
+ },
+ "libero_object_task|1": {
+  "action": "retry",
+  "effect": 0.222222,
+  "rollouts": 3
+ },
+ "libero_object_task|2": {
+  "action": "retry",
+  "effect": 0.055556,
+  "rollouts": 6
+ },
+ "libero_object_task|5": {
+  "action": "pregrasp",
+  "effect": 0.111111,
+  "rollouts": 6
+ },
+ "libero_object_task|6": {
+  "action": "pregrasp",
+  "effect": 0.083333,
+  "rollouts": 4
+ },
+ "libero_object_task|7": {
+  "action": "pregrasp",
+  "effect": 0.041667,
+  "rollouts": 4
+ },
+ "libero_object_task|8": {
+  "action": "pregrasp",
+  "effect": 0.133333,
+  "rollouts": 5
+ },
+ "libero_object_task|9": {
+  "action": "pregrasp",
+  "effect": 0.766667,
+  "rollouts": 5
+ },
+ "libero_spatial_task|2": {
+  "action": "pregrasp",
+  "effect": 0.392857,
+  "rollouts": 7
+ },
+ "libero_spatial_task|4": {
+  "action": "pregrasp",
+  "effect": 0.375,
+  "rollouts": 6
+ },
+ "libero_spatial_task|8": {
+  "action": "pregrasp",
+  "effect": 0.1875,
+  "rollouts": 8
+ }
+}

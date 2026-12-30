@@ -1,0 +1,24 @@
+# RoboCasa365 branch data: counts, error of the camera localisation (cm), render check.  No rule depends on these numbers.  The script that printed them is not in the release.
+# OLD = first data, damaged by a render fault; NEW = collected again with the corrected renderer.
+## OLD trunks 324 success 217 tasks 74
+trunks with >=1 candidate checkpoint 323 branched 227 of them successful 120 abandoned 38
+checkpoints 449 Counter({'grid': 303, 'stall': 146}) grid but stalled flag 7 topped up 206 candidates in the menu Counter({4: 401, 3: 48}) cand source Counter({'llm': 913, 'rule': 835, 'camera': 449})
+branches 8250 Counter({'rephrase': 2208, 'subgoal': 2112, 'cont': 1310, 'retry': 1310, 'vpregrasp': 1310}) copied/skipped 0 0 window_truncated 0 window_end==cap 8250 ended at the cap without success 4973 success but not in cap 0 n_skipped_branches 0
+vpregrasp branches executed 90 of 1310 why not [('views_disagree_xy', 802), ('no_box', 236), ('phrase_is_fixture', 48), ('box_too_large', 46), ('bad_depth', 28), ('phrase_not_in_instruction', 26), ('outside_reach', 22), ('views_disagree_z', 12)] miss_3d median 1.48
+gate pass 30 of 449 why [('views_disagree_xy', 261), ('no_box', 92), ('None', 30), ('phrase_is_fixture', 15), ('bad_depth', 14), ('box_too_large', 13), ('phrase_not_in_instruction', 13), ('outside_reach', 7), ('views_disagree_z', 4)] pass by trigger Counter({'stall': 16, 'grid': 14}) tasks with a pass 23
+error all     : measurable 269 of 449, mean 28.4 median 13.8 p90 56.8 | <=5cm 46 (17.1%) <=10cm 39.4%
+error passed  : measurable 27 of 30, mean 8.1 median 4.2 p90 11.1 | <=5cm 16 (59.3%) <=10cm 81.5%
+error rejected: measurable 242 of 419, mean 30.6 median 15.6 p90 59.2 | <=5cm 30 (12.4%) <=10cm 34.7%
+no error value, why: [(('no_box', True), 79), (('views_disagree_xy', False), 29), (('no_box', False), 13), (('phrase_is_fixture', False), 13), (('phrase_not_in_instruction', True), 13), (('bad_depth', True), 12), (('box_too_large', True), 9), (('box_too_large', False), 4)]
+
+## NEW trunks 324 success 217 tasks 74
+trunks with >=1 candidate checkpoint 323 branched 228 of them successful 121 abandoned 36
+checkpoints 456 Counter({'grid': 308, 'stall': 148}) grid but stalled flag 9 topped up 235 candidates in the menu Counter({4: 403, 3: 53}) cand source Counter({'llm': 934, 'rule': 837, 'camera': 456})
+branches 8628 Counter({'rephrase': 2294, 'subgoal': 2188, 'cont': 1382, 'retry': 1382, 'vpregrasp': 1382}) copied/skipped 0 0 window_truncated 0 window_end==cap 8628 ended at the cap without success 4933 success but not in cap 0 n_skipped_branches 0
+vpregrasp branches executed 106 of 1382 why not [('views_disagree_xy', 870), ('no_box', 192), ('phrase_is_fixture', 74), ('outside_reach', 56), ('box_too_large', 42), ('phrase_not_in_instruction', 32), ('views_disagree_z', 10)] miss_3d median 1.29
+gate pass 34 of 456 why [('views_disagree_xy', 281), ('no_box', 64), ('None', 34), ('phrase_is_fixture', 25), ('outside_reach', 20), ('phrase_not_in_instruction', 16), ('box_too_large', 12), ('views_disagree_z', 4)] pass by trigger Counter({'grid': 27, 'stall': 7}) tasks with a pass 27
+error all     : measurable 301 of 456, mean 32.3 median 14.7 p90 55.3 | <=5cm 55 (18.3%) <=10cm 38.5%
+error passed  : measurable 32 of 34, mean 10.9 median 5.9 p90 10.4 | <=5cm 15 (46.9%) <=10cm 81.2%
+error rejected: measurable 269 of 422, mean 34.9 median 16.2 p90 60.2 | <=5cm 40 (14.9%) <=10cm 33.5%
+no error value, why: [(('no_box', True), 54), (('views_disagree_xy', False), 33), (('phrase_is_fixture', False), 23), (('phrase_not_in_instruction', True), 15), (('no_box', False), 10), (('box_too_large', True), 9), (('outside_reach', False), 3), (('box_too_large', False), 3)]
+render {'reads': 13641006, 'faults': 0, 'rebuilt': 0, 'ctx_freed': 177, 'ctx_freed_while_other_current': 102, 'rerun_attempts': 0, 'trunk_policy_calls': 17533, 'trunk_bad_frames': 0, 'branch_policy_calls': 265578, 'branch_bad_frames': 0, 'depth_n_decide': 456, 'depth_n_bad_renders': 0, 'depth_n_gate_bad_depth': 0}

@@ -1,0 +1,92 @@
+\begin{table}[!htbp]
+\caption{\textbf{Second round by condition.} The same 2{,}260 starts as \cref{tab:live}. Query counts episodes with a decision opportunity. Gain and Loss count outcome flips from the VLA alone, including flips in episodes where the controller did not act. On RoboCasa365, Seen and Unseen partition composite tasks and Comp.\ pools them. On RoboTwin, sets A and B are disjoint seed blocks.}
+\label{tab:rounds}
+\centering\small
+\setlength{\tabcolsep}{2.6pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}l|rrrrr|rrr|rrr|l@{}}
+\ijRule
+& \multicolumn{5}{c|}{Success rate (\%)} & \multicolumn{3}{c|}{Episodes} & \multicolumn{3}{c|}{Flips from the VLA} & Change (points)\\
+\ijLine
+\ijGroup{13}{LIBERO-PRO\quad\rmfamily\mdseries\small $\pi_{0.5}$ $\cdot$ 40 tasks $\cdot$ 960 starts}
+Controller & Wording & Object & Position & Task & \ijActive{All} & Solved & Query & Act & Gain & Loss & Net & $\Delta$ vs.\ VLA [95\% CI]\\
+\ijBase{VLA alone} & 94.17 & 85.83 & 30.00 & 25.00 & 58.75 & 564 & 0 & 0 & -- & -- & -- & --\\
+Stall rule & 90.42 & 82.92 & 27.92 & 22.50 & 55.94 & 537 & 949 & 352 & 14 & 41 & $-27$ & \ijDelta{$-2.81$ [$-4.91$, $-0.71$]}\\
+Task lookup & 94.17 & 84.58 & 34.58 & 37.50 & 62.71 & 602 & 949 & 164 & 59 & 21 & $+38$ & \ijDelta{$+3.96$ [$0.81$, $7.11$]}\\
+History gate & 94.17 & 84.58 & 34.58 & 39.58 & 63.23 & 607 & 950 & 389 & 74 & 31 & $+43$ & \ijDelta{$+4.48$ [$0.79$, $8.17$]}\\
+Visual gate & 94.58 & 86.25 & 34.17 & 39.58 & 63.65 & 611 & 949 & 376 & 69 & 22 & $+47$ & \ijDelta{$+4.90$ [$1.50$, $8.30$]}\\
+\rowcolor{ijwash}\multicolumn{9}{@{}l|}{Visual gate $-$ stall rule} & 91 & 17 & $+74$ & $+7.71$ [$3.98$, $11.44$]\\
+\rowcolor{ijwash}\multicolumn{9}{@{}l|}{Visual gate $-$ task lookup} & 29 & 20 & $+9$ & $+0.94$ [$-0.62$, $2.49$]\\
+\rowcolor{ijwash}\multicolumn{9}{@{}l|}{Visual gate $-$ history gate} & 17 & 13 & $+4$ & $+0.42$ [$-0.86$, $1.69$]\\
+\rowcolor{ijwash}\multicolumn{9}{@{}l|}{Stall rule $-$ task lookup} & 22 & 87 & $-65$ & $-6.77$ [$-10.55$, $-2.99$]\\
+\rowcolor{ijwash}\multicolumn{9}{@{}l|}{History gate $-$ task lookup} & 28 & 23 & $+5$ & $+0.52$ [$-1.37$, $2.41$]\\
+\ijLine
+\ijGroup{13}{RoboCasa365\quad\rmfamily\mdseries\small Xiaomi-Robotics-1 $\cdot$ 50 tasks $\cdot$ 900 starts}
+Controller & Atomic & Seen & Unseen & Comp. & \ijActive{All} & Solved & Query & Act & Gain & Loss & Net & $\Delta$ vs.\ VLA [95\% CI]\\
+\ijBase{VLA alone} & 81.79 & 62.85 & 34.38 & 48.61 & 60.56 & 545 & 0 & 0 & -- & -- & -- & --\\
+Stall rule & 80.56 & 60.42 & 36.11 & 48.26 & 59.89 & 539 & 842 & 309 & 25 & 31 & $-6$ & \ijDelta{$-0.67$ [$-2.49$, $1.16$]}\\
+Task lookup & 81.17 & 62.15 & 35.07 & 48.61 & 60.33 & 543 & 842 & 98 & 9 & 11 & $-2$ & \ijDelta{$-0.22$ [$-1.33$, $0.88$]}\\
+History gate & 81.48 & 62.50 & 36.11 & 49.31 & 60.89 & 548 & 842 & 164 & 16 & 13 & $+3$ & \ijDelta{$+0.33$ [$-1.04$, $1.70$]}\\
+Visual gate & 82.10 & 63.19 & 36.11 & 49.65 & 61.33 & 552 & 842 & 198 & 21 & 14 & $+7$ & \ijDelta{$+0.78$ [$-0.65$, $2.20$]}\\
+\rowcolor{ijwash}\multicolumn{9}{@{}l|}{Visual gate $-$ stall rule} & 22 & 9 & $+13$ & $+1.44$ [$0.10$, $2.79$]\\
+\rowcolor{ijwash}\multicolumn{9}{@{}l|}{Visual gate $-$ task lookup} & 15 & 6 & $+9$ & $+1.00$ [$-0.22$, $2.22$]\\
+\rowcolor{ijwash}\multicolumn{9}{@{}l|}{Visual gate $-$ history gate} & 5 & 1 & $+4$ & $+0.44$ [$0.01$, $0.88$]\\
+\rowcolor{ijwash}\multicolumn{9}{@{}l|}{Stall rule $-$ task lookup} & 16 & 20 & $-4$ & $-0.44$ [$-1.90$, $1.01$]\\
+\rowcolor{ijwash}\multicolumn{9}{@{}l|}{History gate $-$ task lookup} & 10 & 5 & $+5$ & $+0.56$ [$-0.51$, $1.63$]\\
+\ijLine
+\ijGroup{13}{RoboTwin 2.0\quad\rmfamily\mdseries\small LingBot-VLA $\cdot$ 10 tasks $\cdot$ 400 starts}
+Controller & Clean & Random & Set A & Set B & \ijActive{All} & Solved & Query & Act & Gain & Loss & Net & $\Delta$ vs.\ VLA [95\% CI]\\
+\ijBase{VLA alone} & 84.50 & 80.50 & 81.50 & 83.50 & 82.50 & 330 & 0 & 0 & -- & -- & -- & --\\
+Stall rule & 87.00 & 82.00 & 83.00 & 86.00 & 84.50 & 338 & 62 & 62 & 10 & 2 & $+8$ & \ijDelta{$+2.00$ [$-0.77$, $4.77$]}\\
+Task lookup & 86.50 & 82.00 & 83.00 & 85.50 & 84.25 & 337 & 62 & 44 & 9 & 2 & $+7$ & \ijDelta{$+1.75$ [$-1.05$, $4.55$]}\\
+History gate & 88.50 & 82.50 & 83.50 & 87.50 & 85.50 & 342 & 80 & 80 & 16 & 4 & $+12$ & \ijDelta{$+3.00$ [$-1.45$, $7.45$]}\\
+Visual gate & 87.00 & 81.50 & 83.00 & 85.50 & 84.25 & 337 & 80 & 65 & 10 & 3 & $+7$ & \ijDelta{$+1.75$ [$-1.18$, $4.68$]}\\
+\rowcolor{ijwash}\multicolumn{9}{@{}l|}{Visual gate $-$ stall rule} & 0 & 1 & $-1$ & $-0.25$ [$-0.82$, $0.32$]\\
+\rowcolor{ijwash}\multicolumn{9}{@{}l|}{Visual gate $-$ task lookup} & 1 & 1 & $0$ & $0.00$ [$-0.84$, $0.84$]\\
+\rowcolor{ijwash}\multicolumn{9}{@{}l|}{Visual gate $-$ history gate} & 2 & 7 & $-5$ & $-1.25$ [$-4.20$, $1.70$]\\
+\rowcolor{ijwash}\multicolumn{9}{@{}l|}{Stall rule $-$ task lookup} & 1 & 0 & $+1$ & $+0.25$ [$-0.32$, $0.82$]\\
+\rowcolor{ijwash}\multicolumn{9}{@{}l|}{History gate $-$ task lookup} & 7 & 2 & $+5$ & $+1.25$ [$-1.93$, $4.43$]\\
+\ijRule
+\end{tabular*}
+\end{table}
+
+\begin{table}[!htbp]
+\caption{\textbf{First round by condition.} The first design of the visual gate on 1{,}180 matched starts, with the stall rule and task lookup. This round has no history gate. Columns as in \cref{tab:rounds}.}
+\label{tab:roundone}
+\centering\small
+\setlength{\tabcolsep}{2.6pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}l|rrrrr|rrr|rrr|l@{}}
+\ijRule
+& \multicolumn{5}{c|}{Success rate (\%)} & \multicolumn{3}{c|}{Episodes} & \multicolumn{3}{c|}{Flips from the VLA} & Change (points)\\
+\ijLine
+\ijGroup{13}{LIBERO-PRO\quad\rmfamily\mdseries\small $\pi_{0.5}$ $\cdot$ 40 tasks $\cdot$ 480 starts}
+Controller & Wording & Object & Position & Task & \ijActive{All} & Solved & Query & Act & Gain & Loss & Net & $\Delta$ vs.\ VLA [95\% CI]\\
+\ijBase{VLA alone} & 96.67 & 85.83 & 30.00 & 24.17 & 59.17 & 284 & 0 & 0 & -- & -- & -- & --\\
+Stall rule & 93.33 & 84.17 & 25.83 & 25.00 & 57.08 & 274 & 475 & 188 & 10 & 20 & $-10$ & \ijDelta{$-2.08$ [$-4.15$, $-0.01$]}\\
+Task lookup & 97.50 & 88.33 & 35.00 & 35.83 & 64.17 & 308 & 475 & 83 & 29 & 5 & $+24$ & \ijDelta{$+5.00$ [$1.60$, $8.40$]}\\
+Visual gate & 98.33 & 85.83 & 33.33 & 27.50 & 61.25 & 294 & 475 & 94 & 16 & 6 & $+10$ & \ijDelta{$+2.08$ [$0.40$, $3.76$]}\\
+\rowcolor{ijwash}\multicolumn{9}{@{}l|}{Visual gate $-$ stall rule} & 29 & 9 & $+20$ & $+4.17$ [$2.08$, $6.26$]\\
+\rowcolor{ijwash}\multicolumn{9}{@{}l|}{Visual gate $-$ task lookup} & 11 & 25 & $-14$ & $-2.92$ [$-6.03$, $0.19$]\\
+\rowcolor{ijwash}\multicolumn{9}{@{}l|}{Stall rule $-$ task lookup} & 7 & 41 & $-34$ & $-7.08$ [$-10.53$, $-3.64$]\\
+\ijLine
+\ijGroup{13}{RoboCasa365\quad\rmfamily\mdseries\small Xiaomi-Robotics-1 $\cdot$ 50 tasks $\cdot$ 300 starts}
+Controller & Atomic & Seen & Unseen & Comp. & \ijActive{All} & Solved & Query & Act & Gain & Loss & Net & $\Delta$ vs.\ VLA [95\% CI]\\
+\ijBase{VLA alone} & 81.48 & 58.33 & 32.29 & 45.31 & 58.33 & 175 & 0 & 0 & -- & -- & -- & --\\
+Stall rule & 79.63 & 46.88 & 34.38 & 40.62 & 54.67 & 164 & 279 & 118 & 17 & 28 & $-11$ & \ijDelta{$-3.67$ [$-8.08$, $0.75$]}\\
+Task lookup & 86.11 & 48.96 & 31.25 & 40.10 & 56.67 & 170 & 279 & 35 & 19 & 24 & $-5$ & \ijDelta{$-1.67$ [$-6.93$, $3.60$]}\\
+Visual gate & 81.48 & 50.00 & 34.38 & 42.19 & 56.33 & 169 & 279 & 111 & 22 & 28 & $-6$ & \ijDelta{$-2.00$ [$-7.03$, $3.03$]}\\
+\rowcolor{ijwash}\multicolumn{9}{@{}l|}{Visual gate $-$ stall rule} & 21 & 16 & $+5$ & $+1.67$ [$-2.07$, $5.40$]\\
+\rowcolor{ijwash}\multicolumn{9}{@{}l|}{Visual gate $-$ task lookup} & 24 & 25 & $-1$ & $-0.33$ [$-5.62$, $4.95$]\\
+\rowcolor{ijwash}\multicolumn{9}{@{}l|}{Stall rule $-$ task lookup} & 25 & 31 & $-6$ & $-2.00$ [$-7.47$, $3.47$]\\
+\ijLine
+\ijGroup{13}{RoboTwin 2.0\quad\rmfamily\mdseries\small LingBot-VLA $\cdot$ 10 tasks $\cdot$ 400 starts}
+Controller & Clean & Random & Set A & Set B & \ijActive{All} & Solved & Query & Act & Gain & Loss & Net & $\Delta$ vs.\ VLA [95\% CI]\\
+\ijBase{VLA alone} & 84.00 & 80.00 & 82.00 & 82.00 & 82.00 & 328 & 0 & 0 & -- & -- & -- & --\\
+Stall rule & 85.50 & 81.50 & 83.00 & 84.00 & 83.50 & 334 & 67 & 67 & 9 & 3 & $+6$ & \ijDelta{$+1.50$ [$0.25$, $2.75$]}\\
+Task lookup & 84.00 & 81.50 & 82.50 & 83.00 & 82.75 & 331 & 67 & 45 & 6 & 3 & $+3$ & \ijDelta{$+0.75$ [$-0.11$, $1.61$]}\\
+Visual gate & 84.00 & 81.50 & 83.00 & 82.50 & 82.75 & 331 & 67 & 61 & 6 & 3 & $+3$ & \ijDelta{$+0.75$ [$-0.11$, $1.61$]}\\
+\rowcolor{ijwash}\multicolumn{9}{@{}l|}{Visual gate $-$ stall rule} & 1 & 4 & $-3$ & $-0.75$ [$-1.61$, $0.11$]\\
+\rowcolor{ijwash}\multicolumn{9}{@{}l|}{Visual gate $-$ task lookup} & 1 & 1 & $0$ & $0.00$ [$-0.84$, $0.84$]\\
+\rowcolor{ijwash}\multicolumn{9}{@{}l|}{Stall rule $-$ task lookup} & 3 & 0 & $+3$ & $+0.75$ [$-0.46$, $1.96$]\\
+\ijRule
+\end{tabular*}
+\end{table}

@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+/envs/
+
+# data, runs and weights (see scripts/env.sh)
+/data/
+/runs/
+/checkpoints/
+/third_party/
+*.pt
+*.safetensors
+*.log
+
+# editors and systems
+.DS_Store
+.idea/
+.vscode/
+*.swp

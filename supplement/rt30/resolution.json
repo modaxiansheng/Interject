@@ -1,0 +1,36 @@
+[
+ {
+  "accepted": false,
+  "after": "71b3efaeba69f57bbf58b9ad6711652cae490b385a761d0bcd35c24397268b54",
+  "before": "0006f31680c98993d37e42a9e1493abef54902c24a394607c6c675fbc2dc8ba2",
+  "candidate": 7100063,
+  "interrupted": 30,
+  "record": "615a4d3ec19cbe298e678f22a3dd302ec6a306705bcd2fc43a3fd05155b6b6e5",
+  "unit": "plain.0.rand.put_object_cabinet",
+  "seed_check": {
+   "key": "put_object_cabinet|demo_randomized|7100063",
+   "ok": false,
+   "why": "expert_failed [planner_exceptions=1]",
+   "info": null
+  },
+  "attempt": 3,
+  "preceding": 0
+ },
+ {
+  "accepted": false,
+  "after": "fcb680cbdf7056bdeb9c07c16f73ae5d6806795b9743425eca98d2eef1b08d45",
+  "before": "204ff085cf7b93417cf76a4cb6b48d7b714f2a5e005d2638019cabf8b912ce20",
+  "candidate": 7900075,
+  "interrupted": 30,
+  "record": "4ab9815be80015ddb03921ff8f5b99b0a1d69a02c01a723d2a2cc87e1386749a",
+  "unit": "plain.8.rand.put_object_cabinet",
+  "seed_check": {
+   "key": "put_object_cabinet|demo_randomized|7900075",
+   "ok": false,
+   "why": "expert_failed",
+   "info": null
+  },
+  "attempt": 2,
+  "preceding": 0
+ }
+]

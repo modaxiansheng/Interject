@@ -1,0 +1,20 @@
+{
+ "args": {
+  "label": "cap",
+  "margin": 0.5,
+  "min_conf": 0.85,
+  "pair_weight": "conf",
+  "k1": 2,
+  "flip_margin": 0.75,
+  "flip_min_n": 4,
+  "max_pairs_per_state": 6,
+  "flip_dist": 0.03,
+  "split_seed": 0,
+  "min_step": 0,
+  "min_left": 0,
+  "holdout_frac": 0.2,
+  "holdout_mode": "stratified",
+  "val_frac": 0.2,
+  "val_mode": "stratified"
+ }
+}

@@ -1,0 +1,20 @@
+# Recorded output of experiments/when_to_interrupt/gain_cost.py --bench RC on the same data as effects_robocasa365.txt.
+states 456 tasks 73
+## all 456
+  retry     if fails +2.1 [-2.3, +6.6] | if succeeds -29.2 [-38.4, -20.9] | break-even 93% [81, 100] | foresight+fixed +0.8 [-0.8, +2.5]
+  rephrase  if fails +2.9 [-0.9, +6.7] | if succeeds -5.1 [-9.3, -1.1] | break-even 64% [32, 100] | foresight+fixed +1.1 [-0.3, +2.5]
+  subgoal   if fails +1.0 [-3.6, +5.1] | if succeeds -14.6 [-19.8, -9.9] | break-even 94% [74, 100] | foresight+fixed +0.3 [-1.3, +1.8]
+   best cross +1.2 [-0.3, +2.7] | best naive +10.1 [+7.6, +12.8] | cont fail rate 36.1
+   share where some action beats continue in one run 12.2%; repeat gain given selected +9.5 [-2.2, +21.9]
+## stall 148
+  retry     if fails +9.6 [+0.1, +19.0] | if succeeds -16.9 [-28.7, -7.5] | break-even 64% [42, 97] | foresight+fixed +4.6 [+0.0, +9.0]
+  rephrase  if fails +3.8 [-2.0, +10.2] | if succeeds -20.4 [-29.0, -10.4] | break-even 84% [64, 100] | foresight+fixed +1.8 [-0.9, +4.8]
+  subgoal   if fails +5.3 [-0.8, +11.5] | if succeeds -22.1 [-32.3, -9.9] | break-even 81% [63, 100] | foresight+fixed +2.5 [-0.3, +5.7]
+   best cross +1.9 [-1.0, +5.4] | best naive +12.6 [+8.6, +17.5] | cont fail rate 47.9
+   share where some action beats continue in one run 15.3%; repeat gain given selected +12.6 [-6.9, +31.6]
+## grid 308
+  retry     if fails -2.1 [-7.3, +2.5] | if succeeds -32.7 [-42.3, -23.6] | break-even 100% [93, 100] | foresight+fixed -0.7 [-2.2, +0.8]
+  rephrase  if fails +2.4 [-2.6, +7.0] | if succeeds -0.7 [-3.2, +2.0] | break-even 22% [0, 100] | foresight+fixed +0.8 [-0.8, +2.4]
+  subgoal   if fails -1.5 [-7.6, +4.1] | if succeeds -12.5 [-16.9, -8.6] | break-even 100% [75, 100] | foresight+fixed -0.5 [-2.5, +1.3]
+   best cross +0.9 [-0.7, +2.5] | best naive +9.2 [+6.3, +12.2] | cont fail rate 31.7
+   share where some action beats continue in one run 11.1%; repeat gain given selected +7.9 [-6.2, +22.1]

@@ -1,0 +1,308 @@
+{
+ "binary": {
+  "known|sup|suite=spatial": [
+   43,
+   14,
+   9,
+   190
+  ],
+  "known|sup|perturbation=task": [
+   149,
+   49,
+   2,
+   56
+  ],
+  "known|sup|query=1": [
+   71,
+   69,
+   11,
+   48
+  ],
+  "known|sup|action=pregrasp": [
+   89,
+   76,
+   12,
+   93
+  ],
+  "known|table|suite=spatial": [
+   45,
+   12,
+   1,
+   198
+  ],
+  "known|table|perturbation=task": [
+   158,
+   40,
+   2,
+   56
+  ],
+  "known|table|query=1": [
+   102,
+   68,
+   8,
+   38
+  ],
+  "known|table|action=pregrasp": [
+   75,
+   66,
+   2,
+   22
+  ],
+  "known|sup|suite=goal": [
+   89,
+   18,
+   4,
+   145
+  ],
+  "known|sup|perturbation=lan": [
+   2,
+   4,
+   3,
+   247
+  ],
+  "known|sup|query=none": [
+   195,
+   6,
+   5,
+   477
+  ],
+  "known|sup|action=none": [
+   195,
+   6,
+   5,
+   477
+  ],
+  "known|table|suite=goal": [
+   102,
+   5,
+   2,
+   147
+  ],
+  "known|table|perturbation=lan": [
+   5,
+   1,
+   1,
+   249
+  ],
+  "known|table|query=none": [
+   236,
+   0,
+   0,
+   572
+  ],
+  "known|table|action=none": [
+   236,
+   0,
+   0,
+   572
+  ],
+  "known|sup|suite=10": [
+   123,
+   12,
+   2,
+   119
+  ],
+  "known|sup|perturbation=object": [
+   29,
+   1,
+   9,
+   217
+  ],
+  "known|table|suite=10": [
+   126,
+   9,
+   3,
+   118
+  ],
+  "known|table|perturbation=object": [
+   29,
+   1,
+   4,
+   222
+  ],
+  "known|sup|suite=object": [
+   66,
+   41,
+   6,
+   143
+  ],
+  "known|table|suite=object": [
+   65,
+   42,
+   2,
+   147
+  ],
+  "known|table|action=retry": [
+   27,
+   2,
+   6,
+   16
+  ],
+  "known|sup|query=2": [
+   46,
+   9,
+   4,
+   68
+  ],
+  "known|sup|perturbation=swap": [
+   141,
+   31,
+   7,
+   77
+  ],
+  "known|table|perturbation=swap": [
+   146,
+   26,
+   1,
+   83
+  ],
+  "known|sup|action=retry": [
+   37,
+   3,
+   4,
+   27
+  ],
+  "known|sup|query=3": [
+   9,
+   1,
+   1,
+   4
+  ],
+  "new|sup|suite=goal": [
+   44,
+   4,
+   3,
+   45
+  ],
+  "new|sup|perturbation=object": [
+   21,
+   1,
+   20,
+   54
+  ],
+  "new|sup|query=none": [
+   98,
+   5,
+   3,
+   147
+  ],
+  "new|sup|action=none": [
+   98,
+   5,
+   3,
+   147
+  ],
+  "new|sup|perturbation=lan": [
+   0,
+   0,
+   0,
+   96
+  ],
+  "new|sup|query=1": [
+   28,
+   3,
+   26,
+   6
+  ],
+  "new|sup|action=retry": [
+   33,
+   1,
+   15,
+   11
+  ],
+  "new|sup|suite=spatial": [
+   32,
+   1,
+   1,
+   62
+  ],
+  "new|sup|perturbation=task": [
+   59,
+   11,
+   2,
+   24
+  ],
+  "new|sup|suite=10": [
+   52,
+   0,
+   0,
+   44
+  ],
+  "new|sup|perturbation=swap": [
+   83,
+   3,
+   8,
+   2
+  ],
+  "new|sup|suite=object": [
+   35,
+   10,
+   26,
+   25
+  ],
+  "new|sup|query=2": [
+   27,
+   7,
+   1,
+   23
+  ],
+  "new|sup|action=pregrasp": [
+   32,
+   9,
+   12,
+   18
+  ],
+  "new|sup|query=3": [
+   10,
+   0,
+   0,
+   0
+  ]
+ },
+ "is_object": {
+  "known": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "new": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   0,
+   0
+  ]
+ }
+}

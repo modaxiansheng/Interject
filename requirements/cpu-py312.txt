@@ -1,0 +1,8 @@
+# CPython 3.12 on Linux x86_64. CPU reproduction and test suite only.
+numpy==1.26.4
+scipy==1.11.4
+pillow==10.2.0
+pytest==7.4.4
+iniconfig==2.0.0
+packaging==24.0
+pluggy==1.4.0

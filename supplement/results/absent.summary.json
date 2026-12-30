@@ -1,0 +1,288 @@
+{
+  "all": {
+    "contrasts": [
+      {
+        "action_diff": 32,
+        "flips_both_idle": 16,
+        "flips_same_action": 23,
+        "hi": 1.1921653230217903,
+        "left": "isolated",
+        "lo": -0.8796653230217903,
+        "losses": 14,
+        "n": 1280,
+        "p": 0.7619213779302759,
+        "pp": 0.15625,
+        "right": "absent",
+        "solved_if_changed_left": 3,
+        "solved_if_changed_right": 4,
+        "tasks": 40,
+        "wins": 16
+      },
+      {
+        "action_diff": 64,
+        "flips_both_idle": 16,
+        "flips_same_action": 25,
+        "hi": 2.342813302122785,
+        "left": "actual",
+        "lo": -0.3115633021227848,
+        "losses": 12,
+        "n": 1280,
+        "p": 0.12973453177020605,
+        "pp": 1.015625,
+        "right": "isolated",
+        "solved_if_changed_left": 12,
+        "solved_if_changed_right": 8,
+        "tasks": 40,
+        "wins": 25
+      },
+      {
+        "action_diff": 501,
+        "flips_both_idle": 14,
+        "flips_same_action": 14,
+        "hi": 6.847180876832798,
+        "left": "absent",
+        "lo": -1.2221808768327982,
+        "losses": 44,
+        "n": 1280,
+        "p": 0.16647135778096334,
+        "pp": 2.8125,
+        "right": "reference",
+        "solved_if_changed_left": 86,
+        "solved_if_changed_right": 44,
+        "tasks": 40,
+        "wins": 80
+      }
+    ],
+    "rates": {
+      "absent": {
+        "acted": 501,
+        "checks": 1803,
+        "judged": 0,
+        "labels": {},
+        "matched": 474,
+        "n": 1280,
+        "queried": 1268,
+        "solved": 818
+      },
+      "actual": {
+        "acted": 486,
+        "checks": 1846,
+        "judged": 501,
+        "labels": {
+          "keep": 92,
+          "miss": 182,
+          "uncertain": 227
+        },
+        "matched": 501,
+        "n": 1280,
+        "queried": 1268,
+        "solved": 833
+      },
+      "isolated": {
+        "acted": 500,
+        "checks": 1797,
+        "judged": 0,
+        "labels": {},
+        "matched": 472,
+        "n": 1280,
+        "queried": 1268,
+        "solved": 820
+      },
+      "lookup": {
+        "acted": 219,
+        "checks": 2328,
+        "judged": 0,
+        "labels": {},
+        "matched": 0,
+        "n": 1280,
+        "queried": 1268,
+        "solved": 842
+      },
+      "reference": {
+        "acted": 0,
+        "checks": 2684,
+        "judged": 0,
+        "labels": {},
+        "matched": 0,
+        "n": 1280,
+        "queried": 1269,
+        "solved": 782
+      },
+      "rerun": {
+        "acted": 484,
+        "checks": 1852,
+        "judged": 499,
+        "labels": {
+          "keep": 90,
+          "miss": 185,
+          "uncertain": 224
+        },
+        "matched": 499,
+        "n": 1280,
+        "queried": 1268,
+        "solved": 831
+      },
+      "shuffle": {
+        "acted": 487,
+        "checks": 1853,
+        "judged": 489,
+        "labels": {
+          "keep": 82,
+          "miss": 177,
+          "uncertain": 230
+        },
+        "matched": 489,
+        "n": 1280,
+        "queried": 1269,
+        "solved": 838
+      },
+      "taskonly": {
+        "acted": 182,
+        "checks": 2490,
+        "judged": 0,
+        "labels": {},
+        "matched": 0,
+        "n": 1280,
+        "queried": 1268,
+        "solved": 805
+      }
+    }
+  },
+  "perfect_history": {
+    "contrasts": [
+      {
+        "action_diff": 0,
+        "flips_both_idle": 4,
+        "flips_same_action": 4,
+        "hi": 0.6114986999388611,
+        "left": "isolated",
+        "lo": -0.9952706297634225,
+        "losses": 2,
+        "n": 632,
+        "p": 0.631273623932737,
+        "pp": -0.19188596491228072,
+        "right": "absent",
+        "solved_if_changed_left": 0,
+        "solved_if_changed_right": 0,
+        "tasks": 38,
+        "wins": 2
+      },
+      {
+        "action_diff": 0,
+        "flips_both_idle": 8,
+        "flips_same_action": 8,
+        "hi": 2.1308079166389686,
+        "left": "actual",
+        "lo": -0.26677282891967036,
+        "losses": 2,
+        "n": 632,
+        "p": 0.12370163543711213,
+        "pp": 0.9320175438596491,
+        "right": "isolated",
+        "solved_if_changed_left": 0,
+        "solved_if_changed_right": 0,
+        "tasks": 38,
+        "wins": 6
+      },
+      {
+        "action_diff": 0,
+        "flips_both_idle": 5,
+        "flips_same_action": 5,
+        "hi": 0.15308353815159315,
+        "left": "absent",
+        "lo": -1.7978203802568562,
+        "losses": 5,
+        "n": 632,
+        "p": 0.09597556733028632,
+        "pp": -0.8223684210526315,
+        "right": "reference",
+        "solved_if_changed_left": 0,
+        "solved_if_changed_right": 0,
+        "tasks": 38,
+        "wins": 0
+      }
+    ],
+    "rates": {
+      "absent": {
+        "acted": 0,
+        "checks": 971,
+        "judged": 0,
+        "labels": {},
+        "matched": 0,
+        "n": 632,
+        "queried": 620,
+        "solved": 621
+      },
+      "actual": {
+        "acted": 0,
+        "checks": 964,
+        "judged": 0,
+        "labels": {},
+        "matched": 0,
+        "n": 632,
+        "queried": 620,
+        "solved": 625
+      },
+      "isolated": {
+        "acted": 0,
+        "checks": 972,
+        "judged": 0,
+        "labels": {},
+        "matched": 0,
+        "n": 632,
+        "queried": 620,
+        "solved": 621
+      },
+      "lookup": {
+        "acted": 38,
+        "checks": 940,
+        "judged": 0,
+        "labels": {},
+        "matched": 0,
+        "n": 632,
+        "queried": 620,
+        "solved": 624
+      },
+      "reference": {
+        "acted": 0,
+        "checks": 965,
+        "judged": 0,
+        "labels": {},
+        "matched": 0,
+        "n": 632,
+        "queried": 621,
+        "solved": 626
+      },
+      "rerun": {
+        "acted": 0,
+        "checks": 961,
+        "judged": 0,
+        "labels": {},
+        "matched": 0,
+        "n": 632,
+        "queried": 620,
+        "solved": 627
+      },
+      "shuffle": {
+        "acted": 0,
+        "checks": 969,
+        "judged": 0,
+        "labels": {},
+        "matched": 0,
+        "n": 632,
+        "queried": 621,
+        "solved": 626
+      },
+      "taskonly": {
+        "acted": 102,
+        "checks": 913,
+        "judged": 0,
+        "labels": {},
+        "matched": 0,
+        "n": 632,
+        "queried": 620,
+        "solved": 612
+      }
+    }
+  }
+}

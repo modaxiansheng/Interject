@@ -1,0 +1,308 @@
+{
+  "hist": {
+    "ArrangeBreadBasket": [
+      3,
+      37
+    ],
+    "ArrangeTea": [
+      -2,
+      30
+    ],
+    "BreadSelection": [
+      2,
+      17
+    ],
+    "CategorizeCondiments": [
+      1,
+      12
+    ],
+    "CloseBlenderLid": [
+      -4,
+      32
+    ],
+    "CloseFridge": [
+      0,
+      4
+    ],
+    "CloseToasterOvenDoor": [
+      1,
+      8
+    ],
+    "CoffeeSetupMug": [
+      -1,
+      10
+    ],
+    "CuttingToolSelection": [
+      3,
+      14
+    ],
+    "DeliverStraw": [
+      1,
+      29
+    ],
+    "GarnishPancake": [
+      0,
+      5
+    ],
+    "GatherTableware": [
+      0,
+      16
+    ],
+    "GetToastedBread": [
+      1,
+      56
+    ],
+    "HeatKebabSandwich": [
+      0,
+      52
+    ],
+    "KettleBoiling": [
+      -4,
+      32
+    ],
+    "LoadDishwasher": [
+      -1,
+      8
+    ],
+    "MakeIceLemonade": [
+      3,
+      30
+    ],
+    "OpenCabinet": [
+      1,
+      4
+    ],
+    "PackIdenticalLunches": [
+      3,
+      16
+    ],
+    "PanTransfer": [
+      0,
+      12
+    ],
+    "PickPlaceCounterToCabinet": [
+      0,
+      1
+    ],
+    "PickPlaceCounterToStove": [
+      0,
+      1
+    ],
+    "PickPlaceDrawerToCounter": [
+      0,
+      2
+    ],
+    "PickPlaceSinkToCounter": [
+      0,
+      4
+    ],
+    "PickPlaceToasterToCounter": [
+      -1,
+      6
+    ],
+    "PortionHotDogs": [
+      -2,
+      14
+    ],
+    "PreSoakPan": [
+      1,
+      15
+    ],
+    "PrepareCoffee": [
+      0,
+      45
+    ],
+    "RecycleBottlesByType": [
+      1,
+      23
+    ],
+    "RinseSinkBasin": [
+      5,
+      14
+    ],
+    "ScrubCuttingBoard": [
+      4,
+      15
+    ],
+    "SearingMeat": [
+      0,
+      53
+    ],
+    "SeparateFreezerRack": [
+      -1,
+      20
+    ],
+    "SetUpCuttingStation": [
+      -3,
+      17
+    ],
+    "StackBowlsCabinet": [
+      1,
+      9
+    ],
+    "SteamInMicrowave": [
+      -4,
+      33
+    ],
+    "StirVegetables": [
+      -9,
+      36
+    ],
+    "StoreLeftoversInBowl": [
+      -7,
+      28
+    ],
+    "TurnOffStove": [
+      3,
+      44
+    ],
+    "TurnOnElectricKettle": [
+      -5,
+      8
+    ],
+    "TurnOnSinkFaucet": [
+      -1,
+      6
+    ],
+    "WaffleReheat": [
+      2,
+      47
+    ],
+    "WashFruitColander": [
+      0,
+      35
+    ],
+    "WashLettuce": [
+      0,
+      18
+    ],
+    "WeighIngredients": [
+      4,
+      37
+    ],
+    "gap:0/0": [
+      0,
+      3
+    ],
+    "gap:0/1": [
+      -2,
+      5
+    ],
+    "gap:0/2": [
+      2,
+      16
+    ],
+    "gap:0/3": [
+      8,
+      377
+    ],
+    "gap:0/4": [
+      2,
+      115
+    ],
+    "gap:1/0": [
+      -17,
+      172
+    ],
+    "gap:1/1": [
+      -2,
+      98
+    ],
+    "gap:1/2": [
+      4,
+      118
+    ],
+    "gap:1/3": [
+      0,
+      51
+    ],
+    "grip:0/0": [
+      5,
+      239
+    ],
+    "grip:0/1": [
+      6,
+      181
+    ],
+    "grip:0/2": [
+      -1,
+      96
+    ],
+    "grip:1/0": [
+      12,
+      175
+    ],
+    "grip:1/1": [
+      -29,
+      199
+    ],
+    "grip:1/2": [
+      2,
+      65
+    ],
+    "switch:0": [
+      5,
+      133
+    ],
+    "switch:1": [
+      11,
+      103
+    ],
+    "switch:2": [
+      0,
+      62
+    ],
+    "switch:3": [
+      -4,
+      65
+    ],
+    "switch:4": [
+      -17,
+      592
+    ]
+  },
+  "time": {
+    "ArrangeBreadBasket": 1598,
+    "ArrangeTea": 1538,
+    "BreadSelection": 1554,
+    "CloseBlenderLid": 335,
+    "CloseFridge": 296,
+    "CloseToasterOvenDoor": 174,
+    "CoffeeSetupMug": 229,
+    "CuttingToolSelection": 563,
+    "DeliverStraw": 1048,
+    "GarnishPancake": 1146,
+    "KettleBoiling": 777,
+    "LoadDishwasher": 1011,
+    "MakeIceLemonade": 1614,
+    "NavigateKitchen": 231,
+    "OpenCabinet": 422,
+    "OpenDrawer": 196,
+    "OpenStandMixerHead": 106,
+    "PackIdenticalLunches": 2155,
+    "PickPlaceCounterToCabinet": 257,
+    "PickPlaceCounterToStove": 246,
+    "PickPlaceDrawerToCounter": 337,
+    "PickPlaceSinkToCounter": 253,
+    "PickPlaceToasterToCounter": 243,
+    "PortionHotDogs": 1791,
+    "PreSoakPan": 1137,
+    "RecycleBottlesByType": 1287,
+    "RinseSinkBasin": 997,
+    "ScrubCuttingBoard": 681,
+    "SetUpCuttingStation": 1104,
+    "SlideDishwasherRack": 187,
+    "StackBowlsCabinet": 824,
+    "SteamInMicrowave": 955,
+    "StirVegetables": 1086,
+    "StoreLeftoversInBowl": 1121,
+    "TurnOffStove": 256,
+    "TurnOnElectricKettle": 108,
+    "TurnOnMicrowave": 141,
+    "TurnOnSinkFaucet": 218,
+    "WaffleReheat": 937,
+    "WashFruitColander": 1578,
+    "WashLettuce": 884,
+    "WeighIngredients": 1098
+  }
+}

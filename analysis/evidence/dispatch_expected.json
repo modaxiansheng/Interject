@@ -1,0 +1,276 @@
+{
+ "known": {
+  "totals": {
+   "queries": 1814,
+   "stored_scores": 12584,
+   "language": 7238,
+   "templates": 335,
+   "digits": 3,
+   "flags": 348,
+   "hints": 369,
+   "hint_only": 21,
+   "hint_only_interrupts": 5,
+   "stalled_interventions": 19,
+   "step60_actions": 197,
+   "episodes_with_stall": 254,
+   "regular_share": 94.42815249266862,
+   "flag_acted_pct": 5.459770114942529,
+   "no_flag_acted_pct": 21.964529331514324
+  },
+  "queries_per_episode": [
+   13,
+   446,
+   327,
+   238
+  ],
+  "actions": {
+   "grid": [
+    1144,
+    61,
+    261,
+    0,
+    0
+   ],
+   "both": [
+    28,
+    0,
+    0,
+    0,
+    0
+   ],
+   "off_grid": [
+    301,
+    10,
+    9,
+    0,
+    0
+   ]
+  },
+  "changes": {
+   "none": [
+    683,
+    482,
+    483,
+    6,
+    5,
+    1
+   ],
+   "regular": [
+    322,
+    132,
+    193,
+    76,
+    15,
+    61
+   ],
+   "stall": [
+    19,
+    4,
+    6,
+    3,
+    1,
+    2
+   ],
+   "intervention": [
+    341,
+    136,
+    199,
+    79,
+    16,
+    63
+   ],
+   "all": [
+    1024,
+    618,
+    682,
+    85,
+    21,
+    64
+   ]
+  }
+ },
+ "new": {
+  "totals": {
+   "queries": 729,
+   "stored_scores": 5033,
+   "language": 2893,
+   "templates": 216,
+   "digits": 0,
+   "flags": 174,
+   "hints": 190,
+   "hint_only": 16,
+   "hint_only_interrupts": 3,
+   "stalled_interventions": 18,
+   "step60_actions": 63,
+   "episodes_with_stall": 136,
+   "regular_share": 86.25954198473282,
+   "flag_acted_pct": 10.344827586206897,
+   "no_flag_acted_pct": 20.36036036036036
+  },
+  "queries_per_episode": [
+   0,
+   143,
+   137,
+   104
+  ],
+  "actions": {
+   "grid": [
+    442,
+    47,
+    66,
+    0,
+    0
+   ],
+   "both": [
+    18,
+    0,
+    1,
+    0,
+    0
+   ],
+   "off_grid": [
+    138,
+    13,
+    4,
+    0,
+    0
+   ]
+  },
+  "changes": {
+   "none": [
+    253,
+    150,
+    152,
+    5,
+    3,
+    2
+   ],
+   "regular": [
+    113,
+    53,
+    37,
+    10,
+    26,
+    -16
+   ],
+   "stall": [
+    18,
+    3,
+    2,
+    0,
+    1,
+    -1
+   ],
+   "intervention": [
+    131,
+    56,
+    39,
+    10,
+    27,
+    -17
+   ],
+   "all": [
+    384,
+    206,
+    191,
+    15,
+    30,
+    -15
+   ]
+  }
+ },
+ "all": {
+  "totals": {
+   "queries": 2543,
+   "stored_scores": 17617,
+   "language": 10131,
+   "templates": 551,
+   "digits": 3,
+   "flags": 522,
+   "hints": 559,
+   "hint_only": 37,
+   "hint_only_interrupts": 8,
+   "stalled_interventions": 37,
+   "step60_actions": 260,
+   "episodes_with_stall": 390,
+   "regular_share": 92.16101694915254,
+   "flag_acted_pct": 7.088122605363985,
+   "no_flag_acted_pct": 21.523998020781793
+  },
+  "queries_per_episode": [
+   13,
+   589,
+   464,
+   342
+  ],
+  "actions": {
+   "grid": [
+    1586,
+    108,
+    327,
+    0,
+    0
+   ],
+   "both": [
+    46,
+    0,
+    1,
+    0,
+    0
+   ],
+   "off_grid": [
+    439,
+    23,
+    13,
+    0,
+    0
+   ]
+  },
+  "changes": {
+   "none": [
+    936,
+    632,
+    635,
+    11,
+    8,
+    3
+   ],
+   "regular": [
+    435,
+    185,
+    230,
+    86,
+    41,
+    45
+   ],
+   "stall": [
+    37,
+    7,
+    8,
+    3,
+    2,
+    1
+   ],
+   "intervention": [
+    472,
+    192,
+    238,
+    89,
+    43,
+    46
+   ],
+   "all": [
+    1408,
+    824,
+    873,
+    100,
+    51,
+    49
+   ]
+  }
+ },
+ "gap_regular": 10.123697916666666,
+ "gap_stall": 0.45572916666666663,
+ "gap_none": -0.4231770833333333,
+ "gap_all": 10.15625
+}

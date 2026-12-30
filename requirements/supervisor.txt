@@ -1,0 +1,13 @@
+# Environment of everything that loads Qwen3.5-4B (PY_SUP): training, scoring, the supervisor server, the candidate proposer and the object localiser.
+# Python 3.11.  transformers knows the model type qwen3_5 since 5.2.0; the policy needs 4.57.6, so this must be a second environment.
+# The experiments used the policy environment with only transformers and huggingface_hub replaced by the versions below.
+torch==2.7.1
+transformers==5.14.0
+huggingface_hub==1.33.0
+tokenizers==0.23.0rc0
+safetensors==0.9.0rc1
+numpy==1.26.4
+pillow==13.0.0
+torchvision==0.22.1
+# scipy is needed only by experiments/training_signal/run.sh power and experiments/transfer/power.py
+scipy==1.17.1

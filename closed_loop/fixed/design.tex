@@ -1,0 +1,11 @@
+\clearpage
+\subsection{Which decisions change outcomes?}
+\label{app:onecorrection}
+\paragraph{One corrective action for every controller.}
+We isolate timing by holding the corrective motion and instruction fixed. On RoboTwin, ten tasks, two scene conditions and six independent streams each yield ten expert-approved starts per cell. The streams begin at $6.1$ through $6.6$ million in increments of $100{,}000$. Every controller runs independently on every start, with the original instruction throughout. We fix the policy before collecting these starts and analyze all six streams together.
+
+\paragraph{When does historical evidence support resetting?}
+We measure the net effect of resetting at the first stall for each task in two separate calibration cohorts of 200 starts per task. A task qualifies when at least one net count is positive and neither is negative. If both are positive, the effect replicates. At a stall on a qualifying task, Interject resets for a replicated effect or an agreed visual miss. With no historical disruptions it also resets unless Qwen sees useful contact.
+
+\paragraph{When is waiting costly?}
+At the time check in \cref{tab:recoverytime}, a qualifying task with at least 20 observations and recovery probability of at least 25\% continues. With at least 20 observations, at most 10\% recovery and a replicated effect, Interject resets unless Qwen sees useful contact. Otherwise it requires an agreed miss. The history gate uses identical evidence and treats the visual judgment as uncertain. The VLA, stall rule and task lookup use the same decision rules as in \cref{tab:liveinputs}.

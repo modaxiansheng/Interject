@@ -1,0 +1,8 @@
+\paragraph{An early reset at the cabinet.}
+The two differences from the history gate occur on the cabinet task. Qwen judges a miss at step 300. Resetting at that point fails twice. The history gate waits for a stall at step 350 and succeeds twice. The two policies agree on the corrective motion and differ on when to release the gripper.
+
+\paragraph{Consistency across tasks.}
+Relative to the VLA, Interject turns 21 failures into successes and five successes into failures. The 16 net gains arise on four tasks. Removing any single task leaves a positive mean change between 0.83 and 1.48 points. Against the stall rule, eight gains and ten losses give a negative mean change, and removing one task can reverse its sign. Both controls matter when interpreting an apparent rescue.
+
+\paragraph{Study populations.}
+The expert admits 1,200 of 2,478 candidate starts for this study. The four-stream RoboTwin experiment in \cref{tab:live} admits 800 of 1,689. All controllers receive the same instruction within a start. We report each experiment on its own population and give each task equal weight.

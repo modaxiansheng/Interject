@@ -1,0 +1,143 @@
+{
+ "historical_to_fresh": {
+  "tasks": 50,
+  "all": {
+   "N": 2500,
+   "base": 1458,
+   "arm": 1451,
+   "gained": 143,
+   "lost": 150,
+   "net": -7
+  },
+  "changed_policy": {
+   "N": 0,
+   "base": 0,
+   "arm": 0,
+   "gained": 0,
+   "lost": 0,
+   "net": 0
+  },
+  "unchanged_policy": {
+   "N": 2500,
+   "base": 1458,
+   "arm": 1451,
+   "gained": 143,
+   "lost": 150,
+   "net": -7
+  },
+  "effect_pp": [
+   -0.28,
+   -1.5690469245376257,
+   1.0090469245376257
+  ]
+ },
+ "fresh_to_stall_retry_any": {
+  "tasks": 50,
+  "all": {
+   "N": 2500,
+   "base": 1451,
+   "arm": 1432,
+   "gained": 180,
+   "lost": 199,
+   "net": -19
+  },
+  "changed_policy": {
+   "N": 837,
+   "base": 318,
+   "arm": 264,
+   "gained": 71,
+   "lost": 125,
+   "net": -54
+  },
+  "unchanged_policy": {
+   "N": 1663,
+   "base": 1133,
+   "arm": 1168,
+   "gained": 109,
+   "lost": 74,
+   "net": 35
+  },
+  "effect_pp": [
+   -0.76,
+   -2.557015184621605,
+   1.0370151846216047
+  ]
+ },
+ "historical_to_stall_retry_any": {
+  "tasks": 50,
+  "all": {
+   "N": 2500,
+   "base": 1458,
+   "arm": 1432,
+   "gained": 180,
+   "lost": 206,
+   "net": -26
+  },
+  "changed_policy": {
+   "N": 837,
+   "base": 311,
+   "arm": 264,
+   "gained": 74,
+   "lost": 121,
+   "net": -47
+  },
+  "unchanged_policy": {
+   "N": 1663,
+   "base": 1147,
+   "arm": 1168,
+   "gained": 106,
+   "lost": 85,
+   "net": 21
+  },
+  "effect_pp": [
+   -1.04,
+   -2.8637831550692523,
+   0.7837831550692522
+  ]
+ },
+ "comparisons": {
+  "same_as_plain": [
+   "sup",
+   "base_logp"
+  ],
+  "trained_minus_stall": {
+   "delta": 19,
+   "pp": [
+    0.76,
+    -1.0370151846216047,
+    2.557015184621605
+   ],
+   "counts": [
+    22,
+    11,
+    17
+   ]
+  },
+  "base_minus_stall": {
+   "delta": 19,
+   "pp": [
+    0.76,
+    -1.0370151846216047,
+    2.557015184621605
+   ],
+   "counts": [
+    22,
+    11,
+    17
+   ]
+  },
+  "trained_minus_base": {
+   "delta": 0,
+   "pp": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "counts": [
+    0,
+    50,
+    0
+   ]
+  }
+ }
+}

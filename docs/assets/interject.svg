@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 128" role="img" aria-label="Interject">
+<title>Interject</title>
+<rect width="540" height="128" rx="10" fill="#fbfcfe"/>
+<g transform="translate(46 7)" stroke-width="7" stroke-linecap="round" fill="none">
+<path d="M3 74H98" stroke="#172b42"/>
+<path d="M32 74C61 74 47 36 79 36H98" stroke="#9d1c30"/>
+<circle cx="98" cy="74" r="9" fill="#172b42"/><circle cx="98" cy="36" r="9" fill="#9d1c30"/>
+</g>
+<text x="178" y="93" font-family="Georgia,Times New Roman,serif" font-size="97" font-weight="700" letter-spacing="-4" fill="#172b42">Interject<tspan fill="#9d1c30">.</tspan></text>
+</svg>

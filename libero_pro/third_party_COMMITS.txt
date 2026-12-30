@@ -1,0 +1,7 @@
+# Commits of the third-party code that the LIBERO-PRO results were made with.  The file is hashed into the identity of every closed-loop record,
+# so update it when you change a version: results of different versions are then never mixed.
+RPent 886b3b274d3dd30bbc15615ea512d65ae90bc8b3 https://github.com/RLinf/RPent
+openpi a560f4dd8205b8423ecd4c8a0fabb5f54140b8a0 https://github.com/RLinf/openpi (branch rpent)
+LIBERO a8323074d93a09e32bd898630a70531b1f51bc77 https://github.com/RLinf/LIBERO (branch rpent)
+LIBERO-PRO d1e11fb181b8544487d27742c0caa3a4d46452ad https://github.com/RLinf/LIBERO-PRO (branch rpent)
+sam3 c1f6b1e83967c912f675d8975d437ccdc41e17d8 https://github.com/RLinf/sam3 (branch main)

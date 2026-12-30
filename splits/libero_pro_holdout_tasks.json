@@ -1,0 +1,4 @@
+{
+ "note": "LIBERO-PRO base tasks (base suite : task number) that are held out from supervisor training, in all four perturbations",
+ "holdout_tasks": ["10:0", "10:4", "goal:2", "goal:6", "object:0", "object:4", "spatial:3", "spatial:7"]
+}

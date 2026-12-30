@@ -1,0 +1,26 @@
+# Same environment: packages whose manylinux 2.17 wheels were used (--python-platform x86_64-manylinux_2_17).
+av==14.2.0
+cffi==2.1.1
+chardet==7.7.0
+cryptography==51.0.1
+fonttools==4.69.1
+google_crc32c==1.9.1
+kiwisolver==1.5.1
+markupsafe==3.0.4
+matplotlib==3.11.2
+mplib==0.2.1
+msgpack==1.2.4
+numcodecs==0.16.6
+numpy==1.26.4
+opencv_python==4.10.0.84
+opencv_python_headless==4.10.0.84
+pyyaml==6.0.5
+rpds_py==2026.9.1
+scikit_image==0.24.0
+scipy==1.10.1
+toppra==0.6.11
+triton==3.0.0
+wandb==0.23.0
+wcwidth==0.9.6
+xatlas==0.0.11
+xxhash==4.1.0

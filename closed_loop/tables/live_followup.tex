@@ -1,0 +1,33 @@
+\begin{table}[!htbp]
+\caption{\textbf{RoboTwin 2.0 follow-ups after the second round.} Both were designed after the outcomes of the 400 second-round starts in \cref{tab:rounds} and are not confirmatory. Columns as in \cref{tab:rounds}. In the second follow-up the only action of every controller is a reset under the original instruction.}
+\label{tab:followup}
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}l|rrr|rrr|l@{}}
+\ijRule
+Controller & Success (\%) & Solved & Act & Gain & Loss & Net & $\Delta$ vs.\ VLA [95\% CI]\\
+\ijLine
+\ijGroup{8}{First follow-up\quad\rmfamily\mdseries\small 10 tasks $\cdot$ 800 starts}
+\ijBase{VLA alone} & 83.62 & 669 & 0 & -- & -- & -- & --\\
+Stall rule & 85.12 & 681 & 126 & 20 & 8 & $+12$ & \ijDelta{$+1.500$ [$-2.00$, $5.00$]}\\
+Task lookup & 85.38 & 683 & 87 & 20 & 6 & $+14$ & \ijDelta{$+1.750$ [$-1.63$, $5.13$]}\\
+History gate & 85.38 & 683 & 136 & 22 & 8 & $+14$ & \ijDelta{$+1.750$ [$-1.83$, $5.33$]}\\
+Visual gate & 85.25 & 682 & 133 & 21 & 8 & $+13$ & \ijDelta{$+1.625$ [$-1.70$, $4.95$]}\\
+\rowcolor{ijwash}\multicolumn{4}{@{}l|}{Visual gate $-$ stall rule} & 3 & 2 & $+1$ & $+0.125$ [$-0.53$, $0.78$]\\
+\rowcolor{ijwash}\multicolumn{4}{@{}l|}{Visual gate $-$ task lookup} & 3 & 4 & $-1$ & $-0.125$ [$-1.01$, $0.76$]\\
+\rowcolor{ijwash}\multicolumn{4}{@{}l|}{Visual gate $-$ history gate} & 0 & 1 & $-1$ & $-0.125$ [$-0.41$, $0.16$]\\
+\rowcolor{ijwash}\multicolumn{4}{@{}l|}{History gate $-$ task lookup} & 3 & 3 & $0$ & $0.000$ [$-0.84$, $0.84$]\\
+\ijLine
+\ijGroup{8}{Second follow-up, one action\quad\rmfamily\mdseries\small 10 tasks $\cdot$ 1{,}200 starts}
+\ijBase{VLA alone} & 81.67 & 980 & 0 & -- & -- & -- & --\\
+Stall rule & 83.17 & 998 & 184 & 26 & 8 & $+18$ & \ijDelta{$+1.500$ [$0.25$, $2.75$]}\\
+Task lookup & 82.67 & 992 & 125 & 17 & 5 & $+12$ & \ijDelta{$+1.000$ [$-0.31$, $2.31$]}\\
+History gate & 83.17 & 998 & 156 & 23 & 5 & $+18$ & \ijDelta{$+1.500$ [$0.10$, $2.90$]}\\
+Visual gate & 83.00 & 996 & 158 & 21 & 5 & $+16$ & \ijDelta{$+1.333$ [$-0.11$, $2.77$]}\\
+\rowcolor{ijwash}\multicolumn{4}{@{}l|}{Visual gate $-$ stall rule} & 8 & 10 & $-2$ & $-0.167$ [$-1.28$, $0.95$]\\
+\rowcolor{ijwash}\multicolumn{4}{@{}l|}{Visual gate $-$ task lookup} & 5 & 1 & $+4$ & $+0.333$ [$-0.47$, $1.14$]\\
+\rowcolor{ijwash}\multicolumn{4}{@{}l|}{Visual gate $-$ history gate} & 0 & 2 & $-2$ & $-0.167$ [$-0.54$, $0.21$]\\
+\rowcolor{ijwash}\multicolumn{4}{@{}l|}{History gate $-$ task lookup} & 7 & 1 & $+6$ & $+0.500$ [$-0.35$, $1.35$]\\
+\ijRule
+\end{tabular*}
+\end{table}

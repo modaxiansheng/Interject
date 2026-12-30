@@ -1,0 +1,22 @@
+\begin{table*}[t!]
+\caption{\textbf{Five controllers on matched starts (second round).} On RoboCasa365 the arms share one rollout until their decisions differ; elsewhere each arm is a separate run. Inputs: M, the robot\textquotesingle s own motion; H, outcomes of earlier episodes on the same task and, on LIBERO-PRO, perturbation type; I, image judgments by an untrained Qwen3.5-4B. $^\dagger$On RoboCasa365 and RoboTwin the lookup acts only at a stall. The two gates also differ in triggers and actions (\cref{app:roundtwo}). Act counts episodes with a correction. $\Delta$ is the paired change in success over the VLA alone in percentage points, with a 95\% $t$ interval over tasks. \Cref{tab:rounds,tab:roundone} give the two rounds by condition.}
+\label{tab:live}
+\centering\footnotesize
+\setlength{\tabcolsep}{2pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}l|rrl|rrl|rrl@{}}
+\ijRule
+ & \multicolumn{3}{c|}{\sffamily\bfseries LIBERO-PRO\enspace\rmfamily\mdseries 960 starts} & \multicolumn{3}{c|}{\sffamily\bfseries RoboCasa365\enspace\rmfamily\mdseries 900 starts} & \multicolumn{3}{c}{\sffamily\bfseries RoboTwin 2.0\enspace\rmfamily\mdseries 400 starts}\\
+Controller (inputs) & Succ. & Act & \ijActive{$\Delta$} [95\% CI] & Succ. & Act & \ijActive{$\Delta$} [95\% CI] & Succ. & Act & \ijActive{$\Delta$} [95\% CI]\\
+\ijLine
+\ijBase{VLA alone} & 58.75 & 0 & -- & 60.56 & 0 & -- & 82.50 & 0 & --\\
+Stall rule (M) & 55.94 & 352 & \ijDelta{$-2.81$ [$-4.91$, $-0.71$]} & 59.89 & 309 & \ijDelta{$-0.67$ [$-2.49$, $1.16$]} & 84.50 & 62 & \ijDelta{$+2.00$ [$-0.77$, $4.77$]}\\
+Task lookup (H)$^\dagger$ & 62.71 & 164 & \ijDelta{$+3.96$ [$0.81$, $7.11$]} & 60.33 & 98 & \ijDelta{$-0.22$ [$-1.33$, $0.88$]} & 84.25 & 44 & \ijDelta{$+1.75$ [$-1.05$, $4.55$]}\\
+History gate (H+M) & 63.23 & 389 & \ijDelta{$+4.48$ [$0.79$, $8.17$]} & 60.89 & 164 & \ijDelta{$+0.33$ [$-1.04$, $1.70$]} & 85.50 & 80 & \ijDelta{$+3.00$ [$-1.45$, $7.45$]}\\
+Visual gate (H+M+I) & 63.65 & 376 & \ijDelta{$+4.90$ [$1.50$, $8.30$]} & 61.33 & 198 & \ijDelta{$+0.78$ [$-0.65$, $2.20$]} & 84.25 & 65 & \ijDelta{$+1.75$ [$-1.18$, $4.68$]}\\
+\ijLine
+Visual $-$ history gate & \multicolumn{3}{c|}{$+0.42$ [$-0.86$, $1.69$]} & \multicolumn{3}{c|}{$+0.44$ [$0.01$, $0.88$]} & \multicolumn{3}{c}{$-1.25$ [$-4.20$, $1.70$]}\\
+Visual $-$ task lookup & \multicolumn{3}{c|}{$+0.94$ [$-0.62$, $2.49$]} & \multicolumn{3}{c|}{$+1.00$ [$-0.22$, $2.22$]} & \multicolumn{3}{c}{$0.00$ [$-0.84$, $0.84$]}\\
+History $-$ task lookup & \multicolumn{3}{c|}{$+0.52$ [$-1.37$, $2.41$]} & \multicolumn{3}{c|}{$+0.56$ [$-0.51$, $1.63$]} & \multicolumn{3}{c}{$+1.25$ [$-1.93$, $4.43$]}\\
+\ijRule
+\end{tabular*}
+\end{table*}

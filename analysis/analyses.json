@@ -1,0 +1,128 @@
+{
+  "motion": {
+    "motion": 0.00011
+  },
+  "reuse_stats": {
+    "reuse": 0.00011
+  },
+  "stability": {
+    "stability": 0.00011
+  },
+  "original_rates": {
+    "original_rates": 1e-08
+  },
+  "decision": {
+    "decision": 1e-08
+  },
+  "choice": {
+    "choice": 1e-08
+  },
+  "wording": {
+    "wording": 1e-08
+  },
+  "length": {
+    "length": 1e-08
+  },
+  "detector": {
+    "detector": 1e-08
+  },
+  "signal": {
+    "signal": 5.001e-05
+  },
+  "familiarity": {
+    "familiarity": 1e-08
+  },
+  "selection": {
+    "selection": 1e-08
+  },
+  "suites": {
+    "suites": 1e-08
+  },
+  "query_cost": {
+    "query_cost": 1e-08
+  },
+  "object": {
+    "object": 1e-08
+  },
+  "object_profiles": {
+    "object_profiles": 1e-08
+  },
+  "object_delta": {
+    "object_delta": 1e-08
+  },
+  "lift": {
+    "lift": 1e-08
+  },
+  "liftpair": {
+    "liftpair": 1e-08
+  },
+  "pool": {
+    "pool": 1e-08
+  },
+  "band": {
+    "band": 1e-08
+  },
+  "robotwin": {
+    "robotwin": 1e-08
+  },
+  "replay_rt": {
+    "replay_rt": 1e-08
+  },
+  "stalls": {
+    "stalls": 1e-08
+  },
+  "timing": {
+    "timing": 1e-08
+  },
+  "window": {
+    "window": 1e-08
+  },
+  "transfer": {
+    "transfer": 1e-08
+  },
+  "episodes": {
+    "episodes": 1e-08
+  },
+  "eligibility": {
+    "eligibility": 1e-08
+  },
+  "dispatch": {
+    "dispatch": 1e-08
+  },
+  "closed": {
+    "paired_LP": 1e-08,
+    "paired_RC": 1e-08,
+    "paired_RT": 1e-08
+  },
+  "influence": {
+    "influence_LP": 1e-08,
+    "influence_RC": 1e-08,
+    "influence_RT": 1e-08
+  },
+  "strata": {
+    "strata_LP": 1e-08,
+    "strata_RC": 1e-08,
+    "strata_RT": 1e-08
+  },
+  "budget": {
+    "budget_LP": 1e-08,
+    "budget_RC": 1e-08,
+    "budget_RT": 1e-08
+  },
+  "trigger": {
+    "trace_LP": 1e-08,
+    "trace_RC": 1e-08,
+    "trace_RT": 1e-08
+  },
+  "reach": {
+    "reach_LP": 1e-08,
+    "reach_RC": 1e-08,
+    "reach_RT": 1e-08
+  },
+  "independent": {
+    "independent": 1e-08
+  },
+  "path_clock": {
+    "path_clock": 0.0
+  }
+}

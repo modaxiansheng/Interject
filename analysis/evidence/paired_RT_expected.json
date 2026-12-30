@@ -1,0 +1,143 @@
+{
+ "historical_to_fresh": {
+  "tasks": 10,
+  "all": {
+   "N": 2000,
+   "base": 1629,
+   "arm": 1629,
+   "gained": 0,
+   "lost": 0,
+   "net": 0
+  },
+  "changed_policy": {
+   "N": 0,
+   "base": 0,
+   "arm": 0,
+   "gained": 0,
+   "lost": 0,
+   "net": 0
+  },
+  "unchanged_policy": {
+   "N": 2000,
+   "base": 1629,
+   "arm": 1629,
+   "gained": 0,
+   "lost": 0,
+   "net": 0
+  },
+  "effect_pp": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "fresh_to_stall": {
+  "tasks": 10,
+  "all": {
+   "N": 2000,
+   "base": 1629,
+   "arm": 1642,
+   "gained": 33,
+   "lost": 20,
+   "net": 13
+  },
+  "changed_policy": {
+   "N": 285,
+   "base": 31,
+   "arm": 44,
+   "gained": 33,
+   "lost": 20,
+   "net": 13
+  },
+  "unchanged_policy": {
+   "N": 1715,
+   "base": 1598,
+   "arm": 1598,
+   "gained": 0,
+   "lost": 0,
+   "net": 0
+  },
+  "effect_pp": [
+   0.65,
+   -0.176882997386423,
+   1.476882997386423
+  ]
+ },
+ "historical_to_stall": {
+  "tasks": 10,
+  "all": {
+   "N": 2000,
+   "base": 1629,
+   "arm": 1642,
+   "gained": 33,
+   "lost": 20,
+   "net": 13
+  },
+  "changed_policy": {
+   "N": 285,
+   "base": 31,
+   "arm": 44,
+   "gained": 33,
+   "lost": 20,
+   "net": 13
+  },
+  "unchanged_policy": {
+   "N": 1715,
+   "base": 1598,
+   "arm": 1598,
+   "gained": 0,
+   "lost": 0,
+   "net": 0
+  },
+  "effect_pp": [
+   0.65,
+   -0.176882997386423,
+   1.476882997386423
+  ]
+ },
+ "comparisons": {
+  "same_as_plain": [
+   "sup",
+   "base_logp"
+  ],
+  "trained_minus_stall": {
+   "delta": -13,
+   "pp": [
+    -0.65,
+    -1.476882997386423,
+    0.176882997386423
+   ],
+   "counts": [
+    1,
+    4,
+    5
+   ]
+  },
+  "base_minus_stall": {
+   "delta": -13,
+   "pp": [
+    -0.65,
+    -1.476882997386423,
+    0.176882997386423
+   ],
+   "counts": [
+    1,
+    4,
+    5
+   ]
+  },
+  "trained_minus_base": {
+   "delta": 0,
+   "pp": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "counts": [
+    0,
+    10,
+    0
+   ]
+  }
+ }
+}

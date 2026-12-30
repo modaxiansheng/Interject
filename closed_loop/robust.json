@@ -1,0 +1,472 @@
+{
+  "lp": {
+    "clock": {
+      "maximum": 0.6410256410256411,
+      "minimum": 0.10683760683760683,
+      "negative": 7,
+      "net": 4,
+      "positive": 7,
+      "sign_p": 0.6292724609375,
+      "tied": 26
+    },
+    "coverage": {
+      "groups": {
+        "clock": {
+          "baseline": {
+            "gain": 6,
+            "loss": 2,
+            "n": 26,
+            "net": 4
+          },
+          "both": {
+            "gain": 7,
+            "loss": 6,
+            "n": 363,
+            "net": 1
+          },
+          "neither": {
+            "gain": 4,
+            "loss": 5,
+            "n": 558,
+            "net": -1
+          },
+          "ours": {
+            "gain": 0,
+            "loss": 0,
+            "n": 13,
+            "net": 0
+          }
+        },
+        "lookup": {
+          "baseline": {
+            "gain": 3,
+            "loss": 1,
+            "n": 28,
+            "net": 2
+          },
+          "both": {
+            "gain": 4,
+            "loss": 4,
+            "n": 136,
+            "net": 0
+          },
+          "neither": {
+            "gain": 11,
+            "loss": 5,
+            "n": 556,
+            "net": 6
+          },
+          "ours": {
+            "gain": 11,
+            "loss": 10,
+            "n": 240,
+            "net": 1
+          }
+        },
+        "rule": {
+          "baseline": {
+            "gain": 28,
+            "loss": 7,
+            "n": 113,
+            "net": 21
+          },
+          "both": {
+            "gain": 29,
+            "loss": 4,
+            "n": 239,
+            "net": 25
+          },
+          "neither": {
+            "gain": 1,
+            "loss": 2,
+            "n": 471,
+            "net": -1
+          },
+          "ours": {
+            "gain": 33,
+            "loss": 4,
+            "n": 137,
+            "net": 29
+          }
+        }
+      },
+      "p50": 1.46245,
+      "p95": 1.8959,
+      "reference": {
+        "0": [
+          0,
+          21,
+          74,
+          26,
+          275
+        ],
+        "1": [
+          11,
+          506,
+          4,
+          20,
+          23
+        ]
+      },
+      "timed": 372
+    },
+    "decisions": {
+      "agree": 210,
+      "called": 344,
+      "cue": 0,
+      "keep": 93,
+      "miss": 117,
+      "pregrasp": 350,
+      "queries": 372,
+      "retry": 0,
+      "subgoal": 26
+    },
+    "lookup": {
+      "maximum": 1.1752136752136753,
+      "minimum": 0.42735042735042733,
+      "negative": 8,
+      "net": 9,
+      "positive": 11,
+      "sign_p": 0.3020439147949219,
+      "tied": 21
+    },
+    "plain": {
+      "maximum": 5.448717948717949,
+      "minimum": 3.952991452991453,
+      "negative": 6,
+      "net": 47,
+      "positive": 19,
+      "sign_p": 0.004799783229827881,
+      "tied": 15
+    },
+    "rule": {
+      "maximum": 8.333333333333334,
+      "minimum": 6.837606837606837,
+      "negative": 4,
+      "net": 74,
+      "positive": 28,
+      "sign_p": 7.060868665575981e-05,
+      "tied": 8
+    }
+  },
+  "rc": {
+    "clock": {
+      "maximum": 0.45351473922902497,
+      "minimum": 0.3401360544217687,
+      "negative": 0,
+      "net": 4,
+      "positive": 4,
+      "sign_p": 0.125,
+      "tied": 46
+    },
+    "coverage": {
+      "groups": {
+        "clock": {
+          "baseline": {
+            "gain": 0,
+            "loss": 0,
+            "n": 11,
+            "net": 0
+          },
+          "both": {
+            "gain": 0,
+            "loss": 0,
+            "n": 153,
+            "net": 0
+          },
+          "neither": {
+            "gain": 0,
+            "loss": 0,
+            "n": 691,
+            "net": 0
+          },
+          "ours": {
+            "gain": 5,
+            "loss": 1,
+            "n": 45,
+            "net": 4
+          }
+        },
+        "lookup": {
+          "baseline": {
+            "gain": 3,
+            "loss": 0,
+            "n": 23,
+            "net": 3
+          },
+          "both": {
+            "gain": 1,
+            "loss": 0,
+            "n": 75,
+            "net": 1
+          },
+          "neither": {
+            "gain": 0,
+            "loss": 0,
+            "n": 679,
+            "net": 0
+          },
+          "ours": {
+            "gain": 11,
+            "loss": 6,
+            "n": 123,
+            "net": 5
+          }
+        },
+        "rule": {
+          "baseline": {
+            "gain": 18,
+            "loss": 6,
+            "n": 134,
+            "net": 12
+          },
+          "both": {
+            "gain": 3,
+            "loss": 3,
+            "n": 175,
+            "net": 0
+          },
+          "neither": {
+            "gain": 0,
+            "loss": 0,
+            "n": 568,
+            "net": 0
+          },
+          "ours": {
+            "gain": 1,
+            "loss": 0,
+            "n": 23,
+            "net": 1
+          }
+        }
+      },
+      "p50": 0.7222500000000001,
+      "p95": 1.4855,
+      "reference": {
+        "0": [
+          0,
+          28,
+          0,
+          187,
+          140
+        ],
+        "1": [
+          58,
+          322,
+          0,
+          107,
+          58
+        ]
+      },
+      "timed": 644
+    },
+    "decisions": {
+      "agree": 164,
+      "badframes": 2,
+      "called": 492,
+      "cue": 0,
+      "forks": 356,
+      "keep": 100,
+      "miss": 64,
+      "pregrasp": 0,
+      "queries": 644,
+      "retry": 159,
+      "subgoal": 39
+    },
+    "lookup": {
+      "maximum": 1.2471655328798186,
+      "minimum": 0.6802721088435374,
+      "negative": 4,
+      "net": 9,
+      "positive": 10,
+      "sign_p": 0.153564453125,
+      "tied": 36
+    },
+    "plain": {
+      "maximum": 1.1337868480725624,
+      "minimum": 0.5668934240362812,
+      "negative": 6,
+      "net": 7,
+      "positive": 12,
+      "sign_p": 0.3564605712890625,
+      "tied": 32
+    },
+    "rule": {
+      "maximum": 1.5873015873015872,
+      "minimum": 1.0204081632653061,
+      "negative": 2,
+      "net": 13,
+      "positive": 8,
+      "sign_p": 0.046875,
+      "tied": 40
+    }
+  },
+  "rt": {
+    "clock": {
+      "maximum": 0.0,
+      "minimum": -1.6666666666666667,
+      "negative": 2,
+      "net": -5,
+      "positive": 1,
+      "sign_p": 0.75,
+      "tied": 7
+    },
+    "coverage": {
+      "groups": {
+        "clock": {
+          "baseline": {
+            "gain": 2,
+            "loss": 4,
+            "n": 15,
+            "net": -2
+          },
+          "both": {
+            "gain": 0,
+            "loss": 3,
+            "n": 65,
+            "net": -3
+          },
+          "neither": {
+            "gain": 0,
+            "loss": 0,
+            "n": 320,
+            "net": 0
+          },
+          "ours": {
+            "gain": 0,
+            "loss": 0,
+            "n": 0,
+            "net": 0
+          }
+        },
+        "lookup": {
+          "baseline": {
+            "gain": 0,
+            "loss": 0,
+            "n": 0,
+            "net": 0
+          },
+          "both": {
+            "gain": 0,
+            "loss": 0,
+            "n": 44,
+            "net": 0
+          },
+          "neither": {
+            "gain": 0,
+            "loss": 0,
+            "n": 335,
+            "net": 0
+          },
+          "ours": {
+            "gain": 1,
+            "loss": 1,
+            "n": 21,
+            "net": 0
+          }
+        },
+        "rule": {
+          "baseline": {
+            "gain": 0,
+            "loss": 0,
+            "n": 0,
+            "net": 0
+          },
+          "both": {
+            "gain": 0,
+            "loss": 0,
+            "n": 62,
+            "net": 0
+          },
+          "neither": {
+            "gain": 0,
+            "loss": 0,
+            "n": 335,
+            "net": 0
+          },
+          "ours": {
+            "gain": 0,
+            "loss": 1,
+            "n": 3,
+            "net": -1
+          }
+        }
+      },
+      "p50": 0.8109999999999999,
+      "p95": 2.482,
+      "reference": {
+        "0": [
+          0,
+          0,
+          0,
+          12,
+          58
+        ],
+        "1": [
+          320,
+          0,
+          0,
+          3,
+          7
+        ]
+      },
+      "timed": 90
+    },
+    "decisions": {
+      "agree": 28,
+      "called": 80,
+      "cue": 15,
+      "keep": 10,
+      "miss": 18,
+      "prefix": {
+        "clock": [
+          400,
+          400
+        ],
+        "interject": [
+          400,
+          400
+        ],
+        "lookup": [
+          395,
+          400
+        ],
+        "rule": [
+          400,
+          400
+        ]
+      },
+      "pregrasp": 0,
+      "queries": 90,
+      "retry": 65,
+      "subgoal": 0
+    },
+    "lookup": {
+      "maximum": 0.2777777777777778,
+      "minimum": -0.2777777777777778,
+      "negative": 1,
+      "net": 0,
+      "positive": 1,
+      "sign_p": 1.0,
+      "tied": 8
+    },
+    "plain": {
+      "maximum": 2.2222222222222223,
+      "minimum": 0.5555555555555556,
+      "negative": 1,
+      "net": 7,
+      "positive": 4,
+      "sign_p": 0.3125,
+      "tied": 5
+    },
+    "rule": {
+      "maximum": 0.0,
+      "minimum": -0.2777777777777778,
+      "negative": 1,
+      "net": -1,
+      "positive": 0,
+      "sign_p": 1.0,
+      "tied": 9
+    }
+  }
+}

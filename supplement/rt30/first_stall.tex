@@ -1,0 +1,62 @@
+\clearpage
+\section{Can checkpoint gains predict the value of reaching at a stall?}
+\label{app:firstreach}
+In the checkpoint study, moving the gripper toward an object increased success by 46.6 points at RoboTwin stalls. How much of that gain survives when the robot must decide during execution? We fixed a test on ten tasks outside that estimate. Earlier trials on these tasks informed its design. The 2,000 starts here are fresh.
+
+\paragraph{One opportunity per episode.}
+We pair the frozen LingBot policy with two alternatives. At the first stall with at least 100 steps elapsed and 100 left, one policy resets the arm. The other asks for an object phrase from the head camera and instruction, locates the object, and attempts a pregrasp. If it cannot plan the approach, it continues. Neither policy gets a second attempt. Each spends the motion steps from the original budget. The three arms share starts, language and deadlines. We kept all assigned starts.
+
+\begin{table}[!htbp]
+\caption{\textbf{First-stall decisions on RoboTwin 2.0.} Each task contributes 100 clean and 100 randomized starts. Stalls and executions count episodes in the pregrasp arm. The last three columns count successes, including episodes with no correction.}
+\label{tab:firstreach}
+\centering \small
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrr|rrr@{}}
+\ijRule
+Task & Starts & Stalls & Executions & VLA alone & Reset & Pregrasp\\
+\ijLine
+Move stapler pad & 200 & 63 & 48 & 134 & 134 & 141 \\
+Open microwave & 200 & 129 & 35 & 103 & 122 & 92 \\
+Place a2b left & 200 & 29 & 27 & 165 & 170 & 169 \\
+Place a2b right & 200 & 30 & 23 & 161 & 166 & 162 \\
+Place burger fries & 200 & 0 & 0 & 196 & 196 & 196 \\
+Place empty cup & 200 & 3 & 0 & 197 & 197 & 197 \\
+Place mouse pad & 200 & 23 & 17 & 174 & 174 & 179 \\
+Place phone stand & 200 & 8 & 3 & 190 & 190 & 190 \\
+Put bottles dustbin & 200 & 26 & 4 & 154 & 155 & 154 \\
+Put object cabinet & 200 & 32 & 16 & 168 & 172 & 168 \\
+\ijLine
+Clean & 1000 & 160 & 94 & 837 & 858 & 836 \\
+Randomized & 1000 & 183 & 79 & 805 & 818 & 812 \\
+\textbf{All starts} & 2000 & 343 & 173 & 1642 & 1676 & 1648 \\
+\ijRule
+\end{tabular*}
+\end{table}
+\begin{table}[!htbp]
+\caption{\textbf{Paired changes and forecast errors in percentage points.} The first row is the planned primary comparison. The forecast multiplies the checkpoint gain by the execution fraction. The last row excludes the bell task from the source estimate only.}
+\label{tab:reachforecast}
+\centering\small
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrr@{}}
+\ijRule
+Comparison & Gains & Losses & Change [95\% CI]\\
+\ijLine
+Pregrasp minus VLA & 21 & 15 & $+0.30$ [$-1.42$, $2.02$]\\
+Reset minus VLA & 49 & 15 & $+1.70$ [$-0.41$, $3.81$]\\
+Pregrasp minus reset & 22 & 50 & $-1.40$ [$-5.04$, $2.24$]\\
+\ijLine
+Forecast & Source & Predicted & Observed minus predicted [95\% CI]\\
+\ijLine
+Pregrasp & 46.6 & $+4.03$ & $-3.73$ [$-6.80$, $-0.66$]\\
+Reset & 15.2 & $+2.61$ & $-0.91$ [$-1.99$, $0.18$]\\
+Pregrasp without bell & 27.9 & $+2.41$ & $-2.11$ [$-4.37$, $0.14$]\\
+\ijRule
+\end{tabular*}
+\end{table}
+
+\paragraph{The checkpoint forecast overstates the gain.}
+The robot executed 173 pregrasps in 2,000 starts. At this coverage the predicted gain was 4.03 points. The policy gained 21 episodes and lost 15, or 0.30 points. The sign of the net effect remains uncertain. Excluding the bell task from the checkpoint estimate reduces the prediction error and its interval includes zero. No paired outcome changed when both arms left the policy uninterrupted. The microwave task accounts for 11 net losses from pregrasp and 19 net gains from reset.
+
+\paragraph{What the intervals cover.}
+We average paired changes within task, then report the mean and two-sided 95\% Student intervals over ten tasks. Forecast errors use the same calculation after subtracting the source effect times execution frequency within each task. These intervals hold the source estimates fixed. They omit uncertainty in those estimates. The first eligible stalls in these tasks can differ from the stalls available for branching.
+
+\paragraph{Screening.}
+A disjoint feasibility run used 200 starts. We inspected only coverage, finding 14 executions at 33 stalls, and excluded that run. The formal test used ten new blocks per condition and task. Two candidate scenes for placing an object in a cabinet produced conflicting expert errors. Before assigning either scene we repeated the same guarded screen in isolation. Both failed the expert check. We continued in seed order.

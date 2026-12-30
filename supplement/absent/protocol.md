@@ -1,0 +1,5 @@
+# Descriptive no-judge repeat
+
+We saw all original outcomes, including the deficit of the absent arm in the 632 starts with 5/5 historical successes. This prompted a single additional full pass on all 1,280 original IDs. No replacement or pooling. The original primary estimates and their test family stay fixed. Use the original worker, policy, entry and fallback rules, visual bank, deadlines, seeds and four workers per device. Run absent alone in its own batch, keeping the judgment server loaded. No score calls. Only retry technical failures.
+
+Report paired success, wins, losses and discordance of the absent repeat versus the original absent run for all starts and for the predetermined 632 (history.y equals five). Count judge calls and executed changes for that group. Also report current minus the repeated absent arm and original absent minus reference in those two populations. Pair within starts and display descriptive task-average intervals alongside raw counts. Do not infer an effect of order or a model effect. Scheduling, card and time vary together. A repeat cannot attribute the original imbalance to its cause.

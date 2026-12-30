@@ -1,0 +1,22 @@
+{
+ "stall_retry": {
+  "episodes": 1600,
+  "queries": 3151,
+  "no_query": 1,
+  "retried": 779,
+  "first": 124,
+  "later": 655,
+  "at_grid_and_stall": 24,
+  "at_grid_only": 0
+ },
+ "fixed_retry": {
+  "episodes": 1600,
+  "queries": 1721,
+  "no_query": 1,
+  "retried": 1599,
+  "first": 1477,
+  "later": 122,
+  "at_grid_and_stall": 11,
+  "at_grid_only": 1588
+ }
+}

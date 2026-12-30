@@ -1,0 +1,78 @@
+{
+ "fixed_retry": {
+  "episodes": [
+   1,
+   0,
+   1477,
+   122
+  ],
+  "fresh_failures": [
+   0,
+   0,
+   715,
+   43
+  ],
+  "rule_failures": [
+   0,
+   0,
+   935,
+   74
+  ],
+  "up": [
+   0,
+   0,
+   53,
+   2
+  ],
+  "down": [
+   0,
+   0,
+   273,
+   33
+  ],
+  "fresh_failures_reached": 758,
+  "fresh_failures_unreached": 0,
+  "rule_failures_after_retry": 1009,
+  "rule_failures_without_retry": 0,
+  "silent_up": 0,
+  "silent_down": 0
+ },
+ "stall_retry": {
+  "episodes": [
+   1,
+   820,
+   124,
+   655
+  ],
+  "fresh_failures": [
+   0,
+   171,
+   43,
+   544
+  ],
+  "rule_failures": [
+   0,
+   169,
+   68,
+   564
+  ],
+  "up": [
+   0,
+   8,
+   1,
+   16
+  ],
+  "down": [
+   0,
+   6,
+   26,
+   36
+  ],
+  "fresh_failures_reached": 587,
+  "fresh_failures_unreached": 171,
+  "rule_failures_after_retry": 632,
+  "rule_failures_without_retry": 169,
+  "silent_up": 8,
+  "silent_down": 6
+ }
+}

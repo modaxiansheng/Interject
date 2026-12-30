@@ -1,0 +1,20 @@
+\begin{table}[!htbp]
+\caption{\textbf{Three training seeds.} Every adapter runs on the 1{,}024 familiar and 384 held-out starts of \cref{tab:supervisors}. Gains and losses count outcome flips against the archived run of the VLA alone, which solves 618 and 206. Changes are in points with 95\% intervals over tasks, Welch for the gap. The gap averaged over seeds is the primary estimate. The protocol fixed the first exclusion, and we added the second to match \cref{sec:closedloop}.}
+\label{tab:seeds}
+\centering\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lr|rrc|rrc|c@{}}
+\ijRule
+& & \multicolumn{3}{c|}{Familiar tasks} & \multicolumn{3}{c|}{Held-out tasks} & Familiar\\
+Adapter & $\tau$ & Act & Gain/loss & $\Delta$ & Act & Gain/loss & $\Delta$ & $-$ held out\\
+\ijLine
+Seed 0 & 46.1 & 193 & 71/15 & $+5.47$ [$1.86$, $9.08$] & 59 & 11/8 & $+0.78$ [$-0.81$, $2.38$] & $+4.69$ [$0.85$, $8.52$]\\
+Seed 1 & 30.8 & 187 & 61/28 & $+3.22$ [$-1.06$, $7.50$] & 54 & 12/14 & $-0.52$ [$-3.11$, $2.07$] & $+3.74$ [$-1.05$, $8.54$]\\
+Seed 2 & 19.1 & 161 & 52/24 & $+2.73$ [$0.23$, $5.24$] & 80 & 20/9 & $+2.86$ [$-2.79$, $8.52$] & $-0.13$ [$-6.05$, $5.79$]\\
+\ijLine
+Mean of the seeds & & & & $+3.81$ [$0.83$, $6.79$] & & & $+1.04$ [$-1.84$, $3.92$] & $+2.77$ [$-1.13$, $6.66$]\\
+\quad no object perturbation & & & & $+5.34$ [$1.30$, $9.37$] & & & $+2.31$ [$-2.01$, $6.63$] & $+3.02$ [$-2.52$, $8.57$]\\
+\quad no \textsc{Object} suite & & & & $+2.13$ [$-0.24$, $4.50$] & & & $+0.23$ [$-1.86$, $2.33$] & $+1.90$ [$-1.01$, $4.80$]\\
+\ijRule
+\end{tabular*}
+\end{table}

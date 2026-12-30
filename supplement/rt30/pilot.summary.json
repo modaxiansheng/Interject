@@ -1,0 +1,121 @@
+{
+  "both": {
+    "active_tasks": 6,
+    "executed": 14,
+    "go": 14,
+    "n": 200,
+    "phrase": 33,
+    "reset": 33,
+    "stall": 33
+  },
+  "clean": {
+    "active_tasks": 3,
+    "executed": 5,
+    "go": 5,
+    "n": 100,
+    "phrase": 13,
+    "reset": 13,
+    "stall": 13
+  },
+  "rand": {
+    "active_tasks": 4,
+    "executed": 9,
+    "go": 9,
+    "n": 100,
+    "phrase": 20,
+    "reset": 20,
+    "stall": 20
+  },
+  "tasks": {
+    "move_stapler_pad": {
+      "active_tasks": 1,
+      "executed": 5,
+      "go": 5,
+      "n": 20,
+      "phrase": 6,
+      "reset": 6,
+      "stall": 6
+    },
+    "open_microwave": {
+      "active_tasks": 1,
+      "executed": 3,
+      "go": 3,
+      "n": 20,
+      "phrase": 14,
+      "reset": 14,
+      "stall": 14
+    },
+    "place_a2b_left": {
+      "active_tasks": 0,
+      "executed": 0,
+      "go": 0,
+      "n": 20,
+      "phrase": 0,
+      "reset": 0,
+      "stall": 0
+    },
+    "place_a2b_right": {
+      "active_tasks": 1,
+      "executed": 3,
+      "go": 3,
+      "n": 20,
+      "phrase": 3,
+      "reset": 3,
+      "stall": 3
+    },
+    "place_burger_fries": {
+      "active_tasks": 0,
+      "executed": 0,
+      "go": 0,
+      "n": 20,
+      "phrase": 0,
+      "reset": 0,
+      "stall": 0
+    },
+    "place_empty_cup": {
+      "active_tasks": 0,
+      "executed": 0,
+      "go": 0,
+      "n": 20,
+      "phrase": 0,
+      "reset": 0,
+      "stall": 0
+    },
+    "place_mouse_pad": {
+      "active_tasks": 1,
+      "executed": 1,
+      "go": 1,
+      "n": 20,
+      "phrase": 1,
+      "reset": 1,
+      "stall": 1
+    },
+    "place_phone_stand": {
+      "active_tasks": 1,
+      "executed": 1,
+      "go": 1,
+      "n": 20,
+      "phrase": 2,
+      "reset": 2,
+      "stall": 2
+    },
+    "put_bottles_dustbin": {
+      "active_tasks": 0,
+      "executed": 0,
+      "go": 0,
+      "n": 20,
+      "phrase": 4,
+      "reset": 4,
+      "stall": 4
+    },
+    "put_object_cabinet": {
+      "active_tasks": 1,
+      "executed": 1,
+      "go": 1,
+      "n": 20,
+      "phrase": 3,
+      "reset": 3,
+      "stall": 3
+    }
+  }
+}

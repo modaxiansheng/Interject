@@ -1,0 +1,27 @@
+{
+ "first": {
+  "tests": 5090,
+  "queries": 3429,
+  "resets": 266,
+  "reset_mismatches": 0,
+  "query_mismatches": 0,
+  "test_count_mismatches": 0
+ },
+ "reserve": {
+  "tests": 6754,
+  "queries": 3186,
+  "resets": 313,
+  "reset_mismatches": 0,
+  "query_mismatches": 0,
+  "test_count_mismatches": 0
+ },
+ "paired": {
+  "extra_test_paths": 296,
+  "save_one": 243,
+  "added_resets": 47,
+  "observed_late_set_differences": 0,
+  "any_history_difference": 0,
+  "unchanged_400_clocks": 1000
+ },
+ "distinct_prefixes": 1069
+}

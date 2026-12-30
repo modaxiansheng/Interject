@@ -1,0 +1,22 @@
+{
+ "clean": {
+  "tasks": 10,
+  "N": 1000,
+  "plain": 827,
+  "stall": 835,
+  "up": 19,
+  "down": 11,
+  "retry": 144,
+  "delta": 0.8
+ },
+ "rand": {
+  "tasks": 10,
+  "N": 1000,
+  "plain": 802,
+  "stall": 807,
+  "up": 14,
+  "down": 9,
+  "retry": 141,
+  "delta": 0.5
+ }
+}

@@ -1,0 +1,10 @@
+study,group,starts,wins,losses,ties
+primary_rt,reset_or_time,25,2,6,17
+primary_rt,cue_only,15,0,1,14
+primary_rt,same_decisions,360,0,0,360
+recovery,reset_or_time,5,0,0,5
+recovery,cue_only,26,0,1,25
+recovery,same_decisions,769,0,0,769
+fixed,reset_or_time,11,0,2,9
+fixed,cue_only,0,0,0,0
+fixed,same_decisions,1189,0,0,1189

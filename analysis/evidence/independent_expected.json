@@ -1,0 +1,5222 @@
+{
+ "screen": {
+  "candidates": 4133,
+  "accepted": 2000,
+  "expert_failure": 1311,
+  "other_error": 171,
+  "planner_exception": 359,
+  "unstable": 292
+ },
+ "all": {
+  "clocks": {
+   "plain": {
+    "starts": 2000,
+    "success": 1647,
+    "attempts": 0,
+    "queries": 0,
+    "screens": 10000,
+    "resets_early": 0,
+    "resets_late": 0,
+    "reached": 0,
+    "missed": 353,
+    "changed_on_success": 0,
+    "resets_at_grid": 0,
+    "queries_per_episode": [
+     2000,
+     0,
+     0,
+     0
+    ],
+    "charged": 0,
+    "errors": 0
+   },
+   "first": {
+    "starts": 2000,
+    "success": 1669,
+    "attempts": 266,
+    "queries": 3429,
+    "screens": 5090,
+    "resets_early": 266,
+    "resets_late": 0,
+    "reached": 243,
+    "missed": 110,
+    "changed_on_success": 23,
+    "resets_at_grid": 172,
+    "queries_per_episode": [
+     2,
+     994,
+     577,
+     427
+    ],
+    "charged": 3548,
+    "errors": 0
+   },
+   "reserve": {
+    "starts": 2000,
+    "success": 1676,
+    "attempts": 313,
+    "queries": 3186,
+    "screens": 6754,
+    "resets_early": 266,
+    "resets_late": 47,
+    "reached": 288,
+    "missed": 65,
+    "changed_on_success": 25,
+    "resets_at_grid": 189,
+    "queries_per_episode": [
+     2,
+     994,
+     820,
+     184
+    ],
+    "charged": 4145,
+    "errors": 0
+   }
+  },
+  "reserve_minus_first": {
+   "n": 2000,
+   "base": 1669,
+   "new": 1676,
+   "up": 13,
+   "down": 6,
+   "ties": 1981,
+   "net": 7,
+   "points": 0.35,
+   "interval": [
+    0.35,
+    -0.32549795712534657,
+    1.0254979571253466
+   ],
+   "task_count_changes": [
+    0,
+    6,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "task_signs": [
+    2,
+    8,
+    0
+   ],
+   "leave_one_out": [
+    0.05555555555555555,
+    0.3888888888888889
+   ],
+   "p_swap": 0.5,
+   "p_episode": 0.1670684814453125
+  },
+  "first_minus_plain": {
+   "n": 2000,
+   "base": 1647,
+   "new": 1669,
+   "up": 38,
+   "down": 16,
+   "ties": 1946,
+   "net": 22,
+   "points": 1.1,
+   "interval": [
+    1.1,
+    -0.35826791503699074,
+    2.558267915036991
+   ],
+   "task_count_changes": [
+    -1,
+    12,
+    6,
+    4,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "task_signs": [
+    4,
+    5,
+    1
+   ],
+   "leave_one_out": [
+    0.5555555555555556,
+    1.2777777777777777
+   ],
+   "p_swap": 0.1875,
+   "p_episode": 0.003838265880326096
+  },
+  "reserve_minus_plain": {
+   "n": 2000,
+   "base": 1647,
+   "new": 1676,
+   "up": 46,
+   "down": 17,
+   "ties": 1937,
+   "net": 29,
+   "points": 1.45,
+   "interval": [
+    1.45,
+    -0.5974292811247446,
+    3.4974292811247443
+   ],
+   "task_count_changes": [
+    -1,
+    18,
+    6,
+    4,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "task_signs": [
+    5,
+    4,
+    1
+   ],
+   "leave_one_out": [
+    0.6111111111111112,
+    1.6666666666666667
+   ],
+   "p_swap": 0.125,
+   "p_episode": 0.00033670934946623826
+  }
+ },
+ "condition": {
+  "clean": {
+   "clocks": {
+    "plain": {
+     "starts": 1000,
+     "success": 830,
+     "attempts": 0,
+     "queries": 0,
+     "screens": 4855,
+     "resets_early": 0,
+     "resets_late": 0,
+     "reached": 0,
+     "missed": 170,
+     "changed_on_success": 0,
+     "resets_at_grid": 0,
+     "queries_per_episode": [
+      1000,
+      0,
+      0,
+      0
+     ],
+     "charged": 0,
+     "errors": 0
+    },
+    "first": {
+     "starts": 1000,
+     "success": 846,
+     "attempts": 145,
+     "queries": 1716,
+     "screens": 2560,
+     "resets_early": 145,
+     "resets_late": 0,
+     "reached": 131,
+     "missed": 39,
+     "changed_on_success": 14,
+     "resets_at_grid": 92,
+     "queries_per_episode": [
+      2,
+      491,
+      296,
+      211
+     ],
+     "charged": 1940,
+     "errors": 0
+    },
+    "reserve": {
+     "starts": 1000,
+     "success": 847,
+     "attempts": 161,
+     "queries": 1587,
+     "screens": 3195,
+     "resets_early": 145,
+     "resets_late": 16,
+     "reached": 146,
+     "missed": 24,
+     "changed_on_success": 15,
+     "resets_at_grid": 98,
+     "queries_per_episode": [
+      2,
+      491,
+      425,
+      82
+     ],
+     "charged": 2132,
+     "errors": 0
+    }
+   },
+   "reserve_minus_first": {
+    "n": 1000,
+    "base": 846,
+    "new": 847,
+    "up": 6,
+    "down": 5,
+    "ties": 989,
+    "net": 1,
+    "points": 0.1
+   },
+   "first_minus_plain": {
+    "n": 1000,
+    "base": 830,
+    "new": 846,
+    "up": 25,
+    "down": 9,
+    "ties": 966,
+    "net": 16,
+    "points": 1.6
+   },
+   "reserve_minus_plain": {
+    "n": 1000,
+    "base": 830,
+    "new": 847,
+    "up": 27,
+    "down": 10,
+    "ties": 963,
+    "net": 17,
+    "points": 1.7
+   },
+   "net_contribution": 0.05
+  },
+  "rand": {
+   "clocks": {
+    "plain": {
+     "starts": 1000,
+     "success": 817,
+     "attempts": 0,
+     "queries": 0,
+     "screens": 5145,
+     "resets_early": 0,
+     "resets_late": 0,
+     "reached": 0,
+     "missed": 183,
+     "changed_on_success": 0,
+     "resets_at_grid": 0,
+     "queries_per_episode": [
+      1000,
+      0,
+      0,
+      0
+     ],
+     "charged": 0,
+     "errors": 0
+    },
+    "first": {
+     "starts": 1000,
+     "success": 823,
+     "attempts": 121,
+     "queries": 1713,
+     "screens": 2530,
+     "resets_early": 121,
+     "resets_late": 0,
+     "reached": 112,
+     "missed": 71,
+     "changed_on_success": 9,
+     "resets_at_grid": 80,
+     "queries_per_episode": [
+      0,
+      503,
+      281,
+      216
+     ],
+     "charged": 1608,
+     "errors": 0
+    },
+    "reserve": {
+     "starts": 1000,
+     "success": 829,
+     "attempts": 152,
+     "queries": 1599,
+     "screens": 3559,
+     "resets_early": 121,
+     "resets_late": 31,
+     "reached": 142,
+     "missed": 41,
+     "changed_on_success": 10,
+     "resets_at_grid": 91,
+     "queries_per_episode": [
+      0,
+      503,
+      395,
+      102
+     ],
+     "charged": 2013,
+     "errors": 0
+    }
+   },
+   "reserve_minus_first": {
+    "n": 1000,
+    "base": 823,
+    "new": 829,
+    "up": 7,
+    "down": 1,
+    "ties": 992,
+    "net": 6,
+    "points": 0.6
+   },
+   "first_minus_plain": {
+    "n": 1000,
+    "base": 817,
+    "new": 823,
+    "up": 13,
+    "down": 7,
+    "ties": 980,
+    "net": 6,
+    "points": 0.6
+   },
+   "reserve_minus_plain": {
+    "n": 1000,
+    "base": 817,
+    "new": 829,
+    "up": 19,
+    "down": 7,
+    "ties": 974,
+    "net": 12,
+    "points": 1.2
+   },
+   "net_contribution": 0.3
+  }
+ },
+ "horizon": {
+  "long": {
+   "clocks": {
+    "plain": {
+     "starts": 600,
+     "success": 442,
+     "attempts": 0,
+     "queries": 0,
+     "screens": 7213,
+     "resets_early": 0,
+     "resets_late": 0,
+     "reached": 0,
+     "missed": 158,
+     "changed_on_success": 0,
+     "resets_at_grid": 0,
+     "queries_per_episode": [
+      600,
+      0,
+      0,
+      0
+     ],
+     "charged": 0,
+     "errors": 0
+    },
+    "first": {
+     "starts": 600,
+     "success": 454,
+     "attempts": 112,
+     "queries": 1527,
+     "screens": 2564,
+     "resets_early": 112,
+     "resets_late": 0,
+     "reached": 95,
+     "missed": 63,
+     "changed_on_success": 17,
+     "resets_at_grid": 64,
+     "queries_per_episode": [
+      0,
+      1,
+      271,
+      328
+     ],
+     "charged": 1587,
+     "errors": 0
+    },
+    "reserve": {
+     "starts": 600,
+     "success": 461,
+     "attempts": 158,
+     "queries": 1284,
+     "screens": 4220,
+     "resets_early": 112,
+     "resets_late": 46,
+     "reached": 139,
+     "missed": 19,
+     "changed_on_success": 19,
+     "resets_at_grid": 80,
+     "queries_per_episode": [
+      0,
+      1,
+      514,
+      85
+     ],
+     "charged": 2169,
+     "errors": 0
+    }
+   },
+   "reserve_minus_first": {
+    "n": 600,
+    "base": 454,
+    "new": 461,
+    "up": 13,
+    "down": 6,
+    "ties": 581,
+    "net": 7,
+    "points": 1.1666666666666667
+   },
+   "first_minus_plain": {
+    "n": 600,
+    "base": 442,
+    "new": 454,
+    "up": 22,
+    "down": 10,
+    "ties": 568,
+    "net": 12,
+    "points": 2.0
+   },
+   "reserve_minus_plain": {
+    "n": 600,
+    "base": 442,
+    "new": 461,
+    "up": 30,
+    "down": 11,
+    "ties": 559,
+    "net": 19,
+    "points": 3.1666666666666665
+   },
+   "net_contribution": 0.35
+  },
+  "short": {
+   "clocks": {
+    "plain": {
+     "starts": 1400,
+     "success": 1205,
+     "attempts": 0,
+     "queries": 0,
+     "screens": 2787,
+     "resets_early": 0,
+     "resets_late": 0,
+     "reached": 0,
+     "missed": 195,
+     "changed_on_success": 0,
+     "resets_at_grid": 0,
+     "queries_per_episode": [
+      1400,
+      0,
+      0,
+      0
+     ],
+     "charged": 0,
+     "errors": 0
+    },
+    "first": {
+     "starts": 1400,
+     "success": 1215,
+     "attempts": 154,
+     "queries": 1902,
+     "screens": 2526,
+     "resets_early": 154,
+     "resets_late": 0,
+     "reached": 148,
+     "missed": 47,
+     "changed_on_success": 6,
+     "resets_at_grid": 108,
+     "queries_per_episode": [
+      2,
+      993,
+      306,
+      99
+     ],
+     "charged": 1961,
+     "errors": 0
+    },
+    "reserve": {
+     "starts": 1400,
+     "success": 1215,
+     "attempts": 155,
+     "queries": 1902,
+     "screens": 2534,
+     "resets_early": 154,
+     "resets_late": 1,
+     "reached": 149,
+     "missed": 46,
+     "changed_on_success": 6,
+     "resets_at_grid": 109,
+     "queries_per_episode": [
+      2,
+      993,
+      306,
+      99
+     ],
+     "charged": 1976,
+     "errors": 0
+    }
+   },
+   "reserve_minus_first": {
+    "n": 1400,
+    "base": 1215,
+    "new": 1215,
+    "up": 0,
+    "down": 0,
+    "ties": 1400,
+    "net": 0,
+    "points": 0.0
+   },
+   "first_minus_plain": {
+    "n": 1400,
+    "base": 1205,
+    "new": 1215,
+    "up": 16,
+    "down": 6,
+    "ties": 1378,
+    "net": 10,
+    "points": 0.7142857142857143
+   },
+   "reserve_minus_plain": {
+    "n": 1400,
+    "base": 1205,
+    "new": 1215,
+    "up": 16,
+    "down": 6,
+    "ties": 1378,
+    "net": 10,
+    "points": 0.7142857142857143
+   },
+   "net_contribution": 0.0
+  }
+ },
+ "schedule_support": {
+  "can_differ": {
+   "clocks": {
+    "plain": {
+     "starts": 1000,
+     "success": 837,
+     "attempts": 0,
+     "queries": 0,
+     "screens": 8066,
+     "resets_early": 0,
+     "resets_late": 0,
+     "reached": 0,
+     "missed": 163,
+     "changed_on_success": 0,
+     "resets_at_grid": 0,
+     "queries_per_episode": [
+      1000,
+      0,
+      0,
+      0
+     ],
+     "charged": 0,
+     "errors": 0
+    },
+    "first": {
+     "starts": 1000,
+     "success": 849,
+     "attempts": 113,
+     "queries": 2134,
+     "screens": 3407,
+     "resets_early": 113,
+     "resets_late": 0,
+     "reached": 96,
+     "missed": 67,
+     "changed_on_success": 17,
+     "resets_at_grid": 65,
+     "queries_per_episode": [
+      0,
+      199,
+      468,
+      333
+     ],
+     "charged": 1600,
+     "errors": 0
+    },
+    "reserve": {
+     "starts": 1000,
+     "success": 856,
+     "attempts": 160,
+     "queries": 1891,
+     "screens": 5071,
+     "resets_early": 113,
+     "resets_late": 47,
+     "reached": 141,
+     "missed": 22,
+     "changed_on_success": 19,
+     "resets_at_grid": 82,
+     "queries_per_episode": [
+      0,
+      199,
+      711,
+      90
+     ],
+     "charged": 2197,
+     "errors": 0
+    }
+   },
+   "reserve_minus_first": {
+    "n": 1000,
+    "base": 849,
+    "new": 856,
+    "up": 13,
+    "down": 6,
+    "ties": 981,
+    "net": 7,
+    "points": 0.7
+   },
+   "first_minus_plain": {
+    "n": 1000,
+    "base": 837,
+    "new": 849,
+    "up": 22,
+    "down": 10,
+    "ties": 968,
+    "net": 12,
+    "points": 1.2
+   },
+   "reserve_minus_plain": {
+    "n": 1000,
+    "base": 837,
+    "new": 856,
+    "up": 30,
+    "down": 11,
+    "ties": 959,
+    "net": 19,
+    "points": 1.9
+   },
+   "net_contribution": 0.35
+  },
+  "identical": {
+   "clocks": {
+    "plain": {
+     "starts": 1000,
+     "success": 810,
+     "attempts": 0,
+     "queries": 0,
+     "screens": 1934,
+     "resets_early": 0,
+     "resets_late": 0,
+     "reached": 0,
+     "missed": 190,
+     "changed_on_success": 0,
+     "resets_at_grid": 0,
+     "queries_per_episode": [
+      1000,
+      0,
+      0,
+      0
+     ],
+     "charged": 0,
+     "errors": 0
+    },
+    "first": {
+     "starts": 1000,
+     "success": 820,
+     "attempts": 153,
+     "queries": 1295,
+     "screens": 1683,
+     "resets_early": 153,
+     "resets_late": 0,
+     "reached": 147,
+     "missed": 43,
+     "changed_on_success": 6,
+     "resets_at_grid": 107,
+     "queries_per_episode": [
+      2,
+      795,
+      109,
+      94
+     ],
+     "charged": 1948,
+     "errors": 0
+    },
+    "reserve": {
+     "starts": 1000,
+     "success": 820,
+     "attempts": 153,
+     "queries": 1295,
+     "screens": 1683,
+     "resets_early": 153,
+     "resets_late": 0,
+     "reached": 147,
+     "missed": 43,
+     "changed_on_success": 6,
+     "resets_at_grid": 107,
+     "queries_per_episode": [
+      2,
+      795,
+      109,
+      94
+     ],
+     "charged": 1948,
+     "errors": 0
+    }
+   },
+   "reserve_minus_first": {
+    "n": 1000,
+    "base": 820,
+    "new": 820,
+    "up": 0,
+    "down": 0,
+    "ties": 1000,
+    "net": 0,
+    "points": 0.0
+   },
+   "first_minus_plain": {
+    "n": 1000,
+    "base": 810,
+    "new": 820,
+    "up": 16,
+    "down": 6,
+    "ties": 978,
+    "net": 10,
+    "points": 1.0
+   },
+   "reserve_minus_plain": {
+    "n": 1000,
+    "base": 810,
+    "new": 820,
+    "up": 16,
+    "down": 6,
+    "ties": 978,
+    "net": 10,
+    "points": 1.0
+   },
+   "net_contribution": 0.0
+  }
+ },
+ "phase": {
+  "early": {
+   "clocks": {
+    "plain": {
+     "starts": 266,
+     "success": 23,
+     "attempts": 0,
+     "queries": 0,
+     "screens": 3406,
+     "resets_early": 0,
+     "resets_late": 0,
+     "reached": 0,
+     "missed": 243,
+     "changed_on_success": 0,
+     "resets_at_grid": 0,
+     "queries_per_episode": [
+      266,
+      0,
+      0,
+      0
+     ],
+     "charged": 0,
+     "errors": 0
+    },
+    "first": {
+     "starts": 266,
+     "success": 45,
+     "attempts": 266,
+     "queries": 600,
+     "screens": 840,
+     "resets_early": 266,
+     "resets_late": 0,
+     "reached": 243,
+     "missed": 0,
+     "changed_on_success": 23,
+     "resets_at_grid": 172,
+     "queries_per_episode": [
+      0,
+      2,
+      194,
+      70
+     ],
+     "charged": 3548,
+     "errors": 0
+    },
+    "reserve": {
+     "starts": 266,
+     "success": 42,
+     "attempts": 266,
+     "queries": 600,
+     "screens": 840,
+     "resets_early": 266,
+     "resets_late": 0,
+     "reached": 243,
+     "missed": 0,
+     "changed_on_success": 23,
+     "resets_at_grid": 172,
+     "queries_per_episode": [
+      0,
+      2,
+      194,
+      70
+     ],
+     "charged": 3549,
+     "errors": 0
+    }
+   },
+   "reserve_minus_first": {
+    "n": 266,
+    "base": 45,
+    "new": 42,
+    "up": 3,
+    "down": 6,
+    "ties": 257,
+    "net": -3,
+    "points": -1.1278195488721805
+   },
+   "first_minus_plain": {
+    "n": 266,
+    "base": 23,
+    "new": 45,
+    "up": 38,
+    "down": 16,
+    "ties": 212,
+    "net": 22,
+    "points": 8.270676691729323
+   },
+   "reserve_minus_plain": {
+    "n": 266,
+    "base": 23,
+    "new": 42,
+    "up": 36,
+    "down": 17,
+    "ties": 213,
+    "net": 19,
+    "points": 7.142857142857143
+   },
+   "net_contribution": -0.15
+  },
+  "late": {
+   "clocks": {
+    "plain": {
+     "starts": 47,
+     "success": 2,
+     "attempts": 0,
+     "queries": 0,
+     "screens": 1129,
+     "resets_early": 0,
+     "resets_late": 0,
+     "reached": 0,
+     "missed": 45,
+     "changed_on_success": 0,
+     "resets_at_grid": 0,
+     "queries_per_episode": [
+      47,
+      0,
+      0,
+      0
+     ],
+     "charged": 0,
+     "errors": 0
+    },
+    "first": {
+     "starts": 47,
+     "success": 2,
+     "attempts": 0,
+     "queries": 141,
+     "screens": 235,
+     "resets_early": 0,
+     "resets_late": 0,
+     "reached": 0,
+     "missed": 45,
+     "changed_on_success": 0,
+     "resets_at_grid": 0,
+     "queries_per_episode": [
+      0,
+      0,
+      0,
+      47
+     ],
+     "charged": 0,
+     "errors": 0
+    },
+    "reserve": {
+     "starts": 47,
+     "success": 12,
+     "attempts": 47,
+     "queries": 141,
+     "screens": 449,
+     "resets_early": 0,
+     "resets_late": 47,
+     "reached": 45,
+     "missed": 0,
+     "changed_on_success": 2,
+     "resets_at_grid": 17,
+     "queries_per_episode": [
+      0,
+      0,
+      0,
+      47
+     ],
+     "charged": 596,
+     "errors": 0
+    }
+   },
+   "reserve_minus_first": {
+    "n": 47,
+    "base": 2,
+    "new": 12,
+    "up": 10,
+    "down": 0,
+    "ties": 37,
+    "net": 10,
+    "points": 21.27659574468085
+   },
+   "first_minus_plain": {
+    "n": 47,
+    "base": 2,
+    "new": 2,
+    "up": 0,
+    "down": 0,
+    "ties": 47,
+    "net": 0,
+    "points": 0.0
+   },
+   "reserve_minus_plain": {
+    "n": 47,
+    "base": 2,
+    "new": 12,
+    "up": 10,
+    "down": 0,
+    "ties": 37,
+    "net": 10,
+    "points": 21.27659574468085
+   },
+   "net_contribution": 0.5
+  },
+  "no_flag": {
+   "clocks": {
+    "plain": {
+     "starts": 1687,
+     "success": 1622,
+     "attempts": 0,
+     "queries": 0,
+     "screens": 5465,
+     "resets_early": 0,
+     "resets_late": 0,
+     "reached": 0,
+     "missed": 65,
+     "changed_on_success": 0,
+     "resets_at_grid": 0,
+     "queries_per_episode": [
+      1687,
+      0,
+      0,
+      0
+     ],
+     "charged": 0,
+     "errors": 0
+    },
+    "first": {
+     "starts": 1687,
+     "success": 1622,
+     "attempts": 0,
+     "queries": 2688,
+     "screens": 4015,
+     "resets_early": 0,
+     "resets_late": 0,
+     "reached": 0,
+     "missed": 65,
+     "changed_on_success": 0,
+     "resets_at_grid": 0,
+     "queries_per_episode": [
+      2,
+      992,
+      383,
+      310
+     ],
+     "charged": 0,
+     "errors": 0
+    },
+    "reserve": {
+     "starts": 1687,
+     "success": 1622,
+     "attempts": 0,
+     "queries": 2445,
+     "screens": 5465,
+     "resets_early": 0,
+     "resets_late": 0,
+     "reached": 0,
+     "missed": 65,
+     "changed_on_success": 0,
+     "resets_at_grid": 0,
+     "queries_per_episode": [
+      2,
+      992,
+      626,
+      67
+     ],
+     "charged": 0,
+     "errors": 0
+    }
+   },
+   "reserve_minus_first": {
+    "n": 1687,
+    "base": 1622,
+    "new": 1622,
+    "up": 0,
+    "down": 0,
+    "ties": 1687,
+    "net": 0,
+    "points": 0.0
+   },
+   "first_minus_plain": {
+    "n": 1687,
+    "base": 1622,
+    "new": 1622,
+    "up": 0,
+    "down": 0,
+    "ties": 1687,
+    "net": 0,
+    "points": 0.0
+   },
+   "reserve_minus_plain": {
+    "n": 1687,
+    "base": 1622,
+    "new": 1622,
+    "up": 0,
+    "down": 0,
+    "ties": 1687,
+    "net": 0,
+    "points": 0.0
+   },
+   "net_contribution": 0.0
+  }
+ },
+ "task": {
+  "move_stapler_pad": {
+   "clocks": {
+    "plain": {
+     "starts": 200,
+     "success": 132,
+     "attempts": 0,
+     "queries": 0,
+     "screens": 542,
+     "resets_early": 0,
+     "resets_late": 0,
+     "reached": 0,
+     "missed": 68,
+     "changed_on_success": 0,
+     "resets_at_grid": 0,
+     "queries_per_episode": [
+      200,
+      0,
+      0,
+      0
+     ],
+     "charged": 0,
+     "errors": 0
+    },
+    "first": {
+     "starts": 200,
+     "success": 131,
+     "attempts": 66,
+     "queries": 312,
+     "screens": 441,
+     "resets_early": 66,
+     "resets_late": 0,
+     "reached": 61,
+     "missed": 7,
+     "changed_on_success": 5,
+     "resets_at_grid": 38,
+     "queries_per_episode": [
+      0,
+      123,
+      42,
+      35
+     ],
+     "charged": 806,
+     "errors": 0
+    },
+    "reserve": {
+     "starts": 200,
+     "success": 131,
+     "attempts": 66,
+     "queries": 312,
+     "screens": 441,
+     "resets_early": 66,
+     "resets_late": 0,
+     "reached": 61,
+     "missed": 7,
+     "changed_on_success": 5,
+     "resets_at_grid": 38,
+     "queries_per_episode": [
+      0,
+      123,
+      42,
+      35
+     ],
+     "charged": 806,
+     "errors": 0
+    }
+   },
+   "reserve_minus_first": {
+    "n": 200,
+    "base": 131,
+    "new": 131,
+    "up": 0,
+    "down": 0,
+    "ties": 200,
+    "net": 0,
+    "points": 0.0
+   },
+   "first_minus_plain": {
+    "n": 200,
+    "base": 132,
+    "new": 131,
+    "up": 4,
+    "down": 5,
+    "ties": 191,
+    "net": -1,
+    "points": -0.5
+   },
+   "reserve_minus_plain": {
+    "n": 200,
+    "base": 132,
+    "new": 131,
+    "up": 4,
+    "down": 5,
+    "ties": 191,
+    "net": -1,
+    "points": -0.5
+   },
+   "net_contribution": 0.0
+  },
+  "open_microwave": {
+   "clocks": {
+    "plain": {
+     "starts": 200,
+     "success": 106,
+     "attempts": 0,
+     "queries": 0,
+     "screens": 3346,
+     "resets_early": 0,
+     "resets_late": 0,
+     "reached": 0,
+     "missed": 94,
+     "changed_on_success": 0,
+     "resets_at_grid": 0,
+     "queries_per_episode": [
+      200,
+      0,
+      0,
+      0
+     ],
+     "charged": 0,
+     "errors": 0
+    },
+    "first": {
+     "starts": 200,
+     "success": 118,
+     "attempts": 100,
+     "queries": 506,
+     "screens": 768,
+     "resets_early": 100,
+     "resets_late": 0,
+     "reached": 83,
+     "missed": 11,
+     "changed_on_success": 17,
+     "resets_at_grid": 54,
+     "queries_per_episode": [
+      0,
+      0,
+      94,
+      106
+     ],
+     "charged": 1431,
+     "errors": 0
+    },
+    "reserve": {
+     "starts": 200,
+     "success": 124,
+     "attempts": 113,
+     "queries": 421,
+     "screens": 933,
+     "resets_early": 100,
+     "resets_late": 13,
+     "reached": 94,
+     "missed": 0,
+     "changed_on_success": 19,
+     "resets_at_grid": 59,
+     "queries_per_episode": [
+      0,
+      0,
+      179,
+      21
+     ],
+     "charged": 1626,
+     "errors": 0
+    }
+   },
+   "reserve_minus_first": {
+    "n": 200,
+    "base": 118,
+    "new": 124,
+    "up": 12,
+    "down": 6,
+    "ties": 182,
+    "net": 6,
+    "points": 3.0
+   },
+   "first_minus_plain": {
+    "n": 200,
+    "base": 106,
+    "new": 118,
+    "up": 22,
+    "down": 10,
+    "ties": 168,
+    "net": 12,
+    "points": 6.0
+   },
+   "reserve_minus_plain": {
+    "n": 200,
+    "base": 106,
+    "new": 124,
+    "up": 29,
+    "down": 11,
+    "ties": 160,
+    "net": 18,
+    "points": 9.0
+   },
+   "net_contribution": 0.3
+  },
+  "place_a2b_left": {
+   "clocks": {
+    "plain": {
+     "starts": 200,
+     "success": 165,
+     "attempts": 0,
+     "queries": 0,
+     "screens": 351,
+     "resets_early": 0,
+     "resets_late": 0,
+     "reached": 0,
+     "missed": 35,
+     "changed_on_success": 0,
+     "resets_at_grid": 0,
+     "queries_per_episode": [
+      200,
+      0,
+      0,
+      0
+     ],
+     "charged": 0,
+     "errors": 0
+    },
+    "first": {
+     "starts": 200,
+     "success": 171,
+     "attempts": 21,
+     "queries": 250,
+     "screens": 311,
+     "resets_early": 21,
+     "resets_late": 0,
+     "reached": 21,
+     "missed": 14,
+     "changed_on_success": 0,
+     "resets_at_grid": 17,
+     "queries_per_episode": [
+      2,
+      164,
+      16,
+      18
+     ],
+     "charged": 273,
+     "errors": 0
+    },
+    "reserve": {
+     "starts": 200,
+     "success": 171,
+     "attempts": 21,
+     "queries": 250,
+     "screens": 311,
+     "resets_early": 21,
+     "resets_late": 0,
+     "reached": 21,
+     "missed": 14,
+     "changed_on_success": 0,
+     "resets_at_grid": 17,
+     "queries_per_episode": [
+      2,
+      164,
+      16,
+      18
+     ],
+     "charged": 273,
+     "errors": 0
+    }
+   },
+   "reserve_minus_first": {
+    "n": 200,
+    "base": 171,
+    "new": 171,
+    "up": 0,
+    "down": 0,
+    "ties": 200,
+    "net": 0,
+    "points": 0.0
+   },
+   "first_minus_plain": {
+    "n": 200,
+    "base": 165,
+    "new": 171,
+    "up": 6,
+    "down": 0,
+    "ties": 194,
+    "net": 6,
+    "points": 3.0
+   },
+   "reserve_minus_plain": {
+    "n": 200,
+    "base": 165,
+    "new": 171,
+    "up": 6,
+    "down": 0,
+    "ties": 194,
+    "net": 6,
+    "points": 3.0
+   },
+   "net_contribution": 0.0
+  },
+  "place_a2b_right": {
+   "clocks": {
+    "plain": {
+     "starts": 200,
+     "success": 155,
+     "attempts": 0,
+     "queries": 0,
+     "screens": 400,
+     "resets_early": 0,
+     "resets_late": 0,
+     "reached": 0,
+     "missed": 45,
+     "changed_on_success": 0,
+     "resets_at_grid": 0,
+     "queries_per_episode": [
+      200,
+      0,
+      0,
+      0
+     ],
+     "charged": 0,
+     "errors": 0
+    },
+    "first": {
+     "starts": 200,
+     "success": 159,
+     "attempts": 27,
+     "queries": 266,
+     "screens": 348,
+     "resets_early": 27,
+     "resets_late": 0,
+     "reached": 27,
+     "missed": 18,
+     "changed_on_success": 0,
+     "resets_at_grid": 25,
+     "queries_per_episode": [
+      0,
+      154,
+      26,
+      20
+     ],
+     "charged": 351,
+     "errors": 0
+    },
+    "reserve": {
+     "starts": 200,
+     "success": 159,
+     "attempts": 27,
+     "queries": 266,
+     "screens": 348,
+     "resets_early": 27,
+     "resets_late": 0,
+     "reached": 27,
+     "missed": 18,
+     "changed_on_success": 0,
+     "resets_at_grid": 25,
+     "queries_per_episode": [
+      0,
+      154,
+      26,
+      20
+     ],
+     "charged": 351,
+     "errors": 0
+    }
+   },
+   "reserve_minus_first": {
+    "n": 200,
+    "base": 159,
+    "new": 159,
+    "up": 0,
+    "down": 0,
+    "ties": 200,
+    "net": 0,
+    "points": 0.0
+   },
+   "first_minus_plain": {
+    "n": 200,
+    "base": 155,
+    "new": 159,
+    "up": 4,
+    "down": 0,
+    "ties": 196,
+    "net": 4,
+    "points": 2.0
+   },
+   "reserve_minus_plain": {
+    "n": 200,
+    "base": 155,
+    "new": 159,
+    "up": 4,
+    "down": 0,
+    "ties": 196,
+    "net": 4,
+    "points": 2.0
+   },
+   "net_contribution": 0.0
+  },
+  "place_burger_fries": {
+   "clocks": {
+    "plain": {
+     "starts": 200,
+     "success": 197,
+     "attempts": 0,
+     "queries": 0,
+     "screens": 612,
+     "resets_early": 0,
+     "resets_late": 0,
+     "reached": 0,
+     "missed": 3,
+     "changed_on_success": 0,
+     "resets_at_grid": 0,
+     "queries_per_episode": [
+      200,
+      0,
+      0,
+      0
+     ],
+     "charged": 0,
+     "errors": 0
+    },
+    "first": {
+     "starts": 200,
+     "success": 197,
+     "attempts": 1,
+     "queries": 403,
+     "screens": 606,
+     "resets_early": 1,
+     "resets_late": 0,
+     "reached": 1,
+     "missed": 2,
+     "changed_on_success": 0,
+     "resets_at_grid": 1,
+     "queries_per_episode": [
+      0,
+      0,
+      197,
+      3
+     ],
+     "charged": 13,
+     "errors": 0
+    },
+    "reserve": {
+     "starts": 200,
+     "success": 197,
+     "attempts": 1,
+     "queries": 403,
+     "screens": 610,
+     "resets_early": 1,
+     "resets_late": 0,
+     "reached": 1,
+     "missed": 2,
+     "changed_on_success": 0,
+     "resets_at_grid": 1,
+     "queries_per_episode": [
+      0,
+      0,
+      197,
+      3
+     ],
+     "charged": 13,
+     "errors": 0
+    }
+   },
+   "reserve_minus_first": {
+    "n": 200,
+    "base": 197,
+    "new": 197,
+    "up": 0,
+    "down": 0,
+    "ties": 200,
+    "net": 0,
+    "points": 0.0
+   },
+   "first_minus_plain": {
+    "n": 200,
+    "base": 197,
+    "new": 197,
+    "up": 0,
+    "down": 0,
+    "ties": 200,
+    "net": 0,
+    "points": 0.0
+   },
+   "reserve_minus_plain": {
+    "n": 200,
+    "base": 197,
+    "new": 197,
+    "up": 0,
+    "down": 0,
+    "ties": 200,
+    "net": 0,
+    "points": 0.0
+   },
+   "net_contribution": 0.0
+  },
+  "place_empty_cup": {
+   "clocks": {
+    "plain": {
+     "starts": 200,
+     "success": 198,
+     "attempts": 0,
+     "queries": 0,
+     "screens": 241,
+     "resets_early": 0,
+     "resets_late": 0,
+     "reached": 0,
+     "missed": 2,
+     "changed_on_success": 0,
+     "resets_at_grid": 0,
+     "queries_per_episode": [
+      200,
+      0,
+      0,
+      0
+     ],
+     "charged": 0,
+     "errors": 0
+    },
+    "first": {
+     "starts": 200,
+     "success": 198,
+     "attempts": 0,
+     "queries": 204,
+     "screens": 237,
+     "resets_early": 0,
+     "resets_late": 0,
+     "reached": 0,
+     "missed": 2,
+     "changed_on_success": 0,
+     "resets_at_grid": 0,
+     "queries_per_episode": [
+      0,
+      198,
+      0,
+      2
+     ],
+     "charged": 0,
+     "errors": 0
+    },
+    "reserve": {
+     "starts": 200,
+     "success": 198,
+     "attempts": 1,
+     "queries": 204,
+     "screens": 241,
+     "resets_early": 0,
+     "resets_late": 1,
+     "reached": 1,
+     "missed": 1,
+     "changed_on_success": 0,
+     "resets_at_grid": 1,
+     "queries_per_episode": [
+      0,
+      198,
+      0,
+      2
+     ],
+     "charged": 15,
+     "errors": 0
+    }
+   },
+   "reserve_minus_first": {
+    "n": 200,
+    "base": 198,
+    "new": 198,
+    "up": 0,
+    "down": 0,
+    "ties": 200,
+    "net": 0,
+    "points": 0.0
+   },
+   "first_minus_plain": {
+    "n": 200,
+    "base": 198,
+    "new": 198,
+    "up": 0,
+    "down": 0,
+    "ties": 200,
+    "net": 0,
+    "points": 0.0
+   },
+   "reserve_minus_plain": {
+    "n": 200,
+    "base": 198,
+    "new": 198,
+    "up": 0,
+    "down": 0,
+    "ties": 200,
+    "net": 0,
+    "points": 0.0
+   },
+   "net_contribution": 0.0
+  },
+  "place_mouse_pad": {
+   "clocks": {
+    "plain": {
+     "starts": 200,
+     "success": 168,
+     "attempts": 0,
+     "queries": 0,
+     "screens": 401,
+     "resets_early": 0,
+     "resets_late": 0,
+     "reached": 0,
+     "missed": 32,
+     "changed_on_success": 0,
+     "resets_at_grid": 0,
+     "queries_per_episode": [
+      200,
+      0,
+      0,
+      0
+     ],
+     "charged": 0,
+     "errors": 0
+    },
+    "first": {
+     "starts": 200,
+     "success": 169,
+     "attempts": 29,
+     "queries": 255,
+     "screens": 360,
+     "resets_early": 29,
+     "resets_late": 0,
+     "reached": 28,
+     "missed": 4,
+     "changed_on_success": 1,
+     "resets_at_grid": 18,
+     "queries_per_episode": [
+      0,
+      164,
+      17,
+      19
+     ],
+     "charged": 383,
+     "errors": 0
+    },
+    "reserve": {
+     "starts": 200,
+     "success": 169,
+     "attempts": 29,
+     "queries": 255,
+     "screens": 360,
+     "resets_early": 29,
+     "resets_late": 0,
+     "reached": 28,
+     "missed": 4,
+     "changed_on_success": 1,
+     "resets_at_grid": 18,
+     "queries_per_episode": [
+      0,
+      164,
+      17,
+      19
+     ],
+     "charged": 383,
+     "errors": 0
+    }
+   },
+   "reserve_minus_first": {
+    "n": 200,
+    "base": 169,
+    "new": 169,
+    "up": 0,
+    "down": 0,
+    "ties": 200,
+    "net": 0,
+    "points": 0.0
+   },
+   "first_minus_plain": {
+    "n": 200,
+    "base": 168,
+    "new": 169,
+    "up": 2,
+    "down": 1,
+    "ties": 197,
+    "net": 1,
+    "points": 0.5
+   },
+   "reserve_minus_plain": {
+    "n": 200,
+    "base": 168,
+    "new": 169,
+    "up": 2,
+    "down": 1,
+    "ties": 197,
+    "net": 1,
+    "points": 0.5
+   },
+   "net_contribution": 0.0
+  },
+  "place_phone_stand": {
+   "clocks": {
+    "plain": {
+     "starts": 200,
+     "success": 190,
+     "attempts": 0,
+     "queries": 0,
+     "screens": 240,
+     "resets_early": 0,
+     "resets_late": 0,
+     "reached": 0,
+     "missed": 10,
+     "changed_on_success": 0,
+     "resets_at_grid": 0,
+     "queries_per_episode": [
+      200,
+      0,
+      0,
+      0
+     ],
+     "charged": 0,
+     "errors": 0
+    },
+    "first": {
+     "starts": 200,
+     "success": 190,
+     "attempts": 10,
+     "queries": 212,
+     "screens": 223,
+     "resets_early": 10,
+     "resets_late": 0,
+     "reached": 10,
+     "missed": 0,
+     "changed_on_success": 0,
+     "resets_at_grid": 9,
+     "queries_per_episode": [
+      0,
+      190,
+      8,
+      2
+     ],
+     "charged": 135,
+     "errors": 0
+    },
+    "reserve": {
+     "starts": 200,
+     "success": 190,
+     "attempts": 10,
+     "queries": 212,
+     "screens": 223,
+     "resets_early": 10,
+     "resets_late": 0,
+     "reached": 10,
+     "missed": 0,
+     "changed_on_success": 0,
+     "resets_at_grid": 9,
+     "queries_per_episode": [
+      0,
+      190,
+      8,
+      2
+     ],
+     "charged": 135,
+     "errors": 0
+    }
+   },
+   "reserve_minus_first": {
+    "n": 200,
+    "base": 190,
+    "new": 190,
+    "up": 0,
+    "down": 0,
+    "ties": 200,
+    "net": 0,
+    "points": 0.0
+   },
+   "first_minus_plain": {
+    "n": 200,
+    "base": 190,
+    "new": 190,
+    "up": 0,
+    "down": 0,
+    "ties": 200,
+    "net": 0,
+    "points": 0.0
+   },
+   "reserve_minus_plain": {
+    "n": 200,
+    "base": 190,
+    "new": 190,
+    "up": 0,
+    "down": 0,
+    "ties": 200,
+    "net": 0,
+    "points": 0.0
+   },
+   "net_contribution": 0.0
+  },
+  "put_bottles_dustbin": {
+   "clocks": {
+    "plain": {
+     "starts": 200,
+     "success": 159,
+     "attempts": 0,
+     "queries": 0,
+     "screens": 2927,
+     "resets_early": 0,
+     "resets_late": 0,
+     "reached": 0,
+     "missed": 41,
+     "changed_on_success": 0,
+     "resets_at_grid": 0,
+     "queries_per_episode": [
+      200,
+      0,
+      0,
+      0
+     ],
+     "charged": 0,
+     "errors": 0
+    },
+    "first": {
+     "starts": 200,
+     "success": 159,
+     "attempts": 2,
+     "queries": 598,
+     "screens": 995,
+     "resets_early": 2,
+     "resets_late": 0,
+     "reached": 2,
+     "missed": 39,
+     "changed_on_success": 0,
+     "resets_at_grid": 1,
+     "queries_per_episode": [
+      0,
+      1,
+      0,
+      199
+     ],
+     "charged": 25,
+     "errors": 0
+    },
+    "reserve": {
+     "starts": 200,
+     "success": 160,
+     "attempts": 24,
+     "queries": 440,
+     "screens": 2461,
+     "resets_early": 2,
+     "resets_late": 22,
+     "reached": 24,
+     "missed": 17,
+     "changed_on_success": 0,
+     "resets_at_grid": 12,
+     "queries_per_episode": [
+      0,
+      1,
+      158,
+      41
+     ],
+     "charged": 262,
+     "errors": 0
+    }
+   },
+   "reserve_minus_first": {
+    "n": 200,
+    "base": 159,
+    "new": 160,
+    "up": 1,
+    "down": 0,
+    "ties": 199,
+    "net": 1,
+    "points": 0.5
+   },
+   "first_minus_plain": {
+    "n": 200,
+    "base": 159,
+    "new": 159,
+    "up": 0,
+    "down": 0,
+    "ties": 200,
+    "net": 0,
+    "points": 0.0
+   },
+   "reserve_minus_plain": {
+    "n": 200,
+    "base": 159,
+    "new": 160,
+    "up": 1,
+    "down": 0,
+    "ties": 199,
+    "net": 1,
+    "points": 0.5
+   },
+   "net_contribution": 0.05
+  },
+  "put_object_cabinet": {
+   "clocks": {
+    "plain": {
+     "starts": 200,
+     "success": 177,
+     "attempts": 0,
+     "queries": 0,
+     "screens": 940,
+     "resets_early": 0,
+     "resets_late": 0,
+     "reached": 0,
+     "missed": 23,
+     "changed_on_success": 0,
+     "resets_at_grid": 0,
+     "queries_per_episode": [
+      200,
+      0,
+      0,
+      0
+     ],
+     "charged": 0,
+     "errors": 0
+    },
+    "first": {
+     "starts": 200,
+     "success": 177,
+     "attempts": 10,
+     "queries": 423,
+     "screens": 801,
+     "resets_early": 10,
+     "resets_late": 0,
+     "reached": 10,
+     "missed": 13,
+     "changed_on_success": 0,
+     "resets_at_grid": 9,
+     "queries_per_episode": [
+      0,
+      0,
+      177,
+      23
+     ],
+     "charged": 131,
+     "errors": 0
+    },
+    "reserve": {
+     "starts": 200,
+     "success": 177,
+     "attempts": 21,
+     "queries": 423,
+     "screens": 826,
+     "resets_early": 10,
+     "resets_late": 11,
+     "reached": 21,
+     "missed": 2,
+     "changed_on_success": 0,
+     "resets_at_grid": 9,
+     "queries_per_episode": [
+      0,
+      0,
+      177,
+      23
+     ],
+     "charged": 281,
+     "errors": 0
+    }
+   },
+   "reserve_minus_first": {
+    "n": 200,
+    "base": 177,
+    "new": 177,
+    "up": 0,
+    "down": 0,
+    "ties": 200,
+    "net": 0,
+    "points": 0.0
+   },
+   "first_minus_plain": {
+    "n": 200,
+    "base": 177,
+    "new": 177,
+    "up": 0,
+    "down": 0,
+    "ties": 200,
+    "net": 0,
+    "points": 0.0
+   },
+   "reserve_minus_plain": {
+    "n": 200,
+    "base": 177,
+    "new": 177,
+    "up": 0,
+    "down": 0,
+    "ties": 200,
+    "net": 0,
+    "points": 0.0
+   },
+   "net_contribution": 0.0
+  }
+ },
+ "block": {
+  "0": {
+   "clocks": {
+    "plain": {
+     "starts": 200,
+     "success": 152,
+     "attempts": 0,
+     "queries": 0,
+     "screens": 1074,
+     "resets_early": 0,
+     "resets_late": 0,
+     "reached": 0,
+     "missed": 48,
+     "changed_on_success": 0,
+     "resets_at_grid": 0,
+     "queries_per_episode": [
+      200,
+      0,
+      0,
+      0
+     ],
+     "charged": 0,
+     "errors": 0
+    },
+    "first": {
+     "starts": 200,
+     "success": 156,
+     "attempts": 29,
+     "queries": 362,
+     "screens": 551,
+     "resets_early": 29,
+     "resets_late": 0,
+     "reached": 29,
+     "missed": 19,
+     "changed_on_success": 0,
+     "resets_at_grid": 23,
+     "queries_per_episode": [
+      0,
+      89,
+      60,
+      51
+     ],
+     "charged": 384,
+     "errors": 0
+    },
+    "reserve": {
+     "starts": 200,
+     "success": 158,
+     "attempts": 36,
+     "queries": 337,
+     "screens": 764,
+     "resets_early": 29,
+     "resets_late": 7,
+     "reached": 36,
+     "missed": 12,
+     "changed_on_success": 0,
+     "resets_at_grid": 24,
+     "queries_per_episode": [
+      0,
+      89,
+      85,
+      26
+     ],
+     "charged": 476,
+     "errors": 0
+    }
+   },
+   "reserve_minus_first": {
+    "n": 200,
+    "base": 156,
+    "new": 158,
+    "up": 3,
+    "down": 1,
+    "ties": 196,
+    "net": 2,
+    "points": 1.0
+   },
+   "first_minus_plain": {
+    "n": 200,
+    "base": 152,
+    "new": 156,
+    "up": 4,
+    "down": 0,
+    "ties": 196,
+    "net": 4,
+    "points": 2.0
+   },
+   "reserve_minus_plain": {
+    "n": 200,
+    "base": 152,
+    "new": 158,
+    "up": 6,
+    "down": 0,
+    "ties": 194,
+    "net": 6,
+    "points": 3.0
+   },
+   "net_contribution": 0.1
+  },
+  "1": {
+   "clocks": {
+    "plain": {
+     "starts": 200,
+     "success": 163,
+     "attempts": 0,
+     "queries": 0,
+     "screens": 1060,
+     "resets_early": 0,
+     "resets_late": 0,
+     "reached": 0,
+     "missed": 37,
+     "changed_on_success": 0,
+     "resets_at_grid": 0,
+     "queries_per_episode": [
+      200,
+      0,
+      0,
+      0
+     ],
+     "charged": 0,
+     "errors": 0
+    },
+    "first": {
+     "starts": 200,
+     "success": 169,
+     "attempts": 25,
+     "queries": 343,
+     "screens": 515,
+     "resets_early": 25,
+     "resets_late": 0,
+     "reached": 25,
+     "missed": 12,
+     "changed_on_success": 0,
+     "resets_at_grid": 15,
+     "queries_per_episode": [
+      0,
+      99,
+      59,
+      42
+     ],
+     "charged": 333,
+     "errors": 0
+    },
+    "reserve": {
+     "starts": 200,
+     "success": 171,
+     "attempts": 31,
+     "queries": 320,
+     "screens": 713,
+     "resets_early": 25,
+     "resets_late": 6,
+     "reached": 31,
+     "missed": 6,
+     "changed_on_success": 0,
+     "resets_at_grid": 18,
+     "queries_per_episode": [
+      0,
+      99,
+      82,
+      19
+     ],
+     "charged": 407,
+     "errors": 0
+    }
+   },
+   "reserve_minus_first": {
+    "n": 200,
+    "base": 169,
+    "new": 171,
+    "up": 2,
+    "down": 0,
+    "ties": 198,
+    "net": 2,
+    "points": 1.0
+   },
+   "first_minus_plain": {
+    "n": 200,
+    "base": 163,
+    "new": 169,
+    "up": 6,
+    "down": 0,
+    "ties": 194,
+    "net": 6,
+    "points": 3.0
+   },
+   "reserve_minus_plain": {
+    "n": 200,
+    "base": 163,
+    "new": 171,
+    "up": 8,
+    "down": 0,
+    "ties": 192,
+    "net": 8,
+    "points": 4.0
+   },
+   "net_contribution": 0.1
+  },
+  "2": {
+   "clocks": {
+    "plain": {
+     "starts": 200,
+     "success": 163,
+     "attempts": 0,
+     "queries": 0,
+     "screens": 965,
+     "resets_early": 0,
+     "resets_late": 0,
+     "reached": 0,
+     "missed": 37,
+     "changed_on_success": 0,
+     "resets_at_grid": 0,
+     "queries_per_episode": [
+      200,
+      0,
+      0,
+      0
+     ],
+     "charged": 0,
+     "errors": 0
+    },
+    "first": {
+     "starts": 200,
+     "success": 164,
+     "attempts": 38,
+     "queries": 346,
+     "screens": 501,
+     "resets_early": 38,
+     "resets_late": 0,
+     "reached": 32,
+     "missed": 5,
+     "changed_on_success": 6,
+     "resets_at_grid": 25,
+     "queries_per_episode": [
+      0,
+      95,
+      64,
+      41
+     ],
+     "charged": 504,
+     "errors": 0
+    },
+    "reserve": {
+     "starts": 200,
+     "success": 164,
+     "attempts": 40,
+     "queries": 321,
+     "screens": 609,
+     "resets_early": 38,
+     "resets_late": 2,
+     "reached": 34,
+     "missed": 3,
+     "changed_on_success": 6,
+     "resets_at_grid": 25,
+     "queries_per_episode": [
+      0,
+      95,
+      89,
+      16
+     ],
+     "charged": 532,
+     "errors": 0
+    }
+   },
+   "reserve_minus_first": {
+    "n": 200,
+    "base": 164,
+    "new": 164,
+    "up": 0,
+    "down": 0,
+    "ties": 200,
+    "net": 0,
+    "points": 0.0
+   },
+   "first_minus_plain": {
+    "n": 200,
+    "base": 163,
+    "new": 164,
+    "up": 5,
+    "down": 4,
+    "ties": 191,
+    "net": 1,
+    "points": 0.5
+   },
+   "reserve_minus_plain": {
+    "n": 200,
+    "base": 163,
+    "new": 164,
+    "up": 5,
+    "down": 4,
+    "ties": 191,
+    "net": 1,
+    "points": 0.5
+   },
+   "net_contribution": 0.0
+  },
+  "3": {
+   "clocks": {
+    "plain": {
+     "starts": 200,
+     "success": 166,
+     "attempts": 0,
+     "queries": 0,
+     "screens": 931,
+     "resets_early": 0,
+     "resets_late": 0,
+     "reached": 0,
+     "missed": 34,
+     "changed_on_success": 0,
+     "resets_at_grid": 0,
+     "queries_per_episode": [
+      200,
+      0,
+      0,
+      0
+     ],
+     "charged": 0,
+     "errors": 0
+    },
+    "first": {
+     "starts": 200,
+     "success": 167,
+     "attempts": 26,
+     "queries": 352,
+     "screens": 524,
+     "resets_early": 26,
+     "resets_late": 0,
+     "reached": 25,
+     "missed": 9,
+     "changed_on_success": 1,
+     "resets_at_grid": 11,
+     "queries_per_episode": [
+      0,
+      100,
+      48,
+      52
+     ],
+     "charged": 335,
+     "errors": 0
+    },
+    "reserve": {
+     "starts": 200,
+     "success": 170,
+     "attempts": 30,
+     "queries": 322,
+     "screens": 680,
+     "resets_early": 26,
+     "resets_late": 4,
+     "reached": 29,
+     "missed": 5,
+     "changed_on_success": 1,
+     "resets_at_grid": 11,
+     "queries_per_episode": [
+      0,
+      100,
+      78,
+      22
+     ],
+     "charged": 383,
+     "errors": 0
+    }
+   },
+   "reserve_minus_first": {
+    "n": 200,
+    "base": 167,
+    "new": 170,
+    "up": 3,
+    "down": 0,
+    "ties": 197,
+    "net": 3,
+    "points": 1.5
+   },
+   "first_minus_plain": {
+    "n": 200,
+    "base": 166,
+    "new": 167,
+    "up": 2,
+    "down": 1,
+    "ties": 197,
+    "net": 1,
+    "points": 0.5
+   },
+   "reserve_minus_plain": {
+    "n": 200,
+    "base": 166,
+    "new": 170,
+    "up": 5,
+    "down": 1,
+    "ties": 194,
+    "net": 4,
+    "points": 2.0
+   },
+   "net_contribution": 0.15
+  },
+  "4": {
+   "clocks": {
+    "plain": {
+     "starts": 200,
+     "success": 161,
+     "attempts": 0,
+     "queries": 0,
+     "screens": 1063,
+     "resets_early": 0,
+     "resets_late": 0,
+     "reached": 0,
+     "missed": 39,
+     "changed_on_success": 0,
+     "resets_at_grid": 0,
+     "queries_per_episode": [
+      200,
+      0,
+      0,
+      0
+     ],
+     "charged": 0,
+     "errors": 0
+    },
+    "first": {
+     "starts": 200,
+     "success": 162,
+     "attempts": 28,
+     "queries": 343,
+     "screens": 509,
+     "resets_early": 28,
+     "resets_late": 0,
+     "reached": 25,
+     "missed": 14,
+     "changed_on_success": 3,
+     "resets_at_grid": 17,
+     "queries_per_episode": [
+      0,
+      100,
+      57,
+      43
+     ],
+     "charged": 375,
+     "errors": 0
+    },
+    "reserve": {
+     "starts": 200,
+     "success": 162,
+     "attempts": 36,
+     "queries": 322,
+     "screens": 655,
+     "resets_early": 28,
+     "resets_late": 8,
+     "reached": 33,
+     "missed": 6,
+     "changed_on_success": 3,
+     "resets_at_grid": 22,
+     "queries_per_episode": [
+      0,
+      100,
+      78,
+      22
+     ],
+     "charged": 472,
+     "errors": 0
+    }
+   },
+   "reserve_minus_first": {
+    "n": 200,
+    "base": 162,
+    "new": 162,
+    "up": 0,
+    "down": 0,
+    "ties": 200,
+    "net": 0,
+    "points": 0.0
+   },
+   "first_minus_plain": {
+    "n": 200,
+    "base": 161,
+    "new": 162,
+    "up": 3,
+    "down": 2,
+    "ties": 195,
+    "net": 1,
+    "points": 0.5
+   },
+   "reserve_minus_plain": {
+    "n": 200,
+    "base": 161,
+    "new": 162,
+    "up": 3,
+    "down": 2,
+    "ties": 195,
+    "net": 1,
+    "points": 0.5
+   },
+   "net_contribution": 0.0
+  },
+  "5": {
+   "clocks": {
+    "plain": {
+     "starts": 200,
+     "success": 163,
+     "attempts": 0,
+     "queries": 0,
+     "screens": 1069,
+     "resets_early": 0,
+     "resets_late": 0,
+     "reached": 0,
+     "missed": 37,
+     "changed_on_success": 0,
+     "resets_at_grid": 0,
+     "queries_per_episode": [
+      200,
+      0,
+      0,
+      0
+     ],
+     "charged": 0,
+     "errors": 0
+    },
+    "first": {
+     "starts": 200,
+     "success": 166,
+     "attempts": 27,
+     "queries": 336,
+     "screens": 488,
+     "resets_early": 27,
+     "resets_late": 0,
+     "reached": 25,
+     "missed": 12,
+     "changed_on_success": 2,
+     "resets_at_grid": 17,
+     "queries_per_episode": [
+      0,
+      103,
+      58,
+      39
+     ],
+     "charged": 363,
+     "errors": 0
+    },
+    "reserve": {
+     "starts": 200,
+     "success": 165,
+     "attempts": 34,
+     "queries": 316,
+     "screens": 657,
+     "resets_early": 27,
+     "resets_late": 7,
+     "reached": 31,
+     "missed": 6,
+     "changed_on_success": 3,
+     "resets_at_grid": 19,
+     "queries_per_episode": [
+      0,
+      103,
+      78,
+      19
+     ],
+     "charged": 453,
+     "errors": 0
+    }
+   },
+   "reserve_minus_first": {
+    "n": 200,
+    "base": 166,
+    "new": 165,
+    "up": 1,
+    "down": 2,
+    "ties": 197,
+    "net": -1,
+    "points": -0.5
+   },
+   "first_minus_plain": {
+    "n": 200,
+    "base": 163,
+    "new": 166,
+    "up": 5,
+    "down": 2,
+    "ties": 193,
+    "net": 3,
+    "points": 1.5
+   },
+   "reserve_minus_plain": {
+    "n": 200,
+    "base": 163,
+    "new": 165,
+    "up": 4,
+    "down": 2,
+    "ties": 194,
+    "net": 2,
+    "points": 1.0
+   },
+   "net_contribution": -0.05
+  },
+  "6": {
+   "clocks": {
+    "plain": {
+     "starts": 200,
+     "success": 164,
+     "attempts": 0,
+     "queries": 0,
+     "screens": 1021,
+     "resets_early": 0,
+     "resets_late": 0,
+     "reached": 0,
+     "missed": 36,
+     "changed_on_success": 0,
+     "resets_at_grid": 0,
+     "queries_per_episode": [
+      200,
+      0,
+      0,
+      0
+     ],
+     "charged": 0,
+     "errors": 0
+    },
+    "first": {
+     "starts": 200,
+     "success": 169,
+     "attempts": 28,
+     "queries": 340,
+     "screens": 503,
+     "resets_early": 28,
+     "resets_late": 0,
+     "reached": 25,
+     "missed": 11,
+     "changed_on_success": 3,
+     "resets_at_grid": 17,
+     "queries_per_episode": [
+      1,
+      98,
+      61,
+      40
+     ],
+     "charged": 381,
+     "errors": 0
+    },
+    "reserve": {
+     "starts": 200,
+     "success": 167,
+     "attempts": 33,
+     "queries": 317,
+     "screens": 649,
+     "resets_early": 28,
+     "resets_late": 5,
+     "reached": 29,
+     "missed": 7,
+     "changed_on_success": 4,
+     "resets_at_grid": 19,
+     "queries_per_episode": [
+      1,
+      98,
+      84,
+      17
+     ],
+     "charged": 449,
+     "errors": 0
+    }
+   },
+   "reserve_minus_first": {
+    "n": 200,
+    "base": 169,
+    "new": 167,
+    "up": 0,
+    "down": 2,
+    "ties": 198,
+    "net": -2,
+    "points": -1.0
+   },
+   "first_minus_plain": {
+    "n": 200,
+    "base": 164,
+    "new": 169,
+    "up": 6,
+    "down": 1,
+    "ties": 193,
+    "net": 5,
+    "points": 2.5
+   },
+   "reserve_minus_plain": {
+    "n": 200,
+    "base": 164,
+    "new": 167,
+    "up": 5,
+    "down": 2,
+    "ties": 193,
+    "net": 3,
+    "points": 1.5
+   },
+   "net_contribution": -0.1
+  },
+  "7": {
+   "clocks": {
+    "plain": {
+     "starts": 200,
+     "success": 171,
+     "attempts": 0,
+     "queries": 0,
+     "screens": 980,
+     "resets_early": 0,
+     "resets_late": 0,
+     "reached": 0,
+     "missed": 29,
+     "changed_on_success": 0,
+     "resets_at_grid": 0,
+     "queries_per_episode": [
+      200,
+      0,
+      0,
+      0
+     ],
+     "charged": 0,
+     "errors": 0
+    },
+    "first": {
+     "starts": 200,
+     "success": 169,
+     "attempts": 23,
+     "queries": 331,
+     "screens": 488,
+     "resets_early": 23,
+     "resets_late": 0,
+     "reached": 21,
+     "missed": 8,
+     "changed_on_success": 2,
+     "resets_at_grid": 15,
+     "queries_per_episode": [
+      1,
+      103,
+      60,
+      36
+     ],
+     "charged": 307,
+     "errors": 0
+    },
+    "reserve": {
+     "starts": 200,
+     "success": 170,
+     "attempts": 27,
+     "queries": 308,
+     "screens": 657,
+     "resets_early": 23,
+     "resets_late": 4,
+     "reached": 25,
+     "missed": 4,
+     "changed_on_success": 2,
+     "resets_at_grid": 18,
+     "queries_per_episode": [
+      1,
+      103,
+      83,
+      13
+     ],
+     "charged": 356,
+     "errors": 0
+    }
+   },
+   "reserve_minus_first": {
+    "n": 200,
+    "base": 169,
+    "new": 170,
+    "up": 1,
+    "down": 0,
+    "ties": 199,
+    "net": 1,
+    "points": 0.5
+   },
+   "first_minus_plain": {
+    "n": 200,
+    "base": 171,
+    "new": 169,
+    "up": 0,
+    "down": 2,
+    "ties": 198,
+    "net": -2,
+    "points": -1.0
+   },
+   "reserve_minus_plain": {
+    "n": 200,
+    "base": 171,
+    "new": 170,
+    "up": 1,
+    "down": 2,
+    "ties": 197,
+    "net": -1,
+    "points": -0.5
+   },
+   "net_contribution": 0.05
+  },
+  "8": {
+   "clocks": {
+    "plain": {
+     "starts": 200,
+     "success": 171,
+     "attempts": 0,
+     "queries": 0,
+     "screens": 918,
+     "resets_early": 0,
+     "resets_late": 0,
+     "reached": 0,
+     "missed": 29,
+     "changed_on_success": 0,
+     "resets_at_grid": 0,
+     "queries_per_episode": [
+      200,
+      0,
+      0,
+      0
+     ],
+     "charged": 0,
+     "errors": 0
+    },
+    "first": {
+     "starts": 200,
+     "success": 172,
+     "attempts": 21,
+     "queries": 343,
+     "screens": 515,
+     "resets_early": 21,
+     "resets_late": 0,
+     "reached": 18,
+     "missed": 11,
+     "changed_on_success": 3,
+     "resets_at_grid": 15,
+     "queries_per_episode": [
+      0,
+      102,
+      53,
+      45
+     ],
+     "charged": 283,
+     "errors": 0
+    },
+    "reserve": {
+     "starts": 200,
+     "success": 172,
+     "attempts": 22,
+     "queries": 316,
+     "screens": 684,
+     "resets_early": 21,
+     "resets_late": 1,
+     "reached": 19,
+     "missed": 10,
+     "changed_on_success": 3,
+     "resets_at_grid": 15,
+     "queries_per_episode": [
+      0,
+      102,
+      80,
+      18
+     ],
+     "charged": 297,
+     "errors": 0
+    }
+   },
+   "reserve_minus_first": {
+    "n": 200,
+    "base": 172,
+    "new": 172,
+    "up": 0,
+    "down": 0,
+    "ties": 200,
+    "net": 0,
+    "points": 0.0
+   },
+   "first_minus_plain": {
+    "n": 200,
+    "base": 171,
+    "new": 172,
+    "up": 3,
+    "down": 2,
+    "ties": 195,
+    "net": 1,
+    "points": 0.5
+   },
+   "reserve_minus_plain": {
+    "n": 200,
+    "base": 171,
+    "new": 172,
+    "up": 3,
+    "down": 2,
+    "ties": 195,
+    "net": 1,
+    "points": 0.5
+   },
+   "net_contribution": 0.0
+  },
+  "9": {
+   "clocks": {
+    "plain": {
+     "starts": 200,
+     "success": 173,
+     "attempts": 0,
+     "queries": 0,
+     "screens": 919,
+     "resets_early": 0,
+     "resets_late": 0,
+     "reached": 0,
+     "missed": 27,
+     "changed_on_success": 0,
+     "resets_at_grid": 0,
+     "queries_per_episode": [
+      200,
+      0,
+      0,
+      0
+     ],
+     "charged": 0,
+     "errors": 0
+    },
+    "first": {
+     "starts": 200,
+     "success": 175,
+     "attempts": 21,
+     "queries": 333,
+     "screens": 496,
+     "resets_early": 21,
+     "resets_late": 0,
+     "reached": 18,
+     "missed": 9,
+     "changed_on_success": 3,
+     "resets_at_grid": 17,
+     "queries_per_episode": [
+      0,
+      105,
+      57,
+      38
+     ],
+     "charged": 283,
+     "errors": 0
+    },
+    "reserve": {
+     "starts": 200,
+     "success": 177,
+     "attempts": 24,
+     "queries": 307,
+     "screens": 686,
+     "resets_early": 21,
+     "resets_late": 3,
+     "reached": 21,
+     "missed": 6,
+     "changed_on_success": 3,
+     "resets_at_grid": 18,
+     "queries_per_episode": [
+      0,
+      105,
+      83,
+      12
+     ],
+     "charged": 320,
+     "errors": 0
+    }
+   },
+   "reserve_minus_first": {
+    "n": 200,
+    "base": 175,
+    "new": 177,
+    "up": 3,
+    "down": 1,
+    "ties": 196,
+    "net": 2,
+    "points": 1.0
+   },
+   "first_minus_plain": {
+    "n": 200,
+    "base": 173,
+    "new": 175,
+    "up": 4,
+    "down": 2,
+    "ties": 194,
+    "net": 2,
+    "points": 1.0
+   },
+   "reserve_minus_plain": {
+    "n": 200,
+    "base": 173,
+    "new": 177,
+    "up": 6,
+    "down": 2,
+    "ties": 192,
+    "net": 4,
+    "points": 2.0
+   },
+   "net_contribution": 0.1
+  }
+ },
+ "task_conditions": {
+  "move_stapler_pad": {
+   "clean": {
+    "clocks": {
+     "plain": {
+      "starts": 100,
+      "success": 62,
+      "attempts": 0,
+      "queries": 0,
+      "screens": 289,
+      "resets_early": 0,
+      "resets_late": 0,
+      "reached": 0,
+      "missed": 38,
+      "changed_on_success": 0,
+      "resets_at_grid": 0,
+      "queries_per_episode": [
+       100,
+       0,
+       0,
+       0
+      ],
+      "charged": 0,
+      "errors": 0
+     },
+     "first": {
+      "starts": 100,
+      "success": 62,
+      "attempts": 34,
+      "queries": 166,
+      "screens": 238,
+      "resets_early": 34,
+      "resets_late": 0,
+      "reached": 31,
+      "missed": 7,
+      "changed_on_success": 3,
+      "resets_at_grid": 19,
+      "queries_per_episode": [
+       0,
+       56,
+       22,
+       22
+      ],
+      "charged": 417,
+      "errors": 0
+     },
+     "reserve": {
+      "starts": 100,
+      "success": 62,
+      "attempts": 34,
+      "queries": 166,
+      "screens": 238,
+      "resets_early": 34,
+      "resets_late": 0,
+      "reached": 31,
+      "missed": 7,
+      "changed_on_success": 3,
+      "resets_at_grid": 19,
+      "queries_per_episode": [
+       0,
+       56,
+       22,
+       22
+      ],
+      "charged": 417,
+      "errors": 0
+     }
+    },
+    "reserve_minus_first": {
+     "n": 100,
+     "base": 62,
+     "new": 62,
+     "up": 0,
+     "down": 0,
+     "ties": 100,
+     "net": 0,
+     "points": 0.0
+    },
+    "first_minus_plain": {
+     "n": 100,
+     "base": 62,
+     "new": 62,
+     "up": 3,
+     "down": 3,
+     "ties": 94,
+     "net": 0,
+     "points": 0.0
+    },
+    "reserve_minus_plain": {
+     "n": 100,
+     "base": 62,
+     "new": 62,
+     "up": 3,
+     "down": 3,
+     "ties": 94,
+     "net": 0,
+     "points": 0.0
+    }
+   },
+   "rand": {
+    "clocks": {
+     "plain": {
+      "starts": 100,
+      "success": 70,
+      "attempts": 0,
+      "queries": 0,
+      "screens": 253,
+      "resets_early": 0,
+      "resets_late": 0,
+      "reached": 0,
+      "missed": 30,
+      "changed_on_success": 0,
+      "resets_at_grid": 0,
+      "queries_per_episode": [
+       100,
+       0,
+       0,
+       0
+      ],
+      "charged": 0,
+      "errors": 0
+     },
+     "first": {
+      "starts": 100,
+      "success": 69,
+      "attempts": 32,
+      "queries": 146,
+      "screens": 203,
+      "resets_early": 32,
+      "resets_late": 0,
+      "reached": 30,
+      "missed": 0,
+      "changed_on_success": 2,
+      "resets_at_grid": 19,
+      "queries_per_episode": [
+       0,
+       67,
+       20,
+       13
+      ],
+      "charged": 389,
+      "errors": 0
+     },
+     "reserve": {
+      "starts": 100,
+      "success": 69,
+      "attempts": 32,
+      "queries": 146,
+      "screens": 203,
+      "resets_early": 32,
+      "resets_late": 0,
+      "reached": 30,
+      "missed": 0,
+      "changed_on_success": 2,
+      "resets_at_grid": 19,
+      "queries_per_episode": [
+       0,
+       67,
+       20,
+       13
+      ],
+      "charged": 389,
+      "errors": 0
+     }
+    },
+    "reserve_minus_first": {
+     "n": 100,
+     "base": 69,
+     "new": 69,
+     "up": 0,
+     "down": 0,
+     "ties": 100,
+     "net": 0,
+     "points": 0.0
+    },
+    "first_minus_plain": {
+     "n": 100,
+     "base": 70,
+     "new": 69,
+     "up": 1,
+     "down": 2,
+     "ties": 97,
+     "net": -1,
+     "points": -1.0
+    },
+    "reserve_minus_plain": {
+     "n": 100,
+     "base": 70,
+     "new": 69,
+     "up": 1,
+     "down": 2,
+     "ties": 97,
+     "net": -1,
+     "points": -1.0
+    }
+   }
+  },
+  "open_microwave": {
+   "clean": {
+    "clocks": {
+     "plain": {
+      "starts": 100,
+      "success": 48,
+      "attempts": 0,
+      "queries": 0,
+      "screens": 1808,
+      "resets_early": 0,
+      "resets_late": 0,
+      "reached": 0,
+      "missed": 52,
+      "changed_on_success": 0,
+      "resets_at_grid": 0,
+      "queries_per_episode": [
+       100,
+       0,
+       0,
+       0
+      ],
+      "charged": 0,
+      "errors": 0
+     },
+     "first": {
+      "starts": 100,
+      "success": 59,
+      "attempts": 57,
+      "queries": 248,
+      "screens": 371,
+      "resets_early": 57,
+      "resets_late": 0,
+      "reached": 47,
+      "missed": 5,
+      "changed_on_success": 10,
+      "resets_at_grid": 32,
+      "queries_per_episode": [
+       0,
+       0,
+       52,
+       48
+      ],
+      "charged": 815,
+      "errors": 0
+     },
+     "reserve": {
+      "starts": 100,
+      "success": 60,
+      "attempts": 63,
+      "queries": 211,
+      "screens": 457,
+      "resets_early": 57,
+      "resets_late": 6,
+      "reached": 52,
+      "missed": 0,
+      "changed_on_success": 11,
+      "resets_at_grid": 35,
+      "queries_per_episode": [
+       0,
+       0,
+       89,
+       11
+      ],
+      "charged": 905,
+      "errors": 0
+     }
+    },
+    "reserve_minus_first": {
+     "n": 100,
+     "base": 59,
+     "new": 60,
+     "up": 6,
+     "down": 5,
+     "ties": 89,
+     "net": 1,
+     "points": 1.0
+    },
+    "first_minus_plain": {
+     "n": 100,
+     "base": 48,
+     "new": 59,
+     "up": 16,
+     "down": 5,
+     "ties": 79,
+     "net": 11,
+     "points": 11.0
+    },
+    "reserve_minus_plain": {
+     "n": 100,
+     "base": 48,
+     "new": 60,
+     "up": 18,
+     "down": 6,
+     "ties": 76,
+     "net": 12,
+     "points": 12.0
+    }
+   },
+   "rand": {
+    "clocks": {
+     "plain": {
+      "starts": 100,
+      "success": 58,
+      "attempts": 0,
+      "queries": 0,
+      "screens": 1538,
+      "resets_early": 0,
+      "resets_late": 0,
+      "reached": 0,
+      "missed": 42,
+      "changed_on_success": 0,
+      "resets_at_grid": 0,
+      "queries_per_episode": [
+       100,
+       0,
+       0,
+       0
+      ],
+      "charged": 0,
+      "errors": 0
+     },
+     "first": {
+      "starts": 100,
+      "success": 59,
+      "attempts": 43,
+      "queries": 258,
+      "screens": 397,
+      "resets_early": 43,
+      "resets_late": 0,
+      "reached": 36,
+      "missed": 6,
+      "changed_on_success": 7,
+      "resets_at_grid": 22,
+      "queries_per_episode": [
+       0,
+       0,
+       42,
+       58
+      ],
+      "charged": 616,
+      "errors": 0
+     },
+     "reserve": {
+      "starts": 100,
+      "success": 64,
+      "attempts": 50,
+      "queries": 210,
+      "screens": 476,
+      "resets_early": 43,
+      "resets_late": 7,
+      "reached": 42,
+      "missed": 0,
+      "changed_on_success": 8,
+      "resets_at_grid": 24,
+      "queries_per_episode": [
+       0,
+       0,
+       90,
+       10
+      ],
+      "charged": 721,
+      "errors": 0
+     }
+    },
+    "reserve_minus_first": {
+     "n": 100,
+     "base": 59,
+     "new": 64,
+     "up": 6,
+     "down": 1,
+     "ties": 93,
+     "net": 5,
+     "points": 5.0
+    },
+    "first_minus_plain": {
+     "n": 100,
+     "base": 58,
+     "new": 59,
+     "up": 6,
+     "down": 5,
+     "ties": 89,
+     "net": 1,
+     "points": 1.0
+    },
+    "reserve_minus_plain": {
+     "n": 100,
+     "base": 58,
+     "new": 64,
+     "up": 11,
+     "down": 5,
+     "ties": 84,
+     "net": 6,
+     "points": 6.0
+    }
+   }
+  },
+  "place_a2b_left": {
+   "clean": {
+    "clocks": {
+     "plain": {
+      "starts": 100,
+      "success": 81,
+      "attempts": 0,
+      "queries": 0,
+      "screens": 185,
+      "resets_early": 0,
+      "resets_late": 0,
+      "reached": 0,
+      "missed": 19,
+      "changed_on_success": 0,
+      "resets_at_grid": 0,
+      "queries_per_episode": [
+       100,
+       0,
+       0,
+       0
+      ],
+      "charged": 0,
+      "errors": 0
+     },
+     "first": {
+      "starts": 100,
+      "success": 84,
+      "attempts": 13,
+      "queries": 124,
+      "screens": 158,
+      "resets_early": 13,
+      "resets_late": 0,
+      "reached": 13,
+      "missed": 6,
+      "changed_on_success": 0,
+      "resets_at_grid": 10,
+      "queries_per_episode": [
+       2,
+       79,
+       12,
+       7
+      ],
+      "charged": 168,
+      "errors": 0
+     },
+     "reserve": {
+      "starts": 100,
+      "success": 84,
+      "attempts": 13,
+      "queries": 124,
+      "screens": 158,
+      "resets_early": 13,
+      "resets_late": 0,
+      "reached": 13,
+      "missed": 6,
+      "changed_on_success": 0,
+      "resets_at_grid": 10,
+      "queries_per_episode": [
+       2,
+       79,
+       12,
+       7
+      ],
+      "charged": 168,
+      "errors": 0
+     }
+    },
+    "reserve_minus_first": {
+     "n": 100,
+     "base": 84,
+     "new": 84,
+     "up": 0,
+     "down": 0,
+     "ties": 100,
+     "net": 0,
+     "points": 0.0
+    },
+    "first_minus_plain": {
+     "n": 100,
+     "base": 81,
+     "new": 84,
+     "up": 3,
+     "down": 0,
+     "ties": 97,
+     "net": 3,
+     "points": 3.0
+    },
+    "reserve_minus_plain": {
+     "n": 100,
+     "base": 81,
+     "new": 84,
+     "up": 3,
+     "down": 0,
+     "ties": 97,
+     "net": 3,
+     "points": 3.0
+    }
+   },
+   "rand": {
+    "clocks": {
+     "plain": {
+      "starts": 100,
+      "success": 84,
+      "attempts": 0,
+      "queries": 0,
+      "screens": 166,
+      "resets_early": 0,
+      "resets_late": 0,
+      "reached": 0,
+      "missed": 16,
+      "changed_on_success": 0,
+      "resets_at_grid": 0,
+      "queries_per_episode": [
+       100,
+       0,
+       0,
+       0
+      ],
+      "charged": 0,
+      "errors": 0
+     },
+     "first": {
+      "starts": 100,
+      "success": 87,
+      "attempts": 8,
+      "queries": 126,
+      "screens": 153,
+      "resets_early": 8,
+      "resets_late": 0,
+      "reached": 8,
+      "missed": 8,
+      "changed_on_success": 0,
+      "resets_at_grid": 7,
+      "queries_per_episode": [
+       0,
+       85,
+       4,
+       11
+      ],
+      "charged": 105,
+      "errors": 0
+     },
+     "reserve": {
+      "starts": 100,
+      "success": 87,
+      "attempts": 8,
+      "queries": 126,
+      "screens": 153,
+      "resets_early": 8,
+      "resets_late": 0,
+      "reached": 8,
+      "missed": 8,
+      "changed_on_success": 0,
+      "resets_at_grid": 7,
+      "queries_per_episode": [
+       0,
+       85,
+       4,
+       11
+      ],
+      "charged": 105,
+      "errors": 0
+     }
+    },
+    "reserve_minus_first": {
+     "n": 100,
+     "base": 87,
+     "new": 87,
+     "up": 0,
+     "down": 0,
+     "ties": 100,
+     "net": 0,
+     "points": 0.0
+    },
+    "first_minus_plain": {
+     "n": 100,
+     "base": 84,
+     "new": 87,
+     "up": 3,
+     "down": 0,
+     "ties": 97,
+     "net": 3,
+     "points": 3.0
+    },
+    "reserve_minus_plain": {
+     "n": 100,
+     "base": 84,
+     "new": 87,
+     "up": 3,
+     "down": 0,
+     "ties": 97,
+     "net": 3,
+     "points": 3.0
+    }
+   }
+  },
+  "place_a2b_right": {
+   "clean": {
+    "clocks": {
+     "plain": {
+      "starts": 100,
+      "success": 78,
+      "attempts": 0,
+      "queries": 0,
+      "screens": 201,
+      "resets_early": 0,
+      "resets_late": 0,
+      "reached": 0,
+      "missed": 22,
+      "changed_on_success": 0,
+      "resets_at_grid": 0,
+      "queries_per_episode": [
+       100,
+       0,
+       0,
+       0
+      ],
+      "charged": 0,
+      "errors": 0
+     },
+     "first": {
+      "starts": 100,
+      "success": 80,
+      "attempts": 16,
+      "queries": 131,
+      "screens": 172,
+      "resets_early": 16,
+      "resets_late": 0,
+      "reached": 16,
+      "missed": 6,
+      "changed_on_success": 0,
+      "resets_at_grid": 15,
+      "queries_per_episode": [
+       0,
+       77,
+       15,
+       8
+      ],
+      "charged": 208,
+      "errors": 0
+     },
+     "reserve": {
+      "starts": 100,
+      "success": 80,
+      "attempts": 16,
+      "queries": 131,
+      "screens": 172,
+      "resets_early": 16,
+      "resets_late": 0,
+      "reached": 16,
+      "missed": 6,
+      "changed_on_success": 0,
+      "resets_at_grid": 15,
+      "queries_per_episode": [
+       0,
+       77,
+       15,
+       8
+      ],
+      "charged": 208,
+      "errors": 0
+     }
+    },
+    "reserve_minus_first": {
+     "n": 100,
+     "base": 80,
+     "new": 80,
+     "up": 0,
+     "down": 0,
+     "ties": 100,
+     "net": 0,
+     "points": 0.0
+    },
+    "first_minus_plain": {
+     "n": 100,
+     "base": 78,
+     "new": 80,
+     "up": 2,
+     "down": 0,
+     "ties": 98,
+     "net": 2,
+     "points": 2.0
+    },
+    "reserve_minus_plain": {
+     "n": 100,
+     "base": 78,
+     "new": 80,
+     "up": 2,
+     "down": 0,
+     "ties": 98,
+     "net": 2,
+     "points": 2.0
+    }
+   },
+   "rand": {
+    "clocks": {
+     "plain": {
+      "starts": 100,
+      "success": 77,
+      "attempts": 0,
+      "queries": 0,
+      "screens": 199,
+      "resets_early": 0,
+      "resets_late": 0,
+      "reached": 0,
+      "missed": 23,
+      "changed_on_success": 0,
+      "resets_at_grid": 0,
+      "queries_per_episode": [
+       100,
+       0,
+       0,
+       0
+      ],
+      "charged": 0,
+      "errors": 0
+     },
+     "first": {
+      "starts": 100,
+      "success": 79,
+      "attempts": 11,
+      "queries": 135,
+      "screens": 176,
+      "resets_early": 11,
+      "resets_late": 0,
+      "reached": 11,
+      "missed": 12,
+      "changed_on_success": 0,
+      "resets_at_grid": 10,
+      "queries_per_episode": [
+       0,
+       77,
+       11,
+       12
+      ],
+      "charged": 143,
+      "errors": 0
+     },
+     "reserve": {
+      "starts": 100,
+      "success": 79,
+      "attempts": 11,
+      "queries": 135,
+      "screens": 176,
+      "resets_early": 11,
+      "resets_late": 0,
+      "reached": 11,
+      "missed": 12,
+      "changed_on_success": 0,
+      "resets_at_grid": 10,
+      "queries_per_episode": [
+       0,
+       77,
+       11,
+       12
+      ],
+      "charged": 143,
+      "errors": 0
+     }
+    },
+    "reserve_minus_first": {
+     "n": 100,
+     "base": 79,
+     "new": 79,
+     "up": 0,
+     "down": 0,
+     "ties": 100,
+     "net": 0,
+     "points": 0.0
+    },
+    "first_minus_plain": {
+     "n": 100,
+     "base": 77,
+     "new": 79,
+     "up": 2,
+     "down": 0,
+     "ties": 98,
+     "net": 2,
+     "points": 2.0
+    },
+    "reserve_minus_plain": {
+     "n": 100,
+     "base": 77,
+     "new": 79,
+     "up": 2,
+     "down": 0,
+     "ties": 98,
+     "net": 2,
+     "points": 2.0
+    }
+   }
+  },
+  "place_burger_fries": {
+   "clean": {
+    "clocks": {
+     "plain": {
+      "starts": 100,
+      "success": 98,
+      "attempts": 0,
+      "queries": 0,
+      "screens": 308,
+      "resets_early": 0,
+      "resets_late": 0,
+      "reached": 0,
+      "missed": 2,
+      "changed_on_success": 0,
+      "resets_at_grid": 0,
+      "queries_per_episode": [
+       100,
+       0,
+       0,
+       0
+      ],
+      "charged": 0,
+      "errors": 0
+     },
+     "first": {
+      "starts": 100,
+      "success": 98,
+      "attempts": 1,
+      "queries": 202,
+      "screens": 304,
+      "resets_early": 1,
+      "resets_late": 0,
+      "reached": 1,
+      "missed": 1,
+      "changed_on_success": 0,
+      "resets_at_grid": 1,
+      "queries_per_episode": [
+       0,
+       0,
+       98,
+       2
+      ],
+      "charged": 13,
+      "errors": 0
+     },
+     "reserve": {
+      "starts": 100,
+      "success": 98,
+      "attempts": 1,
+      "queries": 202,
+      "screens": 306,
+      "resets_early": 1,
+      "resets_late": 0,
+      "reached": 1,
+      "missed": 1,
+      "changed_on_success": 0,
+      "resets_at_grid": 1,
+      "queries_per_episode": [
+       0,
+       0,
+       98,
+       2
+      ],
+      "charged": 13,
+      "errors": 0
+     }
+    },
+    "reserve_minus_first": {
+     "n": 100,
+     "base": 98,
+     "new": 98,
+     "up": 0,
+     "down": 0,
+     "ties": 100,
+     "net": 0,
+     "points": 0.0
+    },
+    "first_minus_plain": {
+     "n": 100,
+     "base": 98,
+     "new": 98,
+     "up": 0,
+     "down": 0,
+     "ties": 100,
+     "net": 0,
+     "points": 0.0
+    },
+    "reserve_minus_plain": {
+     "n": 100,
+     "base": 98,
+     "new": 98,
+     "up": 0,
+     "down": 0,
+     "ties": 100,
+     "net": 0,
+     "points": 0.0
+    }
+   },
+   "rand": {
+    "clocks": {
+     "plain": {
+      "starts": 100,
+      "success": 99,
+      "attempts": 0,
+      "queries": 0,
+      "screens": 304,
+      "resets_early": 0,
+      "resets_late": 0,
+      "reached": 0,
+      "missed": 1,
+      "changed_on_success": 0,
+      "resets_at_grid": 0,
+      "queries_per_episode": [
+       100,
+       0,
+       0,
+       0
+      ],
+      "charged": 0,
+      "errors": 0
+     },
+     "first": {
+      "starts": 100,
+      "success": 99,
+      "attempts": 0,
+      "queries": 201,
+      "screens": 302,
+      "resets_early": 0,
+      "resets_late": 0,
+      "reached": 0,
+      "missed": 1,
+      "changed_on_success": 0,
+      "resets_at_grid": 0,
+      "queries_per_episode": [
+       0,
+       0,
+       99,
+       1
+      ],
+      "charged": 0,
+      "errors": 0
+     },
+     "reserve": {
+      "starts": 100,
+      "success": 99,
+      "attempts": 0,
+      "queries": 201,
+      "screens": 304,
+      "resets_early": 0,
+      "resets_late": 0,
+      "reached": 0,
+      "missed": 1,
+      "changed_on_success": 0,
+      "resets_at_grid": 0,
+      "queries_per_episode": [
+       0,
+       0,
+       99,
+       1
+      ],
+      "charged": 0,
+      "errors": 0
+     }
+    },
+    "reserve_minus_first": {
+     "n": 100,
+     "base": 99,
+     "new": 99,
+     "up": 0,
+     "down": 0,
+     "ties": 100,
+     "net": 0,
+     "points": 0.0
+    },
+    "first_minus_plain": {
+     "n": 100,
+     "base": 99,
+     "new": 99,
+     "up": 0,
+     "down": 0,
+     "ties": 100,
+     "net": 0,
+     "points": 0.0
+    },
+    "reserve_minus_plain": {
+     "n": 100,
+     "base": 99,
+     "new": 99,
+     "up": 0,
+     "down": 0,
+     "ties": 100,
+     "net": 0,
+     "points": 0.0
+    }
+   }
+  },
+  "place_empty_cup": {
+   "clean": {
+    "clocks": {
+     "plain": {
+      "starts": 100,
+      "success": 100,
+      "attempts": 0,
+      "queries": 0,
+      "screens": 118,
+      "resets_early": 0,
+      "resets_late": 0,
+      "reached": 0,
+      "missed": 0,
+      "changed_on_success": 0,
+      "resets_at_grid": 0,
+      "queries_per_episode": [
+       100,
+       0,
+       0,
+       0
+      ],
+      "charged": 0,
+      "errors": 0
+     },
+     "first": {
+      "starts": 100,
+      "success": 100,
+      "attempts": 0,
+      "queries": 100,
+      "screens": 118,
+      "resets_early": 0,
+      "resets_late": 0,
+      "reached": 0,
+      "missed": 0,
+      "changed_on_success": 0,
+      "resets_at_grid": 0,
+      "queries_per_episode": [
+       0,
+       100,
+       0,
+       0
+      ],
+      "charged": 0,
+      "errors": 0
+     },
+     "reserve": {
+      "starts": 100,
+      "success": 100,
+      "attempts": 0,
+      "queries": 100,
+      "screens": 118,
+      "resets_early": 0,
+      "resets_late": 0,
+      "reached": 0,
+      "missed": 0,
+      "changed_on_success": 0,
+      "resets_at_grid": 0,
+      "queries_per_episode": [
+       0,
+       100,
+       0,
+       0
+      ],
+      "charged": 0,
+      "errors": 0
+     }
+    },
+    "reserve_minus_first": {
+     "n": 100,
+     "base": 100,
+     "new": 100,
+     "up": 0,
+     "down": 0,
+     "ties": 100,
+     "net": 0,
+     "points": 0.0
+    },
+    "first_minus_plain": {
+     "n": 100,
+     "base": 100,
+     "new": 100,
+     "up": 0,
+     "down": 0,
+     "ties": 100,
+     "net": 0,
+     "points": 0.0
+    },
+    "reserve_minus_plain": {
+     "n": 100,
+     "base": 100,
+     "new": 100,
+     "up": 0,
+     "down": 0,
+     "ties": 100,
+     "net": 0,
+     "points": 0.0
+    }
+   },
+   "rand": {
+    "clocks": {
+     "plain": {
+      "starts": 100,
+      "success": 98,
+      "attempts": 0,
+      "queries": 0,
+      "screens": 123,
+      "resets_early": 0,
+      "resets_late": 0,
+      "reached": 0,
+      "missed": 2,
+      "changed_on_success": 0,
+      "resets_at_grid": 0,
+      "queries_per_episode": [
+       100,
+       0,
+       0,
+       0
+      ],
+      "charged": 0,
+      "errors": 0
+     },
+     "first": {
+      "starts": 100,
+      "success": 98,
+      "attempts": 0,
+      "queries": 104,
+      "screens": 119,
+      "resets_early": 0,
+      "resets_late": 0,
+      "reached": 0,
+      "missed": 2,
+      "changed_on_success": 0,
+      "resets_at_grid": 0,
+      "queries_per_episode": [
+       0,
+       98,
+       0,
+       2
+      ],
+      "charged": 0,
+      "errors": 0
+     },
+     "reserve": {
+      "starts": 100,
+      "success": 98,
+      "attempts": 1,
+      "queries": 104,
+      "screens": 123,
+      "resets_early": 0,
+      "resets_late": 1,
+      "reached": 1,
+      "missed": 1,
+      "changed_on_success": 0,
+      "resets_at_grid": 1,
+      "queries_per_episode": [
+       0,
+       98,
+       0,
+       2
+      ],
+      "charged": 15,
+      "errors": 0
+     }
+    },
+    "reserve_minus_first": {
+     "n": 100,
+     "base": 98,
+     "new": 98,
+     "up": 0,
+     "down": 0,
+     "ties": 100,
+     "net": 0,
+     "points": 0.0
+    },
+    "first_minus_plain": {
+     "n": 100,
+     "base": 98,
+     "new": 98,
+     "up": 0,
+     "down": 0,
+     "ties": 100,
+     "net": 0,
+     "points": 0.0
+    },
+    "reserve_minus_plain": {
+     "n": 100,
+     "base": 98,
+     "new": 98,
+     "up": 0,
+     "down": 0,
+     "ties": 100,
+     "net": 0,
+     "points": 0.0
+    }
+   }
+  },
+  "place_mouse_pad": {
+   "clean": {
+    "clocks": {
+     "plain": {
+      "starts": 100,
+      "success": 87,
+      "attempts": 0,
+      "queries": 0,
+      "screens": 199,
+      "resets_early": 0,
+      "resets_late": 0,
+      "reached": 0,
+      "missed": 13,
+      "changed_on_success": 0,
+      "resets_at_grid": 0,
+      "queries_per_episode": [
+       100,
+       0,
+       0,
+       0
+      ],
+      "charged": 0,
+      "errors": 0
+     },
+     "first": {
+      "starts": 100,
+      "success": 87,
+      "attempts": 13,
+      "queries": 127,
+      "screens": 182,
+      "resets_early": 13,
+      "resets_late": 0,
+      "reached": 12,
+      "missed": 1,
+      "changed_on_success": 1,
+      "resets_at_grid": 6,
+      "queries_per_episode": [
+       0,
+       83,
+       7,
+       10
+      ],
+      "charged": 173,
+      "errors": 0
+     },
+     "reserve": {
+      "starts": 100,
+      "success": 87,
+      "attempts": 13,
+      "queries": 127,
+      "screens": 182,
+      "resets_early": 13,
+      "resets_late": 0,
+      "reached": 12,
+      "missed": 1,
+      "changed_on_success": 1,
+      "resets_at_grid": 6,
+      "queries_per_episode": [
+       0,
+       83,
+       7,
+       10
+      ],
+      "charged": 173,
+      "errors": 0
+     }
+    },
+    "reserve_minus_first": {
+     "n": 100,
+     "base": 87,
+     "new": 87,
+     "up": 0,
+     "down": 0,
+     "ties": 100,
+     "net": 0,
+     "points": 0.0
+    },
+    "first_minus_plain": {
+     "n": 100,
+     "base": 87,
+     "new": 87,
+     "up": 1,
+     "down": 1,
+     "ties": 98,
+     "net": 0,
+     "points": 0.0
+    },
+    "reserve_minus_plain": {
+     "n": 100,
+     "base": 87,
+     "new": 87,
+     "up": 1,
+     "down": 1,
+     "ties": 98,
+     "net": 0,
+     "points": 0.0
+    }
+   },
+   "rand": {
+    "clocks": {
+     "plain": {
+      "starts": 100,
+      "success": 81,
+      "attempts": 0,
+      "queries": 0,
+      "screens": 202,
+      "resets_early": 0,
+      "resets_late": 0,
+      "reached": 0,
+      "missed": 19,
+      "changed_on_success": 0,
+      "resets_at_grid": 0,
+      "queries_per_episode": [
+       100,
+       0,
+       0,
+       0
+      ],
+      "charged": 0,
+      "errors": 0
+     },
+     "first": {
+      "starts": 100,
+      "success": 82,
+      "attempts": 16,
+      "queries": 128,
+      "screens": 178,
+      "resets_early": 16,
+      "resets_late": 0,
+      "reached": 16,
+      "missed": 3,
+      "changed_on_success": 0,
+      "resets_at_grid": 12,
+      "queries_per_episode": [
+       0,
+       81,
+       10,
+       9
+      ],
+      "charged": 210,
+      "errors": 0
+     },
+     "reserve": {
+      "starts": 100,
+      "success": 82,
+      "attempts": 16,
+      "queries": 128,
+      "screens": 178,
+      "resets_early": 16,
+      "resets_late": 0,
+      "reached": 16,
+      "missed": 3,
+      "changed_on_success": 0,
+      "resets_at_grid": 12,
+      "queries_per_episode": [
+       0,
+       81,
+       10,
+       9
+      ],
+      "charged": 210,
+      "errors": 0
+     }
+    },
+    "reserve_minus_first": {
+     "n": 100,
+     "base": 82,
+     "new": 82,
+     "up": 0,
+     "down": 0,
+     "ties": 100,
+     "net": 0,
+     "points": 0.0
+    },
+    "first_minus_plain": {
+     "n": 100,
+     "base": 81,
+     "new": 82,
+     "up": 1,
+     "down": 0,
+     "ties": 99,
+     "net": 1,
+     "points": 1.0
+    },
+    "reserve_minus_plain": {
+     "n": 100,
+     "base": 81,
+     "new": 82,
+     "up": 1,
+     "down": 0,
+     "ties": 99,
+     "net": 1,
+     "points": 1.0
+    }
+   }
+  },
+  "place_phone_stand": {
+   "clean": {
+    "clocks": {
+     "plain": {
+      "starts": 100,
+      "success": 96,
+      "attempts": 0,
+      "queries": 0,
+      "screens": 116,
+      "resets_early": 0,
+      "resets_late": 0,
+      "reached": 0,
+      "missed": 4,
+      "changed_on_success": 0,
+      "resets_at_grid": 0,
+      "queries_per_episode": [
+       100,
+       0,
+       0,
+       0
+      ],
+      "charged": 0,
+      "errors": 0
+     },
+     "first": {
+      "starts": 100,
+      "success": 96,
+      "attempts": 4,
+      "queries": 106,
+      "screens": 111,
+      "resets_early": 4,
+      "resets_late": 0,
+      "reached": 4,
+      "missed": 0,
+      "changed_on_success": 0,
+      "resets_at_grid": 3,
+      "queries_per_episode": [
+       0,
+       96,
+       2,
+       2
+      ],
+      "charged": 56,
+      "errors": 0
+     },
+     "reserve": {
+      "starts": 100,
+      "success": 96,
+      "attempts": 4,
+      "queries": 106,
+      "screens": 111,
+      "resets_early": 4,
+      "resets_late": 0,
+      "reached": 4,
+      "missed": 0,
+      "changed_on_success": 0,
+      "resets_at_grid": 3,
+      "queries_per_episode": [
+       0,
+       96,
+       2,
+       2
+      ],
+      "charged": 56,
+      "errors": 0
+     }
+    },
+    "reserve_minus_first": {
+     "n": 100,
+     "base": 96,
+     "new": 96,
+     "up": 0,
+     "down": 0,
+     "ties": 100,
+     "net": 0,
+     "points": 0.0
+    },
+    "first_minus_plain": {
+     "n": 100,
+     "base": 96,
+     "new": 96,
+     "up": 0,
+     "down": 0,
+     "ties": 100,
+     "net": 0,
+     "points": 0.0
+    },
+    "reserve_minus_plain": {
+     "n": 100,
+     "base": 96,
+     "new": 96,
+     "up": 0,
+     "down": 0,
+     "ties": 100,
+     "net": 0,
+     "points": 0.0
+    }
+   },
+   "rand": {
+    "clocks": {
+     "plain": {
+      "starts": 100,
+      "success": 94,
+      "attempts": 0,
+      "queries": 0,
+      "screens": 124,
+      "resets_early": 0,
+      "resets_late": 0,
+      "reached": 0,
+      "missed": 6,
+      "changed_on_success": 0,
+      "resets_at_grid": 0,
+      "queries_per_episode": [
+       100,
+       0,
+       0,
+       0
+      ],
+      "charged": 0,
+      "errors": 0
+     },
+     "first": {
+      "starts": 100,
+      "success": 94,
+      "attempts": 6,
+      "queries": 106,
+      "screens": 112,
+      "resets_early": 6,
+      "resets_late": 0,
+      "reached": 6,
+      "missed": 0,
+      "changed_on_success": 0,
+      "resets_at_grid": 6,
+      "queries_per_episode": [
+       0,
+       94,
+       6,
+       0
+      ],
+      "charged": 79,
+      "errors": 0
+     },
+     "reserve": {
+      "starts": 100,
+      "success": 94,
+      "attempts": 6,
+      "queries": 106,
+      "screens": 112,
+      "resets_early": 6,
+      "resets_late": 0,
+      "reached": 6,
+      "missed": 0,
+      "changed_on_success": 0,
+      "resets_at_grid": 6,
+      "queries_per_episode": [
+       0,
+       94,
+       6,
+       0
+      ],
+      "charged": 79,
+      "errors": 0
+     }
+    },
+    "reserve_minus_first": {
+     "n": 100,
+     "base": 94,
+     "new": 94,
+     "up": 0,
+     "down": 0,
+     "ties": 100,
+     "net": 0,
+     "points": 0.0
+    },
+    "first_minus_plain": {
+     "n": 100,
+     "base": 94,
+     "new": 94,
+     "up": 0,
+     "down": 0,
+     "ties": 100,
+     "net": 0,
+     "points": 0.0
+    },
+    "reserve_minus_plain": {
+     "n": 100,
+     "base": 94,
+     "new": 94,
+     "up": 0,
+     "down": 0,
+     "ties": 100,
+     "net": 0,
+     "points": 0.0
+    }
+   }
+  },
+  "put_bottles_dustbin": {
+   "clean": {
+    "clocks": {
+     "plain": {
+      "starts": 100,
+      "success": 92,
+      "attempts": 0,
+      "queries": 0,
+      "screens": 1152,
+      "resets_early": 0,
+      "resets_late": 0,
+      "reached": 0,
+      "missed": 8,
+      "changed_on_success": 0,
+      "resets_at_grid": 0,
+      "queries_per_episode": [
+       100,
+       0,
+       0,
+       0
+      ],
+      "charged": 0,
+      "errors": 0
+     },
+     "first": {
+      "starts": 100,
+      "success": 92,
+      "attempts": 0,
+      "queries": 300,
+      "screens": 500,
+      "resets_early": 0,
+      "resets_late": 0,
+      "reached": 0,
+      "missed": 8,
+      "changed_on_success": 0,
+      "resets_at_grid": 0,
+      "queries_per_episode": [
+       0,
+       0,
+       0,
+       100
+      ],
+      "charged": 0,
+      "errors": 0
+     },
+     "reserve": {
+      "starts": 100,
+      "success": 92,
+      "attempts": 6,
+      "queries": 208,
+      "screens": 1037,
+      "resets_early": 0,
+      "resets_late": 6,
+      "reached": 6,
+      "missed": 2,
+      "changed_on_success": 0,
+      "resets_at_grid": 3,
+      "queries_per_episode": [
+       0,
+       0,
+       92,
+       8
+      ],
+      "charged": 48,
+      "errors": 0
+     }
+    },
+    "reserve_minus_first": {
+     "n": 100,
+     "base": 92,
+     "new": 92,
+     "up": 0,
+     "down": 0,
+     "ties": 100,
+     "net": 0,
+     "points": 0.0
+    },
+    "first_minus_plain": {
+     "n": 100,
+     "base": 92,
+     "new": 92,
+     "up": 0,
+     "down": 0,
+     "ties": 100,
+     "net": 0,
+     "points": 0.0
+    },
+    "reserve_minus_plain": {
+     "n": 100,
+     "base": 92,
+     "new": 92,
+     "up": 0,
+     "down": 0,
+     "ties": 100,
+     "net": 0,
+     "points": 0.0
+    }
+   },
+   "rand": {
+    "clocks": {
+     "plain": {
+      "starts": 100,
+      "success": 67,
+      "attempts": 0,
+      "queries": 0,
+      "screens": 1775,
+      "resets_early": 0,
+      "resets_late": 0,
+      "reached": 0,
+      "missed": 33,
+      "changed_on_success": 0,
+      "resets_at_grid": 0,
+      "queries_per_episode": [
+       100,
+       0,
+       0,
+       0
+      ],
+      "charged": 0,
+      "errors": 0
+     },
+     "first": {
+      "starts": 100,
+      "success": 67,
+      "attempts": 2,
+      "queries": 298,
+      "screens": 495,
+      "resets_early": 2,
+      "resets_late": 0,
+      "reached": 2,
+      "missed": 31,
+      "changed_on_success": 0,
+      "resets_at_grid": 1,
+      "queries_per_episode": [
+       0,
+       1,
+       0,
+       99
+      ],
+      "charged": 25,
+      "errors": 0
+     },
+     "reserve": {
+      "starts": 100,
+      "success": 68,
+      "attempts": 18,
+      "queries": 232,
+      "screens": 1424,
+      "resets_early": 2,
+      "resets_late": 16,
+      "reached": 18,
+      "missed": 15,
+      "changed_on_success": 0,
+      "resets_at_grid": 9,
+      "queries_per_episode": [
+       0,
+       1,
+       66,
+       33
+      ],
+      "charged": 214,
+      "errors": 0
+     }
+    },
+    "reserve_minus_first": {
+     "n": 100,
+     "base": 67,
+     "new": 68,
+     "up": 1,
+     "down": 0,
+     "ties": 99,
+     "net": 1,
+     "points": 1.0
+    },
+    "first_minus_plain": {
+     "n": 100,
+     "base": 67,
+     "new": 67,
+     "up": 0,
+     "down": 0,
+     "ties": 100,
+     "net": 0,
+     "points": 0.0
+    },
+    "reserve_minus_plain": {
+     "n": 100,
+     "base": 67,
+     "new": 68,
+     "up": 1,
+     "down": 0,
+     "ties": 99,
+     "net": 1,
+     "points": 1.0
+    }
+   }
+  },
+  "put_object_cabinet": {
+   "clean": {
+    "clocks": {
+     "plain": {
+      "starts": 100,
+      "success": 88,
+      "attempts": 0,
+      "queries": 0,
+      "screens": 479,
+      "resets_early": 0,
+      "resets_late": 0,
+      "reached": 0,
+      "missed": 12,
+      "changed_on_success": 0,
+      "resets_at_grid": 0,
+      "queries_per_episode": [
+       100,
+       0,
+       0,
+       0
+      ],
+      "charged": 0,
+      "errors": 0
+     },
+     "first": {
+      "starts": 100,
+      "success": 88,
+      "attempts": 7,
+      "queries": 212,
+      "screens": 406,
+      "resets_early": 7,
+      "resets_late": 0,
+      "reached": 7,
+      "missed": 5,
+      "changed_on_success": 0,
+      "resets_at_grid": 6,
+      "queries_per_episode": [
+       0,
+       0,
+       88,
+       12
+      ],
+      "charged": 90,
+      "errors": 0
+     },
+     "reserve": {
+      "starts": 100,
+      "success": 88,
+      "attempts": 11,
+      "queries": 212,
+      "screens": 416,
+      "resets_early": 7,
+      "resets_late": 4,
+      "reached": 11,
+      "missed": 1,
+      "changed_on_success": 0,
+      "resets_at_grid": 6,
+      "queries_per_episode": [
+       0,
+       0,
+       88,
+       12
+      ],
+      "charged": 144,
+      "errors": 0
+     }
+    },
+    "reserve_minus_first": {
+     "n": 100,
+     "base": 88,
+     "new": 88,
+     "up": 0,
+     "down": 0,
+     "ties": 100,
+     "net": 0,
+     "points": 0.0
+    },
+    "first_minus_plain": {
+     "n": 100,
+     "base": 88,
+     "new": 88,
+     "up": 0,
+     "down": 0,
+     "ties": 100,
+     "net": 0,
+     "points": 0.0
+    },
+    "reserve_minus_plain": {
+     "n": 100,
+     "base": 88,
+     "new": 88,
+     "up": 0,
+     "down": 0,
+     "ties": 100,
+     "net": 0,
+     "points": 0.0
+    }
+   },
+   "rand": {
+    "clocks": {
+     "plain": {
+      "starts": 100,
+      "success": 89,
+      "attempts": 0,
+      "queries": 0,
+      "screens": 461,
+      "resets_early": 0,
+      "resets_late": 0,
+      "reached": 0,
+      "missed": 11,
+      "changed_on_success": 0,
+      "resets_at_grid": 0,
+      "queries_per_episode": [
+       100,
+       0,
+       0,
+       0
+      ],
+      "charged": 0,
+      "errors": 0
+     },
+     "first": {
+      "starts": 100,
+      "success": 89,
+      "attempts": 3,
+      "queries": 211,
+      "screens": 395,
+      "resets_early": 3,
+      "resets_late": 0,
+      "reached": 3,
+      "missed": 8,
+      "changed_on_success": 0,
+      "resets_at_grid": 3,
+      "queries_per_episode": [
+       0,
+       0,
+       89,
+       11
+      ],
+      "charged": 41,
+      "errors": 0
+     },
+     "reserve": {
+      "starts": 100,
+      "success": 89,
+      "attempts": 10,
+      "queries": 211,
+      "screens": 410,
+      "resets_early": 3,
+      "resets_late": 7,
+      "reached": 10,
+      "missed": 1,
+      "changed_on_success": 0,
+      "resets_at_grid": 3,
+      "queries_per_episode": [
+       0,
+       0,
+       89,
+       11
+      ],
+      "charged": 137,
+      "errors": 0
+     }
+    },
+    "reserve_minus_first": {
+     "n": 100,
+     "base": 89,
+     "new": 89,
+     "up": 0,
+     "down": 0,
+     "ties": 100,
+     "net": 0,
+     "points": 0.0
+    },
+    "first_minus_plain": {
+     "n": 100,
+     "base": 89,
+     "new": 89,
+     "up": 0,
+     "down": 0,
+     "ties": 100,
+     "net": 0,
+     "points": 0.0
+    },
+    "reserve_minus_plain": {
+     "n": 100,
+     "base": 89,
+     "new": 89,
+     "up": 0,
+     "down": 0,
+     "ties": 100,
+     "net": 0,
+     "points": 0.0
+    }
+   }
+  }
+ },
+ "nonzero_tasks": 2,
+ "minimum_sign_probability": 0.5,
+ "agreement": {
+  "pf": {
+   "different_flags": 0,
+   "different_prefix": 0,
+   "different_digest": 266,
+   "equal_reset_time": {
+    "n": 1734,
+    "base": 1624,
+    "new": 1624,
+    "up": 0,
+    "down": 0,
+    "ties": 1734,
+    "net": 0,
+    "points": 0.0
+   },
+   "unequal_reset_time": {
+    "n": 266,
+    "base": 23,
+    "new": 45,
+    "up": 38,
+    "down": 16,
+    "ties": 212,
+    "net": 22,
+    "points": 8.270676691729323
+   },
+   "equal_action_digest_changes": 0,
+   "equal_action_duration_changes": 0,
+   "resets_only_in_second": 266,
+   "resets_only_in_first": 0
+  },
+  "pr": {
+   "different_flags": 0,
+   "different_prefix": 0,
+   "different_digest": 313,
+   "equal_reset_time": {
+    "n": 1687,
+    "base": 1622,
+    "new": 1622,
+    "up": 0,
+    "down": 0,
+    "ties": 1687,
+    "net": 0,
+    "points": 0.0
+   },
+   "unequal_reset_time": {
+    "n": 313,
+    "base": 25,
+    "new": 54,
+    "up": 46,
+    "down": 17,
+    "ties": 250,
+    "net": 29,
+    "points": 9.26517571884984
+   },
+   "equal_action_digest_changes": 0,
+   "equal_action_duration_changes": 0,
+   "resets_only_in_second": 313,
+   "resets_only_in_first": 0
+  },
+  "fr": {
+   "different_flags": 0,
+   "different_prefix": 0,
+   "different_digest": 83,
+   "equal_reset_time": {
+    "n": 1953,
+    "base": 1667,
+    "new": 1664,
+    "up": 3,
+    "down": 6,
+    "ties": 1944,
+    "net": -3,
+    "points": -0.15360983102918588
+   },
+   "unequal_reset_time": {
+    "n": 47,
+    "base": 2,
+    "new": 12,
+    "up": 10,
+    "down": 0,
+    "ties": 37,
+    "net": 10,
+    "points": 21.27659574468085
+   },
+   "equal_action_digest_changes": 36,
+   "equal_action_duration_changes": 12,
+   "resets_only_in_second": 47,
+   "resets_only_in_first": 0
+  }
+ },
+ "added_resets": {
+  "clocks": {
+   "plain": {
+    "starts": 47,
+    "success": 2,
+    "attempts": 0,
+    "queries": 0,
+    "screens": 1129,
+    "resets_early": 0,
+    "resets_late": 0,
+    "reached": 0,
+    "missed": 45,
+    "changed_on_success": 0,
+    "resets_at_grid": 0,
+    "queries_per_episode": [
+     47,
+     0,
+     0,
+     0
+    ],
+    "charged": 0,
+    "errors": 0
+   },
+   "first": {
+    "starts": 47,
+    "success": 2,
+    "attempts": 0,
+    "queries": 141,
+    "screens": 235,
+    "resets_early": 0,
+    "resets_late": 0,
+    "reached": 0,
+    "missed": 45,
+    "changed_on_success": 0,
+    "resets_at_grid": 0,
+    "queries_per_episode": [
+     0,
+     0,
+     0,
+     47
+    ],
+    "charged": 0,
+    "errors": 0
+   },
+   "reserve": {
+    "starts": 47,
+    "success": 12,
+    "attempts": 47,
+    "queries": 141,
+    "screens": 449,
+    "resets_early": 0,
+    "resets_late": 47,
+    "reached": 45,
+    "missed": 0,
+    "changed_on_success": 2,
+    "resets_at_grid": 17,
+    "queries_per_episode": [
+     0,
+     0,
+     0,
+     47
+    ],
+    "charged": 596,
+    "errors": 0
+   }
+  },
+  "reserve_minus_first": {
+   "n": 47,
+   "base": 2,
+   "new": 12,
+   "up": 10,
+   "down": 0,
+   "ties": 37,
+   "net": 10,
+   "points": 21.27659574468085
+  },
+  "first_minus_plain": {
+   "n": 47,
+   "base": 2,
+   "new": 2,
+   "up": 0,
+   "down": 0,
+   "ties": 47,
+   "net": 0,
+   "points": 0.0
+  },
+  "reserve_minus_plain": {
+   "n": 47,
+   "base": 2,
+   "new": 12,
+   "up": 10,
+   "down": 0,
+   "ties": 37,
+   "net": 10,
+   "points": 21.27659574468085
+  }
+ },
+ "opportunity": {
+  "late_starts": 47,
+  "late_share_points": 2.35,
+  "late_plain_failures": 45,
+  "perfect_recovery_points": 2.25,
+  "late_change_points": 0.5,
+  "other_change_points": -0.15,
+  "remaining_flips": 9
+ },
+ "cost_change": {
+  "attempts": 47,
+  "queries": -243,
+  "screens": 1664,
+  "charged": 597,
+  "reached": 45,
+  "changed_on_success": 2
+ },
+ "joint": [
+  303,
+  12,
+  4,
+  34,
+  15,
+  1,
+  2,
+  1629
+ ]
+}

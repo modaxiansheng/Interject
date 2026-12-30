@@ -1,0 +1,40 @@
+{
+ "stall": {
+  "episodes": [
+   1,
+   1714,
+   1,
+   284
+  ],
+  "fresh_failures": [
+   0,
+   117,
+   1,
+   253
+  ],
+  "rule_failures": [
+   0,
+   117,
+   1,
+   240
+  ],
+  "up": [
+   0,
+   0,
+   0,
+   33
+  ],
+  "down": [
+   0,
+   0,
+   0,
+   20
+  ],
+  "fresh_failures_reached": 254,
+  "fresh_failures_unreached": 117,
+  "rule_failures_after_retry": 241,
+  "rule_failures_without_retry": 117,
+  "silent_up": 0,
+  "silent_down": 0
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "lan": {
+  "tasks": 8,
+  "N": 400,
+  "plain": 387,
+  "stall": 382,
+  "up": 8,
+  "down": 13,
+  "retry": 95,
+  "delta": -1.25
+ },
+ "object": {
+  "tasks": 8,
+  "N": 400,
+  "plain": 302,
+  "stall": 277,
+  "up": 8,
+  "down": 33,
+  "retry": 159,
+  "delta": -6.25
+ },
+ "swap": {
+  "tasks": 8,
+  "N": 400,
+  "plain": 33,
+  "stall": 31,
+  "up": 3,
+  "down": 5,
+  "retry": 307,
+  "delta": -0.5
+ },
+ "task": {
+  "tasks": 8,
+  "N": 400,
+  "plain": 120,
+  "stall": 109,
+  "up": 6,
+  "down": 17,
+  "retry": 218,
+  "delta": -2.75
+ }
+}

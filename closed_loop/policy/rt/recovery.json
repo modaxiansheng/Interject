@@ -1,0 +1,42 @@
+{
+  "move_stapler_pad": [
+    6,
+    62
+  ],
+  "open_microwave": [
+    0,
+    0
+  ],
+  "place_a2b_left": [
+    1,
+    40
+  ],
+  "place_a2b_right": [
+    2,
+    40
+  ],
+  "place_burger_fries": [
+    0,
+    5
+  ],
+  "place_empty_cup": [
+    0,
+    3
+  ],
+  "place_mouse_pad": [
+    5,
+    29
+  ],
+  "place_phone_stand": [
+    0,
+    4
+  ],
+  "put_bottles_dustbin": [
+    22,
+    67
+  ],
+  "put_object_cabinet": [
+    0,
+    30
+  ]
+}

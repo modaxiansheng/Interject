@@ -1,0 +1,4 @@
+# CPU tests (python tests/run_all.py).  Not pinned; the tests were run with Python 3.12.3, numpy 1.26.4, Pillow 10.2.0 and pytest 7.4.4.
+numpy
+pillow
+pytest

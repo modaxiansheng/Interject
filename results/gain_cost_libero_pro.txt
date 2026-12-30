@@ -1,0 +1,49 @@
+# Recorded output of experiments/when_to_interrupt/gain_cost.py --bench LP.
+states 1739 tasks 40
+## all 1739
+  retry     if fails +0.5 [-1.4, +2.4] | if succeeds -41.8 [-50.6, -31.9] | break-even 99% [94, 100] | foresight+fixed +0.2 [-0.7, +1.1]
+  rephrase  if fails +0.6 [-0.6, +1.7] | if succeeds -0.4 [-1.8, +0.8] | break-even 38% [0, 100] | foresight+fixed +0.3 [-0.3, +0.8]
+  subgoal   if fails +1.1 [+0.0, +2.2] | if succeeds -4.0 [-6.9, -1.2] | break-even 79% [54, 100] | foresight+fixed +0.5 [+0.0, +1.0]
+  vpregrasp if fails +9.0 [+4.7, +13.6] | if succeeds -38.3 [-45.2, -31.9] | break-even 81% [72, 90] | foresight+fixed +4.0 [+2.1, +6.3]
+   best cross +5.3 [+3.8, +7.1] | best naive +11.0 [+8.9, +13.1] | cont fail rate 47.5
+   share where some action beats continue in one run 11.6%; repeat gain given selected +45.8 [+35.9, +56.6]
+## stall 425
+  retry     if fails +2.3 [-1.2, +5.6] | if succeeds -41.1 [-54.4, -23.6] | break-even 95% [85, 100] | foresight+fixed +1.7 [-0.9, +4.1]
+  rephrase  if fails +0.7 [-0.7, +2.1] | if succeeds -1.0 [-6.3, +4.5] | break-even 58% [0, 100] | foresight+fixed +0.5 [-0.5, +1.6]
+  subgoal   if fails +1.8 [-0.6, +4.4] | if succeeds -2.2 [-7.5, +3.7] | break-even 55% [0, 100] | foresight+fixed +1.3 [-0.4, +3.2]
+  vpregrasp if fails +4.9 [+1.0, +9.3] | if succeeds -23.6 [-35.7, -7.3] | break-even 83% [53, 97] | foresight+fixed +3.3 [+0.7, +6.4]
+   best cross +5.7 [+3.4, +8.4] | best naive +13.5 [+10.0, +16.8] | cont fail rate 73.1
+   share where some action beats continue in one run 14.3%; repeat gain given selected +39.8 [+26.8, +53.8]
+## grid 1314
+  retry     if fails -0.4 [-2.6, +1.7] | if succeeds -41.8 [-51.4, -32.0] | break-even 100% [95, 100] | foresight+fixed -0.2 [-1.0, +0.7]
+  rephrase  if fails +0.6 [-1.2, +2.3] | if succeeds -0.3 [-1.6, +0.9] | break-even 35% [0, 100] | foresight+fixed +0.2 [-0.5, +0.9]
+  subgoal   if fails +0.7 [-1.0, +2.5] | if succeeds -4.2 [-7.1, -1.5] | break-even 86% [58, 100] | foresight+fixed +0.3 [-0.4, +1.0]
+  vpregrasp if fails +10.9 [+5.0, +16.9] | if succeeds -40.0 [-47.4, -33.3] | break-even 79% [69, 90] | foresight+fixed +4.2 [+1.9, +6.8]
+   best cross +5.2 [+3.3, +7.4] | best naive +10.3 [+7.9, +12.7] | cont fail rate 40.4
+   share where some action beats continue in one run 10.8%; repeat gain given selected +48.0 [+35.0, +60.2]
+## train32 1613
+  retry     if fails +0.6 [-1.4, +2.7] | if succeeds -42.3 [-52.1, -32.3] | break-even 99% [93, 100] | foresight+fixed +0.3 [-0.7, +1.2]
+  rephrase  if fails +1.0 [-0.1, +2.1] | if succeeds -0.2 [-1.7, +1.2] | break-even 14% [0, 100] | foresight+fixed +0.5 [-0.0, +1.0]
+  subgoal   if fails +1.1 [+0.2, +2.0] | if succeeds -4.0 [-7.0, -1.3] | break-even 78% [52, 94] | foresight+fixed +0.5 [+0.1, +0.9]
+  vpregrasp if fails +9.6 [+5.2, +14.6] | if succeeds -38.1 [-45.1, -31.5] | break-even 80% [71, 89] | foresight+fixed +4.3 [+2.2, +6.7]
+   best cross +5.4 [+3.7, +7.2] | best naive +11.1 [+8.8, +13.2] | cont fail rate 47.0
+   share where some action beats continue in one run 11.6%; repeat gain given selected +46.0 [+34.9, +57.7]
+## heldout 126
+  retry     if fails -1.1 [-8.2, +5.3] | if succeeds -34.0 [-54.7, -17.9] | break-even 100% [87, 100] | foresight+fixed -0.6 [-4.7, +2.8]
+  rephrase  if fails -3.9 [-7.8, +2.4] | if succeeds -3.6 [-8.8, +1.4] | break-even 100% [41, 100] | foresight+fixed -2.1 [-4.7, +1.1]
+  subgoal   if fails +0.6 [-5.4, +12.3] | if succeeds -3.2 [-8.1, +1.1] | break-even 85% [0, 100] | foresight+fixed +0.3 [-3.2, +5.6]
+  vpregrasp if fails +1.2 [-12.0, +10.9] | if succeeds -41.2 [-62.8, -18.4] | break-even 97% [79, 100] | foresight+fixed +0.6 [-5.4, +5.7]
+   best cross +4.7 [+0.9, +8.2] | best naive +10.0 [+3.4, +15.7] | cont fail rate 53.5
+   share where some action beats continue in one run 10.8%; repeat gain given selected +43.3 [+16.3, +86.1]
+all40 global -0.6 [-1.3, +0.1] {'rephrase': 1378, 'cont': 361}
+all40 trigger -0.8 [-1.4, -0.1] {'rephrase': 917, 'cont': 429, 'subgoal': 393}
+all40 suite kind (perturbation) +0.1 [-0.5, +0.8] {'rephrase': 1098, 'cont': 641}
+all40 perturbation x trigger +0.0 [-0.8, +0.9] {'rephrase': 741, 'cont': 687, 'vpregrasp': 255, 'subgoal': 56}
+all40 step60 -0.7 [-1.5, +0.1] {'rephrase': 999, 'cont': 681, 'subgoal': 59}
+all40 suite family x pert +0.0 [-2.0, +1.8] {'cont': 601, 'rephrase': 658, 'vpregrasp': 350, 'subgoal': 130}
+train32 global +0.4 [-0.5, +1.3] {'rephrase': 1613}
+train32 trigger +0.3 [-0.5, +1.0] {'rephrase': 1227, 'subgoal': 354, 'cont': 32}
+train32 suite kind (perturbation) -0.1 [-1.4, +1.0] {'rephrase': 1085, 'cont': 502, 'vpregrasp': 26}
+train32 perturbation x trigger +0.2 [-0.7, +1.1] {'rephrase': 880, 'cont': 416, 'subgoal': 83, 'vpregrasp': 234}
+train32 step60 -0.4 [-1.1, +0.4] {'rephrase': 990, 'cont': 564, 'subgoal': 59}
+train32 suite family x pert -0.5 [-2.8, +1.6] {'cont': 524, 'rephrase': 620, 'vpregrasp': 353, 'subgoal': 116}

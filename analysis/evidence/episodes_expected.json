@@ -1,0 +1,330 @@
+{
+ "exploratory_without_object": {
+  "D": [
+   3.428819444444444,
+   -1.266028816240143,
+   8.123667705129032,
+   22.83303012867683
+  ],
+  "known": [
+   3.7760416666666665,
+   0.023919928889490905,
+   7.528163404443842
+  ],
+  "new": [
+   0.3472222222222223,
+   -3.155448458080968,
+   3.8498929025254127
+  ]
+ },
+ "exploratory_episodes_rescued_broken": {
+  "known|sup|suite=spatial": [
+   256,
+   14,
+   9
+  ],
+  "known|sup|perturbation=task": [
+   256,
+   49,
+   2
+  ],
+  "known|sup|action=pregrasp": [
+   270,
+   76,
+   12
+  ],
+  "known|sup|query=1": [
+   199,
+   69,
+   11
+  ],
+  "known|sup|suite=goal": [
+   256,
+   18,
+   4
+  ],
+  "known|sup|perturbation=lan": [
+   256,
+   4,
+   3
+  ],
+  "known|sup|action=none": [
+   683,
+   6,
+   5
+  ],
+  "known|sup|query=none": [
+   683,
+   6,
+   5
+  ],
+  "known|sup|suite=10": [
+   256,
+   12,
+   2
+  ],
+  "known|sup|perturbation=object": [
+   256,
+   1,
+   9
+  ],
+  "known|sup|suite=object": [
+   256,
+   41,
+   6
+  ],
+  "known|sup|query=2": [
+   127,
+   9,
+   4
+  ],
+  "known|sup|perturbation=swap": [
+   256,
+   31,
+   7
+  ],
+  "known|sup|action=retry": [
+   71,
+   3,
+   4
+  ],
+  "known|sup|query=3": [
+   15,
+   1,
+   1
+  ],
+  "known|table|suite=spatial": [
+   256,
+   12,
+   1
+  ],
+  "known|table|perturbation=task": [
+   256,
+   40,
+   2
+  ],
+  "known|table|action=pregrasp": [
+   165,
+   66,
+   2
+  ],
+  "known|table|query=1": [
+   216,
+   68,
+   8
+  ],
+  "known|table|suite=goal": [
+   256,
+   5,
+   2
+  ],
+  "known|table|perturbation=lan": [
+   256,
+   1,
+   1
+  ],
+  "known|table|action=none": [
+   808,
+   0,
+   0
+  ],
+  "known|table|query=none": [
+   808,
+   0,
+   0
+  ],
+  "known|table|suite=10": [
+   256,
+   9,
+   3
+  ],
+  "known|table|perturbation=object": [
+   256,
+   1,
+   4
+  ],
+  "known|table|suite=object": [
+   256,
+   42,
+   2
+  ],
+  "known|table|action=retry": [
+   51,
+   2,
+   6
+  ],
+  "known|table|perturbation=swap": [
+   256,
+   26,
+   1
+  ],
+  "new|sup|suite=goal": [
+   96,
+   4,
+   3
+  ],
+  "new|sup|perturbation=object": [
+   96,
+   1,
+   20
+  ],
+  "new|sup|action=none": [
+   253,
+   5,
+   3
+  ],
+  "new|sup|query=none": [
+   253,
+   5,
+   3
+  ],
+  "new|sup|perturbation=lan": [
+   96,
+   0,
+   0
+  ],
+  "new|sup|action=retry": [
+   60,
+   1,
+   15
+  ],
+  "new|sup|query=1": [
+   63,
+   3,
+   26
+  ],
+  "new|sup|suite=spatial": [
+   96,
+   1,
+   1
+  ],
+  "new|sup|perturbation=task": [
+   96,
+   11,
+   2
+  ],
+  "new|sup|suite=10": [
+   96,
+   0,
+   0
+  ],
+  "new|sup|perturbation=swap": [
+   96,
+   3,
+   8
+  ],
+  "new|sup|suite=object": [
+   96,
+   10,
+   26
+  ],
+  "new|sup|query=2": [
+   58,
+   7,
+   1
+  ],
+  "new|sup|action=pregrasp": [
+   71,
+   9,
+   12
+  ],
+  "new|sup|query=3": [
+   10,
+   0,
+   0
+  ]
+ },
+ "plain_success": {
+  "known": 60.3515625,
+  "new": 53.645833333333336
+ },
+ "by_intervention": {
+  "known|sup": {
+   "all": [
+    1024,
+    618,
+    682,
+    85,
+    21,
+    64
+   ],
+   "intervention": [
+    341,
+    136,
+    199,
+    79,
+    16,
+    63
+   ],
+   "silent": [
+    683,
+    482,
+    483,
+    6,
+    5,
+    1
+   ]
+  },
+  "known|table": {
+   "all": [
+    1024,
+    618,
+    678,
+    68,
+    8,
+    60
+   ],
+   "intervention": [
+    216,
+    46,
+    106,
+    68,
+    8,
+    60
+   ],
+   "silent": [
+    808,
+    572,
+    572,
+    0,
+    0,
+    0
+   ]
+  },
+  "new|sup": {
+   "all": [
+    384,
+    206,
+    191,
+    15,
+    30,
+    -15
+   ],
+   "intervention": [
+    131,
+    56,
+    39,
+    10,
+    27,
+    -17
+   ],
+   "silent": [
+    253,
+    150,
+    152,
+    5,
+    3,
+    2
+   ]
+  }
+ },
+ "joint_outcomes": {
+  "shared_rescues": 57,
+  "supervisor_only_rescues": 28,
+  "lookup_only_rescues": 11,
+  "shared_losses": 2,
+  "supervisor_only_losses": 19,
+  "lookup_only_losses": 6,
+  "differing": 64
+ }
+}

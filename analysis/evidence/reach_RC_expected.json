@@ -1,0 +1,40 @@
+{
+ "stall_retry_any": {
+  "episodes": [
+   180,
+   1483,
+   367,
+   470
+  ],
+  "fresh_failures": [
+   4,
+   526,
+   224,
+   295
+  ],
+  "rule_failures": [
+   0,
+   495,
+   236,
+   337
+  ],
+  "up": [
+   4,
+   105,
+   34,
+   37
+  ],
+  "down": [
+   0,
+   74,
+   46,
+   79
+  ],
+  "fresh_failures_reached": 519,
+  "fresh_failures_unreached": 530,
+  "rule_failures_after_retry": 573,
+  "rule_failures_without_retry": 495,
+  "silent_up": 109,
+  "silent_down": 74
+ }
+}

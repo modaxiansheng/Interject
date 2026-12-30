@@ -1,0 +1,32 @@
+{
+ "atomic_seen": {
+  "tasks": 18,
+  "N": 900,
+  "plain": 727,
+  "stall": 726,
+  "up": 39,
+  "down": 40,
+  "retry": 113,
+  "delta": -0.1111111111111111
+ },
+ "composite_seen": {
+  "tasks": 16,
+  "N": 800,
+  "plain": 466,
+  "stall": 449,
+  "up": 83,
+  "down": 100,
+  "retry": 373,
+  "delta": -2.125
+ },
+ "composite_unseen": {
+  "tasks": 16,
+  "N": 800,
+  "plain": 258,
+  "stall": 257,
+  "up": 58,
+  "down": 59,
+  "retry": 351,
+  "delta": -0.125
+ }
+}

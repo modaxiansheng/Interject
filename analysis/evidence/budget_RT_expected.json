@@ -1,0 +1,79 @@
+{
+  "starts": 2000,
+  "checks": 3468,
+  "resets": 285,
+  "unreached": {
+    "starts": 117,
+    "checks": [
+      0,
+      0,
+      0,
+      117
+    ],
+    "third_by_midpoint": 61,
+    "lasts_beyond_third": 117,
+    "full_after_third": 117
+  },
+  "both_fail_unreached": {
+    "starts": 117,
+    "checks": [
+      0,
+      0,
+      0,
+      117
+    ],
+    "third_by_midpoint": 61,
+    "lasts_beyond_third": 117,
+    "full_after_third": 117
+  },
+  "last": 300,
+  "missed_at_grid": 117,
+  "bottle": {
+    "starts": 200,
+    "plain": 156,
+    "rule": 156,
+    "acted": 2,
+    "flips": 0,
+    "missed": 42,
+    "reached_limit": 42,
+    "unexamined_steps": 1400
+  },
+  "branches": {
+    "regular": {
+      "through_last": {
+        "checks": 462,
+        "tasks": 37,
+        "weight_pct": 91.89001848428836,
+        "plain_pct": 94.41790294191601,
+        "retry_pct": 66.26854412874026,
+        "difference": -28.14935881317576
+      },
+      "later": {
+        "checks": 61,
+        "tasks": 8,
+        "weight_pct": 8.109981515711645,
+        "plain_pct": 82.19373219373219,
+        "retry_pct": 80.34188034188034,
+        "difference": -1.8518518518518519
+      }
+    },
+    "stall": {
+      "through_last": {
+        "checks": 241,
+        "tasks": 24,
+        "weight_pct": 66.99453551912568,
+        "plain_pct": 4.893964110929853,
+        "retry_pct": 22.430668841761825,
+        "difference": 17.536704730831975
+      },
+      "later": {
+        "checks": 151,
+        "tasks": 16,
+        "weight_pct": 33.005464480874316,
+        "plain_pct": 1.3245033112582782,
+        "retry_pct": 11.920529801324504,
+        "difference": 10.596026490066226
+      }
+    }
+  }
+}

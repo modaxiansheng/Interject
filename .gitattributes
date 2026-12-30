@@ -1,0 +1,8 @@
+analysis/** -text
+robotwin/collect/jobs.csv -text
+robotwin/split.json -text
+robotwin/THRESHOLD_RULE.md -text
+robotwin/training/RULES_AMENDMENT_1.md -text
+robotwin/query_timing/query_schedule.py -text
+results/NUMBERS.md -text
+*.sh text eol=lf
