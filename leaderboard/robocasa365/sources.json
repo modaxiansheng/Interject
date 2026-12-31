@@ -1,0 +1,20 @@
+{
+ "upstream": "04f3b34fa91508fa292679bd51130dbd3333cc67",
+ "dependencies": {
+  "robocasa365/collect/xr_server.py": "2fdb79fcea1a91b8a7d649e64064cf7b2e6eb7ef9c0e818c408ede75af806791",
+  "robocasa365/collect/warm_xr_code.py": "fb9b6e6a175fde0ba178fb850fa12cdff342c27035256db068adbf4c39300cd9",
+  "robocasa365/rfx_common.py": "6ee3efffe3c01db865fa1740815551759892c09fac46a604ed61b56ea4d626fd",
+  "robocasa365/frame_health_rc.py": "6019a1d9454fbfbb805af1d811f82021fd01c4f7d9a13fcd7765ddeee7fef996",
+  "robocasa365/render_fix_rc.py": "a641ff068cac5e4c7bd8940068ee53dea765b20a9340d016b3aa1974dc48ae6d",
+  "robocasa365/setup/public_files.tsv": "9b9e3fc04e615c5325c28cbca847864d3dbc0a6603714cda324b20f98b66e1f6",
+  "requirements/supervisor.txt": "8802f08d18bc95b8fd419c7fc0142613b612cfc265cbbe380a94465d666e5b92",
+  "robocasa365/setup/setup.sh": "78964ff5446b49028974fe6ad55c2f5f9a83b924828e94f1b49975480322955b",
+  "robocasa365/setup/requirements_policy.txt": "b22fa3acbad1e0b2934912945b51fab97c11fe63cc32b4e0834fa67b359d1cbc",
+  "robocasa365/setup/requirements_policy_torch.txt": "5422614c5fce5d961b6aa65c579838c24028b75b37e60a8f97fefbd64a95ef60",
+  "robocasa365/setup/requirements_robocasa.txt": "78fdd256da9550b5163460f165dc854331589c5446f8ab12590e226c3a97e0a5",
+  "robocasa365/setup/requirements_robocasa_torch.txt": "982706ec36084c8815c5c6e1dd257255e06ddd5622a1f6f5349092aa7f00e1db"
+ },
+ "version": "1.0.1",
+ "rank_manifest": "41eb943d57bf2279dd1d38dbe62e2d6385af270936e32ec51ef4b9c723e479be",
+ "baseline_manifest": "79b10188825eeee2ee2e3296c5b5f9064eca94d5f9353d56e67cedac0f0e7822"
+}

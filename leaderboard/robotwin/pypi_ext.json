@@ -1,0 +1,26 @@
+[
+  {
+    "name": "transformers",
+    "version": "4.39.0",
+    "sha": "7801785b1f016d667467e8c372c1c3653c18fe32ba97952059e3bea79ba22b08",
+    "url": "https://files.pythonhosted.org/packages/a4/73/f620d76193954e16db3d5c53a07d956d7b9c800e570758d3bff91906d4a4/transformers-4.39.0-py3-none-any.whl",
+    "file": "transformers-4.39.0-py3-none-any.whl",
+    "size": 8803581
+  },
+  {
+    "name": "tokenizers",
+    "version": "0.15.2",
+    "sha": "ccd73a82751c523b3fc31ff8194702e4af4db21dc20e55b30ecc2079c5d43cb7",
+    "url": "https://files.pythonhosted.org/packages/15/0b/c09b2c0dc688c82adadaa0d5080983de3ce920f4a5cbadb7eaa5302ad251/tokenizers-0.15.2-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "file": "tokenizers-0.15.2-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "size": 3577167
+  },
+  {
+    "name": "timm",
+    "version": "1.0.15",
+    "sha": "5a3dc460c24e322ecc7fd1f3e3eb112423ddee320cb059cc1956fbc9731748ef",
+    "url": "https://files.pythonhosted.org/packages/6c/d0/179abca8b984b3deefd996f362b612c39da73b60f685921e6cd58b6125b4/timm-1.0.15-py3-none-any.whl",
+    "file": "timm-1.0.15-py3-none-any.whl",
+    "size": 2361373
+  }
+]

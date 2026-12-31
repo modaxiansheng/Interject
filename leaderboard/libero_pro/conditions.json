@@ -1,0 +1,1202 @@
+[
+ {
+  "task": "open_the_middle_drawer_of_the_cabinet",
+  "group": "libero_goal_env",
+  "digest": "79cabe123613ef78fdb0969c9306d51638d4ace8b5a0b5915c426d756dffa689",
+  "changed": true
+ },
+ {
+  "task": "open_the_top_drawer_and_put_the_bowl_inside",
+  "group": "libero_goal_env",
+  "digest": "3cb67afcaafdeee440b51c02d6c485c2a5e371ddfd5e2f64c1fb2c76eaa05d8b",
+  "changed": true
+ },
+ {
+  "task": "push_the_plate_to_the_front_of_the_stove",
+  "group": "libero_goal_env",
+  "digest": "4875efee95e2ee5142f3f8c55ef34696f8bd23ac4eaae9b8ea8d68510142f10a",
+  "changed": true
+ },
+ {
+  "task": "put_the_bowl_on_the_plate",
+  "group": "libero_goal_env",
+  "digest": "fa773436ccfae3c2988c0b1e27cbe4e0472de8432c09c15cd34206298988d214",
+  "changed": true
+ },
+ {
+  "task": "put_the_bowl_on_the_stove",
+  "group": "libero_goal_env",
+  "digest": "0fa1daa5a29e7d4e4881d6f658bde35645b23f2f87869e48a7a024800dd3c807",
+  "changed": true
+ },
+ {
+  "task": "put_the_bowl_on_top_of_the_cabinet",
+  "group": "libero_goal_env",
+  "digest": "3ace9b6befa90a71a5a45c653afa3f505869835966364850f95b18efc7b20f79",
+  "changed": true
+ },
+ {
+  "task": "put_the_cream_cheese_in_the_bowl",
+  "group": "libero_goal_env",
+  "digest": "a9d4a9455e85dc80b96a063bbe368249f4dcf562bc7e565fff2a69d014870c3e",
+  "changed": true
+ },
+ {
+  "task": "put_the_wine_bottle_on_the_rack",
+  "group": "libero_goal_env",
+  "digest": "97e952b24f0625730bea214488707edcf78e853b04bdfa0d67357729bcd0fc29",
+  "changed": true
+ },
+ {
+  "task": "put_the_wine_bottle_on_top_of_the_cabinet",
+  "group": "libero_goal_env",
+  "digest": "6c8e514ed974459d5bc1c11006afac5910103173f6d924a573ade9e0e322db18",
+  "changed": true
+ },
+ {
+  "task": "turn_on_the_stove",
+  "group": "libero_goal_env",
+  "digest": "9f584f6f291e8aa619c7e64686344c1b788437b7ca41ae4988e9e6dc00ac57cd",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_alphabet_soup_and_place_it_in_the_basket",
+  "group": "libero_object_env",
+  "digest": "49736fb8f3011f3c4941c5816057dd687c12dda8bc694723b1581159ed7e07e2",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_bbq_sauce_and_place_it_in_the_basket",
+  "group": "libero_object_env",
+  "digest": "94bc9a83481bdfc1924bbf16e0fd15b911eb52d704961cf547cfad35e1c4b5ca",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_butter_and_place_it_in_the_basket",
+  "group": "libero_object_env",
+  "digest": "253390618a551f55f484562f3c834f3238e794c3f6aa6273b4a8ff7bb6e2d407",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_chocolate_pudding_and_place_it_in_the_basket",
+  "group": "libero_object_env",
+  "digest": "89f9a0093b4b045c78ca7762fa78636dbc57335c2e7cec4cf6fa10ec3ad4fd8e",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_cream_cheese_and_place_it_in_the_basket",
+  "group": "libero_object_env",
+  "digest": "71ef707b8713141d7d8fda1661a949ecb743bd249dc213d626b8f614c9772bbd",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_ketchup_and_place_it_in_the_basket",
+  "group": "libero_object_env",
+  "digest": "64afdcc1a030a670c49c5ae744c84e59622f0081365b460c4efece62b24984fe",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_milk_and_place_it_in_the_basket",
+  "group": "libero_object_env",
+  "digest": "604b568050b47b77d7a06a741c5a9b5b54eb24db7338f89478567920d7f6c844",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_orange_juice_and_place_it_in_the_basket",
+  "group": "libero_object_env",
+  "digest": "ea8efb37e9da269a31da520e999401ab58f59ea3a1cdca07e7bd704a1cda6851",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_salad_dressing_and_place_it_in_the_basket",
+  "group": "libero_object_env",
+  "digest": "ed019f20366561ce9a1629e9c0e8196443a53fb1837df53882b48d2e63ce04a7",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_tomato_sauce_and_place_it_in_the_basket",
+  "group": "libero_object_env",
+  "digest": "25cdd3f02723aee70f7079e25ec0ffac155631f2db48c853f9ac85a5fb45babe",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+  "group": "libero_spatial_env",
+  "digest": "f0a644da642db17802d9481d47bb958f58a44295c0075543462ab5ae2205a638",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate",
+  "group": "libero_spatial_env",
+  "digest": "7b15a444a11b8dc2b84b027ee03afa1405b4913530e233e8401759fc628f7bc6",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate",
+  "group": "libero_spatial_env",
+  "digest": "fa14bd5bcd4087e7e39ef178782dff007e0d77da0c92645b7d3393ba70b14fa3",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate",
+  "group": "libero_spatial_env",
+  "digest": "9b170ee8a216e8c81447e478926fc9327788c5bd05834301a61256b7d0537024",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate",
+  "group": "libero_spatial_env",
+  "digest": "294d3d26671e2cecbb03d5ad99662e3213afbfd2a2960947319f53503e276b8f",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate",
+  "group": "libero_spatial_env",
+  "digest": "8eb761563bb1ec99f5dd53d9b05d4ed6174a5958aff98a7eed66f8f7bd0eec2e",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate",
+  "group": "libero_spatial_env",
+  "digest": "287f6f890d7fc6194b9170cdc3ca5e753c92b0fdf41e94de9e01e545e15ab540",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate",
+  "group": "libero_spatial_env",
+  "digest": "fe99215a5f7ee2a02ac00fa198c1ea4925d40585e541ff29533b178d7987b5f8",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate",
+  "group": "libero_spatial_env",
+  "digest": "a13f3574bd073d46cfcdd28c7e50ac0b1e0bc3b34eed8efc58805e3601f381ec",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate",
+  "group": "libero_spatial_env",
+  "digest": "6fd6ba217dac7554417f996b4dc43c8ec6ab6f91c13137e8339e13787572ddc3",
+  "changed": true
+ },
+ {
+  "task": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it",
+  "group": "libero_10_env",
+  "digest": "f4837922375df6b39e7759c2f368249225dd021a4aee8b2595a0302f99b69a3d",
+  "changed": true
+ },
+ {
+  "task": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it",
+  "group": "libero_10_env",
+  "digest": "737b8b126c52633e0a3505d938f8ca89afe3b2721824f71d406e49e15a2c0b0d",
+  "changed": true
+ },
+ {
+  "task": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+  "group": "libero_10_env",
+  "digest": "3efbeb24317666ae9921014a0d91f2c82e451d98ef3a27bda740225b0d350431",
+  "changed": true
+ },
+ {
+  "task": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove",
+  "group": "libero_10_env",
+  "digest": "a1838b17956e555583fd0336d2a4e7a74b2e28809bc905b0f2ca716833bcd26f",
+  "changed": true
+ },
+ {
+  "task": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket",
+  "group": "libero_10_env",
+  "digest": "e27ab37f512fe42e35771d6130f531e6a9656929e7b4c60b348b81360cf5675d",
+  "changed": false
+ },
+ {
+  "task": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket",
+  "group": "libero_10_env",
+  "digest": "2e661058917f683a25bce480015197f0a2c1911bcbc2b9dd9d947199069c9618",
+  "changed": false
+ },
+ {
+  "task": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket",
+  "group": "libero_10_env",
+  "digest": "3f552805c7ab34c44debcf38a48b8131d6fee3011dd86c039650b84e0f77d058",
+  "changed": false
+ },
+ {
+  "task": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate",
+  "group": "libero_10_env",
+  "digest": "0c6749b920bff1e1efe47ffb0e0b801a3e6959a650e710f376dd2b812c74e865",
+  "changed": false
+ },
+ {
+  "task": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate",
+  "group": "libero_10_env",
+  "digest": "dbc9464b424cdc9b771b92d0b8a8c185b1b539f6a4133b323dc858bcf8f6a9c2",
+  "changed": false
+ },
+ {
+  "task": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy",
+  "group": "libero_10_env",
+  "digest": "c3a8b3fa793a6fd3b4ff5eba54b5db9a704e5b2968d595261e670fe6a9f7dbd0",
+  "changed": true
+ },
+ {
+  "task": "open_the_middle_drawer_of_the_cabinet",
+  "group": "libero_goal_swap",
+  "digest": "59968ba61421194fa1effe0bcdb76135c5bffe961b7ea3f64bf726b194c84fc2",
+  "changed": true
+ },
+ {
+  "task": "open_the_top_drawer_and_put_the_bowl_inside",
+  "group": "libero_goal_swap",
+  "digest": "b59abad4375fbd0b3898daac0607d2a2303c644ffa17571d046434eee7a118fd",
+  "changed": true
+ },
+ {
+  "task": "push_the_plate_to_the_front_of_the_stove",
+  "group": "libero_goal_swap",
+  "digest": "ed914104b87b781fd619ccaf92a20cdbeec74220f01851be23dda9587338ac29",
+  "changed": true
+ },
+ {
+  "task": "put_the_bowl_on_the_plate",
+  "group": "libero_goal_swap",
+  "digest": "a601bf1724195336d9eef6b7b4629cbe25b79adaa6112a91547100065c8e2b46",
+  "changed": true
+ },
+ {
+  "task": "put_the_bowl_on_the_stove",
+  "group": "libero_goal_swap",
+  "digest": "1a4e153c6602a8edb67b73d40dbbe6140d3b8f84d83d72b14e7c1287bf16bc3f",
+  "changed": true
+ },
+ {
+  "task": "put_the_bowl_on_top_of_the_cabinet",
+  "group": "libero_goal_swap",
+  "digest": "d017ff279c1e5dd6d64c7e40760cb9ab64fe56af1c83544b202bd9e0fb231d1f",
+  "changed": true
+ },
+ {
+  "task": "put_the_cream_cheese_in_the_bowl",
+  "group": "libero_goal_swap",
+  "digest": "9fa0ef4e7443a6f5b995bf5799302a7b66a530690492677c83b22d896b00689b",
+  "changed": true
+ },
+ {
+  "task": "put_the_wine_bottle_on_the_rack",
+  "group": "libero_goal_swap",
+  "digest": "f6f5079b27ae1b758ee8ebf0d8f40ec525bef116dd591db923afce98e26f8059",
+  "changed": true
+ },
+ {
+  "task": "put_the_wine_bottle_on_top_of_the_cabinet",
+  "group": "libero_goal_swap",
+  "digest": "ebd4f7b42f335f09f9b0186f20e381db80eb707adf102fb4227738d1aae7fc4e",
+  "changed": true
+ },
+ {
+  "task": "turn_on_the_stove",
+  "group": "libero_goal_swap",
+  "digest": "2bead12fd7ccc905fd3229e699d78fc9615a10acc9718c97099ecee02d58afb7",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_alphabet_soup_and_place_it_in_the_basket",
+  "group": "libero_object_swap",
+  "digest": "a5f887cc4ccf489cd152b36cc25894519c98609b833dd26c24498de6e07dfd52",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_bbq_sauce_and_place_it_in_the_basket",
+  "group": "libero_object_swap",
+  "digest": "86b689f3e6e16b6472574e6e3f7a401d4d591b398a1f025353da318355e68e16",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_butter_and_place_it_in_the_basket",
+  "group": "libero_object_swap",
+  "digest": "4f0e06e848a7dfac5cb5ff3190e1997095122cb9dfcb603447822aaa6129536d",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_chocolate_pudding_and_place_it_in_the_basket",
+  "group": "libero_object_swap",
+  "digest": "94c953526f05f1beb986e4a3fdbfaf9d0094e2bdaa5543f6b640e9a4da45f70b",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_cream_cheese_and_place_it_in_the_basket",
+  "group": "libero_object_swap",
+  "digest": "358a2ad6d3a3367c013260a7c90b84311392de768459c3e956e226534abce575",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_ketchup_and_place_it_in_the_basket",
+  "group": "libero_object_swap",
+  "digest": "55f7a0c1967d234b17703705687cb813860bd119fdc8e0078620ad0eea6a1b15",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_milk_and_place_it_in_the_basket",
+  "group": "libero_object_swap",
+  "digest": "c4b5fabbc535cffbf9506743ed90c9957c1c33893c34e9a727dfed6a65b942d0",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_orange_juice_and_place_it_in_the_basket",
+  "group": "libero_object_swap",
+  "digest": "2ec847b6887474d1c5dd69f2a3b4e57d5f335b5df169e64d88c10125ed419daf",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_salad_dressing_and_place_it_in_the_basket",
+  "group": "libero_object_swap",
+  "digest": "1b898f92faaa95439767ef12e72c772756d18510c55fc6ed28028bf9528711bd",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_tomato_sauce_and_place_it_in_the_basket",
+  "group": "libero_object_swap",
+  "digest": "ef05a32de26d095bc0547e22b0e187e87739ca506407cfb9a68a1ae54f24ec44",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+  "group": "libero_spatial_swap",
+  "digest": "d48b60ebde545e9de0bae54a72633532833d9c5feea88687c0e020c27ee70269",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate",
+  "group": "libero_spatial_swap",
+  "digest": "95f176d32293ebce5d42464777e6e809eb7db114a207d021db7fc01ceb4fdd90",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate",
+  "group": "libero_spatial_swap",
+  "digest": "e4ea1804a58d90fabdcbff989676302fa0c0b2d91e6d5f9800d5cf16cffd5e93",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate",
+  "group": "libero_spatial_swap",
+  "digest": "5bae2baa43f21b1f4e7ddf4053b902aad6792e339d51bf2e2375d78e007a6d7f",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate",
+  "group": "libero_spatial_swap",
+  "digest": "4c5f0591a1a381be994c7f60a24e73358198310bda48221c3322d032c2278453",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate",
+  "group": "libero_spatial_swap",
+  "digest": "6d7de8be4678c4af0743638aad9814e5e03521ebc3c56d83853535fb882db543",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate",
+  "group": "libero_spatial_swap",
+  "digest": "606b49432878dee4d147ead1808bfd27c9dfd1ee1e4f22fa2a7c61048614afaf",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate",
+  "group": "libero_spatial_swap",
+  "digest": "d8947a72b5c586a7dcf31605f3cab3b915726acf91e8f1e98d470468264a138e",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate",
+  "group": "libero_spatial_swap",
+  "digest": "e2dcdf7743d999cd9f38581a65fca2e066fc9736ec60075f95337c3ca3ca7286",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate",
+  "group": "libero_spatial_swap",
+  "digest": "58a27038f68d677d68f71b5a9033abc7a70a2ae9a3e204a4a1ee32efbcc2179d",
+  "changed": true
+ },
+ {
+  "task": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it",
+  "group": "libero_10_swap",
+  "digest": "e186919dbb5e4b989be164dec506a0dd97f5fda549b43b6673937dbafc60610b",
+  "changed": true
+ },
+ {
+  "task": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it",
+  "group": "libero_10_swap",
+  "digest": "a23cf7cdab1071cdd42750ba5b11aa2ee9dca268bc0d9976fb9e7c99c965081b",
+  "changed": true
+ },
+ {
+  "task": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+  "group": "libero_10_swap",
+  "digest": "9790756193e8597c5f9cb14047ff327f96aeb146a7f9a6a99931d6eec8943c1f",
+  "changed": true
+ },
+ {
+  "task": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove",
+  "group": "libero_10_swap",
+  "digest": "bd1cd9e691cf87b076a782e48a91915599ea95eb2c10f8fa24b4753a093323d3",
+  "changed": true
+ },
+ {
+  "task": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket",
+  "group": "libero_10_swap",
+  "digest": "c8fb4eca23783f88bbd26caf85ca317948309bbc634085e1b268bb51edfad9ce",
+  "changed": true
+ },
+ {
+  "task": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket",
+  "group": "libero_10_swap",
+  "digest": "d185b9f6557172d0842497a33b01ad86568a93a133616e11c0f746479a1234ac",
+  "changed": true
+ },
+ {
+  "task": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket",
+  "group": "libero_10_swap",
+  "digest": "b4ad75f1351a65b4579c7e12e56a7463bb53de81f5f9f586335d914292273612",
+  "changed": true
+ },
+ {
+  "task": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate",
+  "group": "libero_10_swap",
+  "digest": "31f4bdeb74da0b3349b5fa47c86b5bc6023b1f33c84b435945cd1814ff4d5427",
+  "changed": true
+ },
+ {
+  "task": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate",
+  "group": "libero_10_swap",
+  "digest": "7a34660733f6e7e2db3e84c78b7fe4d1d0b1003b19ccf38da265ccb3170dd796",
+  "changed": true
+ },
+ {
+  "task": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy",
+  "group": "libero_10_swap",
+  "digest": "3f9677df26af84b85bc1db4ac9818c5b608e710712677e8d728f7d24d10e881c",
+  "changed": true
+ },
+ {
+  "task": "open_the_middle_drawer_of_the_cabinet",
+  "group": "libero_goal_object",
+  "digest": "2ba1c3abe63f78095dd0ebce54808e29ec560fa069b2f0924a5c8ea93cf21e35",
+  "changed": true
+ },
+ {
+  "task": "open_the_top_drawer_and_put_the_bowl_inside",
+  "group": "libero_goal_object",
+  "digest": "d537e963d1b0633d7db271d1675c54cdf9ade11d12cf4ce6c293187b8fdb929a",
+  "changed": true
+ },
+ {
+  "task": "push_the_plate_to_the_front_of_the_stove",
+  "group": "libero_goal_object",
+  "digest": "05a04afe0e756395b4968ee3eec0a9715ec240959086eb8c874aeb62db227ec0",
+  "changed": true
+ },
+ {
+  "task": "put_the_bowl_on_the_plate",
+  "group": "libero_goal_object",
+  "digest": "50e4d506a6ad47e135a9792258a7be638afb76b7e270964ea188eb58234aaa6a",
+  "changed": true
+ },
+ {
+  "task": "put_the_bowl_on_the_stove",
+  "group": "libero_goal_object",
+  "digest": "ff0b70197cc7fb04c64b713c995efd57382dc55985e0605176afc46d4aa0ff80",
+  "changed": true
+ },
+ {
+  "task": "put_the_bowl_on_top_of_the_cabinet",
+  "group": "libero_goal_object",
+  "digest": "4641ce8864efe6e2e8c100f35d0ddfd29fd72219f100398d07b7e01b8a56a27e",
+  "changed": true
+ },
+ {
+  "task": "put_the_cream_cheese_in_the_bowl",
+  "group": "libero_goal_object",
+  "digest": "90bf633a5bf6c1e8447bb4b8428fab981de9b007323429218371d0a922ed65b8",
+  "changed": true
+ },
+ {
+  "task": "put_the_wine_bottle_on_the_rack",
+  "group": "libero_goal_object",
+  "digest": "4cf8e44712a7a269200114ef61176e4b8a1b21d1531b09abaf2478f0b8fe0769",
+  "changed": true
+ },
+ {
+  "task": "put_the_wine_bottle_on_top_of_the_cabinet",
+  "group": "libero_goal_object",
+  "digest": "7c9084631f87470e5ad42bba7b1d8bdb6a7972aac9b0dafb85bf9895b81bf51e",
+  "changed": true
+ },
+ {
+  "task": "turn_on_the_stove",
+  "group": "libero_goal_object",
+  "digest": "9766aeef78848b2e41711b253b3cf1602a4c11ca8d37f7aa047a40a6d6f2ff3e",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_alphabet_soup_and_place_it_in_the_basket",
+  "group": "libero_object_object",
+  "digest": "ccc885a5817f50925669b902de89a891a7cbca193bf4a54e4dde00f6e974ef31",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_bbq_sauce_and_place_it_in_the_basket",
+  "group": "libero_object_object",
+  "digest": "0639b15ed7abb04d59f163807688949d86ac976bd581cc77f9b24aebb4c71eb7",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_butter_and_place_it_in_the_basket",
+  "group": "libero_object_object",
+  "digest": "beb0387f33b72d6e6f33d14f26665eeef4267b39f6329b6ecb33b91810173c2f",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_chocolate_pudding_and_place_it_in_the_basket",
+  "group": "libero_object_object",
+  "digest": "ced3aba8233baee3d691a9898ad69eef94b0e9ebc6e166762cda1c815511d5eb",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_cream_cheese_and_place_it_in_the_basket",
+  "group": "libero_object_object",
+  "digest": "2bdd42a7e444d5d02723901b7e11c2ee1a2964b5a4ba972b495d79fce7a0c4a5",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_ketchup_and_place_it_in_the_basket",
+  "group": "libero_object_object",
+  "digest": "a131f09aa2447b3f3caaceedac14fa07e32074e9e4b570e0ac5c905a1f930958",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_milk_and_place_it_in_the_basket",
+  "group": "libero_object_object",
+  "digest": "9e77b95d4488d21dd262622c98f3e2e17c27f2adf6f15f501c2538f8499d0c40",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_orange_juice_and_place_it_in_the_basket",
+  "group": "libero_object_object",
+  "digest": "a13e18795ce27b8a8418345750d026ef1b5de7eb86d531eac5e9db8c6f2ab91b",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_salad_dressing_and_place_it_in_the_basket",
+  "group": "libero_object_object",
+  "digest": "55b68a1a543e665004181bdc379c7990c42abbdd78d670f82fff1c8f86946c48",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_tomato_sauce_and_place_it_in_the_basket",
+  "group": "libero_object_object",
+  "digest": "1be00c60b1519d4af13fe1bad53681b76de0b2e87a783699d1ae378a60b07b67",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+  "group": "libero_spatial_object",
+  "digest": "2e093e1d98f3db11a0f75682efd599f065dc7d8faefe42a4fe28b7e1e4bc27b9",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate",
+  "group": "libero_spatial_object",
+  "digest": "26878c290735e9ae0539b212c41144e9c8708ead7f06538f08c4abcdbe33f9f4",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate",
+  "group": "libero_spatial_object",
+  "digest": "ea6ada049993b48aa6b18f6c646a19c85a4483d253183168a5284eb7334a7163",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate",
+  "group": "libero_spatial_object",
+  "digest": "2593f7f1d2d1306fe6db7b57633647a7d70cf9cd77ed05c5b1fb155514261c57",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate",
+  "group": "libero_spatial_object",
+  "digest": "0b80ac89a2a51c5f1f31bd399ff66927ee7454572ba3b93bcd52c5b4d243aa0a",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate",
+  "group": "libero_spatial_object",
+  "digest": "f7e7fcc955ade91b6ad9cb859c573b42bda3cd8447f1e6b73b274a5bd06d4373",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate",
+  "group": "libero_spatial_object",
+  "digest": "0952a8ef0225280585b3ebfeada272d430287fd538e458963a5e4aaefb01694b",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate",
+  "group": "libero_spatial_object",
+  "digest": "da60258c02cea24f380d44c3fad1fa7f1fbc62cf190acad6fdd71ae84c7a493f",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate",
+  "group": "libero_spatial_object",
+  "digest": "1c2cbb90e479410650245b37e8e343a3283404fa0261f92e33fd3e2b4ce9fe39",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate",
+  "group": "libero_spatial_object",
+  "digest": "1ece475766791a06f38fe2bb5053645e0e8d887aa7da017ddcd2d1c303eee206",
+  "changed": true
+ },
+ {
+  "task": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it",
+  "group": "libero_10_object",
+  "digest": "b29d7fdfee3957dae317592b584d5fe1a1527aa293efc0f79a8dd11b3f784170",
+  "changed": true
+ },
+ {
+  "task": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it",
+  "group": "libero_10_object",
+  "digest": "ac917a6d0ba08b350c5d304e4fb467afc45d8b52cd4fb4e997be296daba1d5bb",
+  "changed": true
+ },
+ {
+  "task": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+  "group": "libero_10_object",
+  "digest": "77035fadada2c319ad38bb9bd9edc744e7e94f63784750c83bf5e1f94dab507e",
+  "changed": true
+ },
+ {
+  "task": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove",
+  "group": "libero_10_object",
+  "digest": "2e000a752e7d1a0ce2ceaa2f10586fbf22845a32c93243422372d1359c4c2c9c",
+  "changed": true
+ },
+ {
+  "task": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket",
+  "group": "libero_10_object",
+  "digest": "f62045ea75e923b4af59979ea18c1f8e23ae460144aada45ea131b4b976d0819",
+  "changed": true
+ },
+ {
+  "task": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket",
+  "group": "libero_10_object",
+  "digest": "de41f4dba725e5e98e4a451aa15b7684fd188704e9485f24f986e24e96a46864",
+  "changed": true
+ },
+ {
+  "task": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket",
+  "group": "libero_10_object",
+  "digest": "21a3442521b3f43b19f20c6496cda9fc0b105d27aada0486f106c9fb28f51602",
+  "changed": true
+ },
+ {
+  "task": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate",
+  "group": "libero_10_object",
+  "digest": "c609aaae387437fbd8102ed3864617d1217374b9775c03153f1ab951fb7008fb",
+  "changed": true
+ },
+ {
+  "task": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate",
+  "group": "libero_10_object",
+  "digest": "71d115f0e7bf281262b910078c43b19192adadd44f70ae44054b3e37f6eac06a",
+  "changed": true
+ },
+ {
+  "task": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy",
+  "group": "libero_10_object",
+  "digest": "fac6b552200292d588df0336518a64b050bce538fb94641a7fa628e96843f2b8",
+  "changed": true
+ },
+ {
+  "task": "open_the_middle_drawer_of_the_cabinet",
+  "group": "libero_goal_lan",
+  "digest": "a24c086a5383d3fe5848e554eb6403ae8fa42bb7f06ec0343f10d09936540ee9",
+  "changed": true
+ },
+ {
+  "task": "open_the_top_drawer_and_put_the_bowl_inside",
+  "group": "libero_goal_lan",
+  "digest": "286f4ba641cbd653e3913b2b373cd9c86145b0ea7acb2853ca9ba43a32e70c3e",
+  "changed": true
+ },
+ {
+  "task": "push_the_plate_to_the_front_of_the_stove",
+  "group": "libero_goal_lan",
+  "digest": "beb82ca05a86dbc43b54ee57f26d743338620db186c15b7964dd8838853e17b5",
+  "changed": true
+ },
+ {
+  "task": "put_the_bowl_on_the_plate",
+  "group": "libero_goal_lan",
+  "digest": "5332954d79483309828e79a03dd7386b50138c89414a54688fc464c60b22bd9c",
+  "changed": true
+ },
+ {
+  "task": "put_the_bowl_on_the_stove",
+  "group": "libero_goal_lan",
+  "digest": "60dea6504482a6b7a154e856ebdee0022991adb1ed71190a21f70602d23af77d",
+  "changed": true
+ },
+ {
+  "task": "put_the_bowl_on_top_of_the_cabinet",
+  "group": "libero_goal_lan",
+  "digest": "cff3b8fa5dfb5878a763990174f4ec2070f262888a5a005deee85afb690b76d4",
+  "changed": true
+ },
+ {
+  "task": "put_the_cream_cheese_in_the_bowl",
+  "group": "libero_goal_lan",
+  "digest": "b526fd1fafde359951f7666dfb6a820b0ef7b716d37f955845879df2d5fd3ffd",
+  "changed": true
+ },
+ {
+  "task": "put_the_wine_bottle_on_the_rack",
+  "group": "libero_goal_lan",
+  "digest": "d56154c34200ce0d1bcbabe1712288f945b4b0aa995be6cec7b2f3d47a457782",
+  "changed": true
+ },
+ {
+  "task": "put_the_wine_bottle_on_top_of_the_cabinet",
+  "group": "libero_goal_lan",
+  "digest": "4d569bc740a84fb400505ff3f3eb1a6245be651b4f6ab98a77cc2890b7ecbd80",
+  "changed": true
+ },
+ {
+  "task": "turn_on_the_stove",
+  "group": "libero_goal_lan",
+  "digest": "d514fafbed07a3f1495ef9295ce443c6c6bbcbf44331b338b1116f5756dc3da4",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_alphabet_soup_and_place_it_in_the_basket",
+  "group": "libero_object_lan",
+  "digest": "ca6e7f3dd1c959f661528368a6dba60c5376532d03f06a72cc61407fa1bd5f07",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_bbq_sauce_and_place_it_in_the_basket",
+  "group": "libero_object_lan",
+  "digest": "971213ecd7bfd5e5ec701661d3ff17a3c131b12711285cef8a56082926acef48",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_butter_and_place_it_in_the_basket",
+  "group": "libero_object_lan",
+  "digest": "b8629184a1176ad939e70d91ce61709e6bdca845a684a15b47791a723d05c1de",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_chocolate_pudding_and_place_it_in_the_basket",
+  "group": "libero_object_lan",
+  "digest": "a37df5384129bdbb55cea9d2d7509d706b5f3d511c4d1b309c4e116c4d5390c6",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_cream_cheese_and_place_it_in_the_basket",
+  "group": "libero_object_lan",
+  "digest": "7fa9b3acf373c074181b45d0f1dfb054234d0d223cbdba6a6696c1309fd32c79",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_ketchup_and_place_it_in_the_basket",
+  "group": "libero_object_lan",
+  "digest": "a0f912c578fba436c3aa9e8ba708c6059ac2fb9b2c2ffed4bdaf3f922cfb2468",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_milk_and_place_it_in_the_basket",
+  "group": "libero_object_lan",
+  "digest": "35a04ed9d16a637298836a50a74b0a5ec5644a36010b97eff1734dbe1ac445b3",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_orange_juice_and_place_it_in_the_basket",
+  "group": "libero_object_lan",
+  "digest": "399ca71f321900834565bd1aaafb4939a7b30fc5e173056bc2bd62f5517120e4",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_salad_dressing_and_place_it_in_the_basket",
+  "group": "libero_object_lan",
+  "digest": "8c070f2758559ac15bfd745f96a6e04e56a7e1b3bf422f5932c671204f4202b4",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_tomato_sauce_and_place_it_in_the_basket",
+  "group": "libero_object_lan",
+  "digest": "a7e5418dba233547908a654951e827a83fc9aae829fbe5e5556f0ce91776983f",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+  "group": "libero_spatial_lan",
+  "digest": "45bd633fc5920555eca0f8b58b4e2e8fe2c8d46c968ee4c3f7ed11d9acaeb565",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate",
+  "group": "libero_spatial_lan",
+  "digest": "fbde2bf6ce88a17089a5a971c31918364f95650dd3610a1a74699b07cd6e0d52",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate",
+  "group": "libero_spatial_lan",
+  "digest": "b298f53440154d28d6ad6c9bc4931ea5715540dba96e45f2ce96df8e1f7b8cd7",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate",
+  "group": "libero_spatial_lan",
+  "digest": "bff0e0903b0bfbcd15a0512f89b543fdb585bdb634f7a5e09849a9f3fc4994b8",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate",
+  "group": "libero_spatial_lan",
+  "digest": "7a69bb7415c23aaaddea2dc852bf7b02177eaf7ed84758a36c0988dd082eba21",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate",
+  "group": "libero_spatial_lan",
+  "digest": "b2dce057d8b34bb64486e7fd7d820ea2ef7d0bc430c1d6681c9f0382a248157d",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate",
+  "group": "libero_spatial_lan",
+  "digest": "b8523ea138e91fe3ca1628204d2a73ea22349166e7c6f42c916728814fd9c30a",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate",
+  "group": "libero_spatial_lan",
+  "digest": "0bfbc66b31e7663e9025574be3f88566e3d03a7497d148bc8e9ebed389f9f3bd",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate",
+  "group": "libero_spatial_lan",
+  "digest": "9679b704f0210895dfed6dacde7e6540c019a781b6b0b95decf5b0c1bc30fa28",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate",
+  "group": "libero_spatial_lan",
+  "digest": "84282e0f02c65e77d255f1f2a252fc2a27ade142dba505e35e731583bfa4914e",
+  "changed": true
+ },
+ {
+  "task": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it",
+  "group": "libero_10_lan",
+  "digest": "75a8a628531e42eb7b9f44324ebdce58a3cff2a76d224c7942f1643f7ef837e3",
+  "changed": true
+ },
+ {
+  "task": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it",
+  "group": "libero_10_lan",
+  "digest": "d77bdeae18a295ef0f58805a420ada8693a497d20b268464ebedcce9c2f0a8c8",
+  "changed": true
+ },
+ {
+  "task": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+  "group": "libero_10_lan",
+  "digest": "a3c35ae098c5cabcebff01e3fa8d2f8cc58b8bcebf322c4782bd4b5a636ea40e",
+  "changed": true
+ },
+ {
+  "task": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove",
+  "group": "libero_10_lan",
+  "digest": "dde30310454bba0ec28583239f80d9a935cfa68809e095308417aa5c03c85b47",
+  "changed": true
+ },
+ {
+  "task": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket",
+  "group": "libero_10_lan",
+  "digest": "d2f99cab1f8b101dc38c296ebb7ede7952644271371c886c495f51cedbadb556",
+  "changed": true
+ },
+ {
+  "task": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket",
+  "group": "libero_10_lan",
+  "digest": "1739b71bf4cee786c8f5ab92270e4af664c8ad3f489fb48133ed79fa10c03db5",
+  "changed": true
+ },
+ {
+  "task": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket",
+  "group": "libero_10_lan",
+  "digest": "5873bc27cb68d5b8d3dd61a6ad2ced107831f3fab416dc19c3c52e0f17aed2d0",
+  "changed": true
+ },
+ {
+  "task": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate",
+  "group": "libero_10_lan",
+  "digest": "8780da346b3885c18b676f2144e0062e3bed3a6aab9088ff07178feb8c2a64e0",
+  "changed": true
+ },
+ {
+  "task": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate",
+  "group": "libero_10_lan",
+  "digest": "126e1623d8e5db68964c8864fea54313054e5c33b07f6a62b733d90792fb3642",
+  "changed": true
+ },
+ {
+  "task": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy",
+  "group": "libero_10_lan",
+  "digest": "5b37de4452bf1ce47a24af299a217a2d8287529870521824fdecea9a0acb4152",
+  "changed": true
+ },
+ {
+  "task": "open_the_middle_drawer_of_the_cabinet",
+  "group": "libero_goal_task",
+  "digest": "79069933e60bdeb0a7ba4c414b3e2db3ac44ca02408dfc00a73607e201c3b334",
+  "changed": true
+ },
+ {
+  "task": "open_the_top_drawer_and_put_the_bowl_inside",
+  "group": "libero_goal_task",
+  "digest": "468fc65a5aa7e63cc829efb9f7970cadbfc39bfe5695930c5e1d252f05ed5078",
+  "changed": true
+ },
+ {
+  "task": "push_the_plate_to_the_front_of_the_stove",
+  "group": "libero_goal_task",
+  "digest": "af23f20677afe93a35c2467cf4814a2523989b5cc9601155e6f72e6ad28c8f5e",
+  "changed": true
+ },
+ {
+  "task": "put_the_bowl_on_the_plate",
+  "group": "libero_goal_task",
+  "digest": "f00c9a34c2af8e88a4819acc215e410abe9176484ebedf35bd13c99b52bcc560",
+  "changed": true
+ },
+ {
+  "task": "put_the_bowl_on_the_stove",
+  "group": "libero_goal_task",
+  "digest": "917e7f6796897bd88ed248872b3b03183b27a794aed19566ef41116c8518c6eb",
+  "changed": true
+ },
+ {
+  "task": "put_the_bowl_on_top_of_the_cabinet",
+  "group": "libero_goal_task",
+  "digest": "8ebaeda89603edc8f149c295ca8eaf159e2af6c6640f96819f9d41b354471ef5",
+  "changed": true
+ },
+ {
+  "task": "put_the_cream_cheese_in_the_bowl",
+  "group": "libero_goal_task",
+  "digest": "6b1313fed55a99f993f2a8c158b7dcf23fc1359ef54977e21516c479d187e36a",
+  "changed": true
+ },
+ {
+  "task": "put_the_wine_bottle_on_the_rack",
+  "group": "libero_goal_task",
+  "digest": "2797a1d5dad5e9747a3e7e94aa258764ca412d15df78e73a7ad29f73283c54a0",
+  "changed": true
+ },
+ {
+  "task": "put_the_wine_bottle_on_top_of_the_cabinet",
+  "group": "libero_goal_task",
+  "digest": "6b1313fed55a99f993f2a8c158b7dcf23fc1359ef54977e21516c479d187e36a",
+  "changed": true
+ },
+ {
+  "task": "turn_on_the_stove",
+  "group": "libero_goal_task",
+  "digest": "f707a0169eea87386e74203f0e651d270aabe9ad10a3ae4019465e627380a83d",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_alphabet_soup_and_place_it_in_the_basket",
+  "group": "libero_object_task",
+  "digest": "3dcf0acdbafa28968d7b990520232eac3181b525ec1bcc96030dec172b64e2e2",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_bbq_sauce_and_place_it_in_the_basket",
+  "group": "libero_object_task",
+  "digest": "8c74c1db216913d2d5d321613e0c7de99398005493e3792d1d9e329a9e03e0a9",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_butter_and_place_it_in_the_basket",
+  "group": "libero_object_task",
+  "digest": "cbc70e1f66b3da4255a82c41db3d75c1639accd6c77960ff5c2a7f98655d011d",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_chocolate_pudding_and_place_it_in_the_basket",
+  "group": "libero_object_task",
+  "digest": "654b63bc6d458491640687cbba5ed34b5933727b6230fc9cde1026af5c0344bf",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_cream_cheese_and_place_it_in_the_basket",
+  "group": "libero_object_task",
+  "digest": "3f11a77af9fe07d9ecdd6d91f06f064d4a30ab162e37df8c9a92d3bd6df17c54",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_ketchup_and_place_it_in_the_basket",
+  "group": "libero_object_task",
+  "digest": "7ca5d3f6a26f08fb060a20c95f814034e52280354d858115cec5bd3ebb284d6c",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_milk_and_place_it_in_the_basket",
+  "group": "libero_object_task",
+  "digest": "62b05009226957504545e39e34fb47960c64770b1fe09281a4ef288a1d5787f7",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_orange_juice_and_place_it_in_the_basket",
+  "group": "libero_object_task",
+  "digest": "2b9ec36707999c14410efcbdd36bb84c3a3c875751f9b8dfe42c71ede8cdc5d0",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_salad_dressing_and_place_it_in_the_basket",
+  "group": "libero_object_task",
+  "digest": "8dca0711795d27e75d8ea9f1d8b598173506be4466894728d8247ce087283e21",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_tomato_sauce_and_place_it_in_the_basket",
+  "group": "libero_object_task",
+  "digest": "920a5f379061a1e3078a5752ba5084e7dfd5ac70f1c7aa9ee9e00b69200683e2",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+  "group": "libero_spatial_task",
+  "digest": "61ff13656df194011d9c5fb3873098fcce18563d380d4437622d8d910a996bdc",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate",
+  "group": "libero_spatial_task",
+  "digest": "559467aaae3dff5183d444f85b6c9415d34e145c70118ebddb16d4fcc7129982",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate",
+  "group": "libero_spatial_task",
+  "digest": "9bf0b5005d599a787e4fe614b6ccd0c30c55239afe3b4f19cffb56d64c92618a",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate",
+  "group": "libero_spatial_task",
+  "digest": "a8af1025208c8a682be385872cef07fe2ae8348ffc5bef260cf31dd2c34a30c1",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate",
+  "group": "libero_spatial_task",
+  "digest": "9d986dd0c2b80c43e12c8b6dc14cae091edfded91048f55e8987ca4eddd1acc0",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate",
+  "group": "libero_spatial_task",
+  "digest": "34adfd22783cd5594825b90a2a583ae9edc076090de04d6c542a8adb9924d1e1",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate",
+  "group": "libero_spatial_task",
+  "digest": "62aecb708cb4611a9d7b0893c9ccc8057242d9171cf9ffa3fdd484438a43b703",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate",
+  "group": "libero_spatial_task",
+  "digest": "c21f0b9bc3d7efeda568be81320f8132d966ca208cdafa52e3b2d7dee061d8c3",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate",
+  "group": "libero_spatial_task",
+  "digest": "76d5b13228a2089430d79ddb039731b0954f0062da74f67d661d594d53635caa",
+  "changed": true
+ },
+ {
+  "task": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate",
+  "group": "libero_spatial_task",
+  "digest": "7280f435458ee68d8d2f26a6d76ac0a6cc8fce27549170a70ac3bfc5fe62c1e6",
+  "changed": true
+ },
+ {
+  "task": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it",
+  "group": "libero_10_task",
+  "digest": "cfa0b51a4ee20f3ee5fdcaa63bfa456b4b27e99a3572cffdd50fb5928b7cdf5e",
+  "changed": true
+ },
+ {
+  "task": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it",
+  "group": "libero_10_task",
+  "digest": "a2e337fb11319c753beb7d0b83e6f952783e982a4cede7d9bf2dbb4e81aa3ee8",
+  "changed": true
+ },
+ {
+  "task": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+  "group": "libero_10_task",
+  "digest": "f31d1b020ae25801beba84aa3c8b912f9beb0c2b5e33ce84005c556cd578c703",
+  "changed": true
+ },
+ {
+  "task": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove",
+  "group": "libero_10_task",
+  "digest": "8193749b068293ae3f118f5cf2711c30b42c28657eae15de8a3d21f2293a6caa",
+  "changed": true
+ },
+ {
+  "task": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket",
+  "group": "libero_10_task",
+  "digest": "96ca246fd570ffea9870b8ab63352168a13e429f2bffff98f3e419aa4b808245",
+  "changed": true
+ },
+ {
+  "task": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket",
+  "group": "libero_10_task",
+  "digest": "b04e67b9118b6b0a41956541ef4f66e479a341dd408c21f045c372a169fe01ef",
+  "changed": true
+ },
+ {
+  "task": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket",
+  "group": "libero_10_task",
+  "digest": "070d643dfbe177e87e25c5a8ce626ae2417ee29bfbd0f7d2138bb08264ac0088",
+  "changed": true
+ },
+ {
+  "task": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate",
+  "group": "libero_10_task",
+  "digest": "f3458f2b14426e23057b40ccb5cf46e5d8e50d7d2799e5923164c58b87374bfd",
+  "changed": true
+ },
+ {
+  "task": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate",
+  "group": "libero_10_task",
+  "digest": "c2e8edb0a4b146f655d040ea2c8fd25d230739671a1971abba212438382d0307",
+  "changed": true
+ },
+ {
+  "task": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy",
+  "group": "libero_10_task",
+  "digest": "922aef6300ad8e14c2dce1fdd6304a5e84663b922b23f6e386742f1e01854add",
+  "changed": true
+ }
+]
