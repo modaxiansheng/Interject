@@ -12,7 +12,7 @@ Ziying Song<sup>1,&#42;</sup> · Zejian Kang<sup>2,3,&#42;</sup> · Lei Yang<sup
 **Would the robot have recovered on its own?**<br>
 We replay matched robot decisions to separate spontaneous recovery from the effect of a correction. In 2,048 LIBERO-PRO starts, training with the evaluated task added **6.40 points [2.61, 10.19]** relative to training without it.
 
-[Paper](docs/paper.pdf) · [LaTeX source](docs/paper-source.zip) · [Project page](https://modaxiansheng.github.io/Interject-Project/) · [Videos](https://modaxiansheng.github.io/Interject-Project/#films) · [GitHub](https://github.com/modaxiansheng/Interject) · [ModelScope](https://www.modelscope.ai/models/songziying/Interject-VLA) · [Results](results/NUMBERS.md) · [Quick start](#quick-start)
+[arXiv:2612.48327](https://arxiv.org/abs/2612.48327) · [Paper PDF](docs/paper.pdf) · [LaTeX source](docs/paper-source.zip) · [Project page](https://modaxiansheng.github.io/Interject-Project/) · [Videos](https://modaxiansheng.github.io/Interject-Project/#films) · [GitHub](https://github.com/modaxiansheng/Interject) · [ModelScope](https://www.modelscope.ai/models/songziying/Interject-VLA) · [Results](results/NUMBERS.md) · [Quick start](#quick-start)
 
 <img src="docs/assets/performance.png" width="98%" alt="Five controllers on the tasks with the largest visual-gate gains and on all matched starts, with Qwen check times">
 
@@ -209,12 +209,17 @@ On these starts, the first stall arrives late in 47 cases. The robot fails unaid
 
 ## Citation
 
+[View on arXiv](https://arxiv.org/abs/2612.48327) · [Download BibTeX](docs/interject.bib)
+
 ```bibtex
 @misc{interject2026,
-  title  = {Interject: Measuring the Value of Interrupting a Robot Policy},
+  title = {Interject: Measuring the Value of Interrupting a Robot Policy},
   author = {Song, Ziying and Kang, Zejian and Yang, Lei and Liu, Lin and Xu, Shaoqing and Ma, Mingyu and Huang, Helong and Wu, Peiliang and Jia, Caiyan and Huang, Xiangru and Lv, Chen},
-  year   = {2026},
-  note   = {Preprint}
+  year = {2026},
+  eprint = {2612.48327},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.RO},
+  url = {https://arxiv.org/abs/2612.48327}
 }
 ```
 

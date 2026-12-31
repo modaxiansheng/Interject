@@ -4,6 +4,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Interject · Measuring the Value of Interrupting a Robot Policy</title>
+<meta name="citation_title" content="Interject: Measuring the Value of Interrupting a Robot Policy">
+<meta name="citation_author" content="Ziying Song">
+<meta name="citation_author" content="Zejian Kang">
+<meta name="citation_author" content="Lei Yang">
+<meta name="citation_author" content="Lin Liu">
+<meta name="citation_author" content="Shaoqing Xu">
+<meta name="citation_author" content="Mingyu Ma">
+<meta name="citation_author" content="Helong Huang">
+<meta name="citation_author" content="Peiliang Wu">
+<meta name="citation_author" content="Caiyan Jia">
+<meta name="citation_author" content="Xiangru Huang">
+<meta name="citation_author" content="Chen Lv">
+<meta name="citation_publication_date" content="2026/12/30">
+<meta name="citation_arxiv_id" content="2612.48327">
+<meta name="citation_pdf_url" content="https://arxiv.org/pdf/2612.48327">
 <meta name="description" content="Would the robot have recovered on its own? Watch paired continuations and explore closed-loop results across LIBERO-PRO, RoboCasa365 and RoboTwin 2.0.">
 <meta property="og:title" content="Interject · Measuring the Value of Interrupting a Robot Policy">
 <meta property="og:description" content="Watch robot policies act from matching starts across three manipulation benchmarks.">
@@ -22,7 +37,7 @@
 <header>
 <a class="brand" href="#main" aria-label="Interject home"><img src="branch.svg" alt="" width="38" height="30">Interject</a>
 <nav aria-label="Sections"><a href="#films">Videos</a><a href="#method">Method</a><a href="#controllers">Results</a><a href="#timing">Stalls</a><a href="#resources">Resources</a></nav>
-<a class="paper" href="paper.pdf">Read paper <span aria-hidden="true"></span></a>
+<a class="paper" href="https://arxiv.org/abs/2612.48327">arXiv:2612.48327</a>
 </header>
 <main id="main">
 <section class="hero" aria-labelledby="title">
@@ -35,7 +50,7 @@
 <p class="blurb"><strong>Would the robot have recovered on its own?</strong> We replay the same moment with and without a correction to measure what the interruption adds.</p>
 <div class="actions">
 <a href="#films" class="primary"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1 13 7 3 13Z" fill="currentColor"/></svg>Watch videos</a>
-<a href="paper.pdf">Paper</a><a href="closed-loop.zip" download>Controller data</a><a href="https://github.com/modaxiansheng/Interject">GitHub</a><a href="https://www.modelscope.ai/models/songziying/Interject-VLA">ModelScope</a>
+<a href="paper.pdf">Paper PDF</a><a href="closed-loop.zip" download>Controller data</a><a href="https://github.com/modaxiansheng/Interject">GitHub</a><a href="https://www.modelscope.ai/models/songziying/Interject-VLA">ModelScope</a>
 </div>
 </div>
 <div class="player" id="paired" aria-label="Paired LIBERO-PRO replays" role="group">
@@ -205,18 +220,22 @@
 <a href="supplement.zip" download><b>Supplementary studies</b><span>Recheck input tests, task rotations, training seeds and the RoboTwin trial</span></a>
 <a href="closed-loop.zip" download><b>Matched starts</b><span>Recompute the five-controller table, task sensitivity and the follow-ups</span></a>
 <a href="paper.pdf"><b>Manuscript </b><span>Read the methods, comparisons and appendix</span></a>
-<a href="paper-source.zip" download><b>LaTeX source</b><span>Compile the paper and appendix from main.tex with pdfLaTeX and BibTeX</span></a>
+<a href="paper-source.zip" download><b>LaTeX source</b><span>Compile main.tex with pdfLaTeX. The bibliography is included in main.bbl.</span></a>
 <a href="analysis.zip" download><b>Analysis code</b><span>Get the Python scripts, de-identified data and checksums</span></a>
 <a href="figures.pdf"><b>Figure gallery </b><span>See the task profiles, outcome flips and camera sequences</span></a>
 <a href="figure-source.zip" download><b>Figure source</b><span>Rebuild the tables, plots and camera sequences</span></a>
 </div>
 <p class="note">For the branch analysis, extract <a class="inline" href="analysis.zip" download>analysis.zip</a> and run <code>python3 reproduce.py</code> with NumPy and SciPy installed. The script checks the estimates and writes the results to <code>RESULTS.md</code>. It runs on CPU.</p>
 <div class="citation"><div class="bar"><h3>Cite Interject</h3><button id="copy">Copy BibTeX</button></div>
+<p class="note"><a class="inline" href="https://arxiv.org/abs/2612.48327">arXiv:2612.48327</a> · <a class="inline" href="interject.bib" download>Download BibTeX</a></p>
 <pre id="bib">@misc{interject2026,
-  title  = {Interject: Measuring the Value of Interrupting a Robot Policy},
+  title = {Interject: Measuring the Value of Interrupting a Robot Policy},
   author = {Song, Ziying and Kang, Zejian and Yang, Lei and Liu, Lin and Xu, Shaoqing and Ma, Mingyu and Huang, Helong and Wu, Peiliang and Jia, Caiyan and Huang, Xiangru and Lv, Chen},
-  year   = {2026},
-  note   = {Preprint}
+  year = {2026},
+  eprint = {2612.48327},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.RO},
+  url = {https://arxiv.org/abs/2612.48327}
 }</pre></div>
 </section>
 </main>
