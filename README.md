@@ -12,7 +12,7 @@ Ziying Song<sup>1,&#42;</sup> · Zejian Kang<sup>2,3,&#42;</sup> · Lei Yang<sup
 **Would the robot have recovered on its own?**<br>
 We replay matched robot decisions to separate spontaneous recovery from the effect of a correction. In 2,048 LIBERO-PRO starts, training with the evaluated task added **6.40 points [2.61, 10.19]** relative to training without it.
 
-[arXiv:2612.48327](https://arxiv.org/abs/2612.48327) · [Paper PDF](docs/paper.pdf) · [LaTeX source](docs/paper-source.zip) · [Project page](https://modaxiansheng.github.io/Interject-Project/) · [Videos](https://modaxiansheng.github.io/Interject-Project/#films) · [GitHub](https://github.com/modaxiansheng/Interject) · [ModelScope](https://www.modelscope.ai/models/songziying/Interject-VLA) · [Results](results/NUMBERS.md) · [Full benchmark evaluations](leaderboard/) · [Quick start](#quick-start)
+[arXiv:2612.48327](https://arxiv.org/abs/2612.48327) · [Cite](#citation) · [Paper PDF](docs/paper.pdf) · [LaTeX source](docs/paper-source.zip) · [Project page](https://modaxiansheng.github.io/Interject-Project/) · [Videos](https://modaxiansheng.github.io/Interject-Project/#films) · [GitHub](https://github.com/modaxiansheng/Interject) · [ModelScope](https://www.modelscope.ai/models/songziying/Interject-VLA) · [Results](results/NUMBERS.md) · [Full benchmark evaluations](leaderboard/) · [Quick start](#quick-start)
 
 <img src="docs/assets/performance.png" width="98%" alt="Five controllers on the tasks with the largest visual-gate gains and on all matched starts, with Qwen check times">
 
@@ -209,17 +209,20 @@ On these starts, the first stall arrives late in 47 cases. The robot fails unaid
 
 ## Citation
 
-[View on arXiv](https://arxiv.org/abs/2612.48327) · [Download BibTeX](docs/interject.bib)
+**[Interject: Measuring the Value of Interrupting a Robot Policy](https://arxiv.org/abs/2612.48327)**<br>
+Ziying Song, Zejian Kang, Lei Yang, Lin Liu, Shaoqing Xu, Mingyu Ma, Helong Huang, Peiliang Wu, Caiyan Jia, Xiangru Huang, and Chen Lv. *arXiv:2612.48327* [cs.RO], 2026.
+
+[DOI: 10.48550/arXiv.2612.48327](https://doi.org/10.48550/arXiv.2612.48327) · [BibTeX file](docs/interject.bib) · [Export from arXiv](https://arxiv.org/bibtex/2612.48327)
 
 ```bibtex
-@misc{interject2026,
-  title = {Interject: Measuring the Value of Interrupting a Robot Policy},
-  author = {Song, Ziying and Kang, Zejian and Yang, Lei and Liu, Lin and Xu, Shaoqing and Ma, Mingyu and Huang, Helong and Wu, Peiliang and Jia, Caiyan and Huang, Xiangru and Lv, Chen},
-  year = {2026},
-  eprint = {2612.48327},
-  archivePrefix = {arXiv},
-  primaryClass = {cs.RO},
-  url = {https://arxiv.org/abs/2612.48327}
+@misc{song2026interjectmeasuringvalueinterrupting,
+      title={Interject: Measuring the Value of Interrupting a Robot Policy},
+      author={Ziying Song and Zejian Kang and Lei Yang and Lin Liu and Shaoqing Xu and Mingyu Ma and Helong Huang and Peiliang Wu and Caiyan Jia and Xiangru Huang and Chen Lv},
+      year={2026},
+      eprint={2612.48327},
+      archivePrefix={arXiv},
+      primaryClass={cs.RO},
+      url={https://arxiv.org/abs/2612.48327},
 }
 ```
 
