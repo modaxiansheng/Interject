@@ -115,7 +115,7 @@
   const label=(b)=>b==null?'Approach':b?'Succeeded':'Time limit';
   const press=(key,v)=>all('[data-'+key+']').forEach(el=>el.setAttribute('aria-pressed',String(el.dataset[key]===v)));
   const get=id=>clips.find(c=>c.id===id);
-  const filename=(clip,run,cam)=>'https://modaxiansheng.github.io/Interject-Project/media/'+clip.id+'/'+(run?run+'-':'')+cam;
+  const filename=(clip,run,cam)=>'media/'+clip.id+'/'+(run?run+'-':'')+cam;
   const loadFile=(v,file)=>{
     v.pause();
     v.muted=true;

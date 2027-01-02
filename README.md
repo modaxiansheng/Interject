@@ -12,7 +12,7 @@ Ziying Song<sup>1,&#42;</sup> · Zejian Kang<sup>2,3,&#42;</sup> · Lei Yang<sup
 **Would the robot have recovered on its own?**<br>
 We replay matched robot decisions to separate spontaneous recovery from the effect of a correction. In 2,048 LIBERO-PRO starts, training with the evaluated task added **6.40 points [2.61, 10.19]** relative to training without it.
 
-[arXiv:2612.48327](https://arxiv.org/abs/2612.48327) · [Cite](#citation) · [Paper PDF](docs/paper.pdf) · [LaTeX source](docs/paper-source.zip) · [Project page](https://modaxiansheng.github.io/Interject-Project/) · [Videos](https://modaxiansheng.github.io/Interject-Project/#films) · [GitHub](https://github.com/modaxiansheng/Interject) · [ModelScope](https://www.modelscope.ai/models/songziying/Interject-VLA) · [Results](results/NUMBERS.md) · [Full benchmark evaluations](leaderboard/) · [Quick start](#quick-start)
+[arXiv:2612.48327](https://arxiv.org/abs/2612.48327) · [Cite](#citation) · [Paper PDF](docs/paper.pdf) · [LaTeX source](docs/paper-source.zip) · [Project page](https://modaxiansheng.github.io/Interject-Project/) · [Videos](https://modaxiansheng.github.io/Interject-Project/#films) · [GitHub](https://github.com/modaxiansheng/Interject-Project) · [ModelScope](https://www.modelscope.ai/models/songziying/Interject-VLA) · [Results](results/NUMBERS.md) · [Full benchmark evaluations](leaderboard/) · [Quick start](#quick-start)
 
 <img src="docs/assets/performance.png" width="98%" alt="Five controllers on the tasks with the largest visual-gate gains and on all matched starts, with Qwen check times">
 
@@ -104,7 +104,7 @@ python3 check_closed_loop.py
 
 [Compare two runs from the same checkpoint](https://modaxiansheng.github.io/Interject-Project/) and switch between front and wrist cameras. In **Stove**, a pregrasp helps the robot finish. In **Two pots**, the policy can finish on its own. The [video gallery](https://modaxiansheng.github.io/Interject-Project/#films) follows all three policies through their tasks from multiple viewpoints.
 
-The [public companion repository](https://github.com/modaxiansheng/Interject-Project) contains the website, recorded simulation clips, manuscript and numerical analysis package. The clips are illustrative replays. The benchmark estimates come from the paired studies below.
+The [project website](docs/) includes [69 video clips](docs/media/), the [manuscript](docs/paper.pdf) and the [numerical analysis package](docs/analysis.zip). The clips are illustrative replays. The benchmark estimates come from the paired studies below.
 
 ## Three benchmarks
 
@@ -135,8 +135,8 @@ To regenerate the figures, unpack the [figure sources](docs/figure-source.zip) a
 Clone the repository and run the check from the root.
 
 ```bash
-git clone https://github.com/modaxiansheng/Interject.git
-cd Interject
+git clone https://github.com/modaxiansheng/Interject-Project.git
+cd Interject-Project
 python3 reproduce.py --query-only
 ```
 
@@ -205,7 +205,7 @@ On these starts, the first stall arrives late in 47 cases. The robot fails unaid
 - **Numerical results.** [Analysis notes](analysis/README.md) describe the input granularity, estimators, uncertainty and checks. The repository verifies both hashes and numerical results.
 - **Simulation.** Follow [LIBERO-PRO](docs/reproduce.md#libero-pro), [RoboCasa365](robocasa365/README.md) or [RoboTwin 2.0](robotwin/README.md). See the [installation guide](docs/install.md), [record formats](docs/data_format.md) and [calibration rule](docs/threshold_rule.md).
 - **Training.** The [RoboTwin supervisor recipe](robotwin/training/README.md) builds all four task-family folds, trains the adapters and calibrates a single threshold. Run `python3 tests/test_robotwin_fit.py` to verify the decision on CPU. Raw training buffers, model weights and trained adapters are separate inputs.
-- **Paper and graphics.** Download the [TeX source](docs/paper-source.zip) and [figure sources](docs/figure-source.zip). The [static website](docs/index.html) works offline, except for the videos. The two remote mirrors preserve the same code and evidence.
+- **Paper and graphics.** Download the [TeX source](docs/paper-source.zip) and [figure sources](docs/figure-source.zip). Open [docs/index.html](docs/index.html) in a browser after cloning the repository to explore the results and videos offline.
 
 ## Citation
 
